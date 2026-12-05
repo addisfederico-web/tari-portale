@@ -17,9 +17,10 @@ CSV_ENDPOINT = BASE_DIR_URL + "dati/download_csv_nuova_at.php"
 DOWNLOAD_LIB_URL = BASE_DIR_URL + "download_lib.php"
 RISULTATO_URL = BASE_DIR_URL + "risultato.htm"
 
-OUTPUT_DIR = "atti_tari"
+OUTPUT_DIR = "atti_at"
 INDICI_DIR = "indici_csv"
-MANIFEST_FILE = "manifest_tari.json"
+MANIFEST_FILE = "manifest.json"
+SAVE_EVERY_N_PDFS = 10
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -76,7 +77,6 @@ def save_manifest(manifest: dict):
 
 
 def _get_ci(row: dict, *candidates: str) -> str:
-    """Ricerca case-insensitive tra le colonne della riga CSV."""
     lowered = {(k or "").strip().upper(): (v or "").strip() for k, v in row.items()}
     for cand in candidates:
         val = lowered.get(cand.upper(), "")
@@ -88,23 +88,9 @@ def _get_ci(row: dict, *candidates: str) -> str:
     return ""
 
 
-def is_tari_row(row: dict, tributo: str) -> bool:
-    """Verifica se la riga riguarda TARI (inclusa TARI corrispettiva o riferimenti nei campi testuali)."""
-    campi_da_controllare = [
-        tributo,
-        _get_ci(row, "NOTE", "OGGETTO", "DESCRIZIONE", "TIPO_ATTO", "TRIBUTO", "COD_TRIBUTO"),
-    ]
-    for col_name, val in row.items():
-        if val and any(k in (col_name or "").upper() for k in ("TRIBUTO", "NOTE", "OGGETTO", "DESCRIZIONE", "ATTO")):
-            campi_da_controllare.append(str(val))
-    testo = " ".join(campi_da_controllare).upper()
-    return bool(re.search(r"\bTARI\b", testo))
-
-
 def recupera_url_con_key(
     anno: str, regione: str, pr: str, cc: str, nome_file: str, tributo: str = ""
 ) -> str:
-    """Fallback: apre risultato.htm per il singolo comune se download_lib.php richiede ?key=..."""
     pagina_htm = MAPPA_PAGINA_REGIONE.get(regione.lower().strip(), "sceltaregione.htm")
     payload = {
         "anno": anno,
@@ -137,12 +123,10 @@ def recupera_url_con_key(
 def scarica_pdf(
     anno: str, regione: str, pr: str, cc: str, nome_file: str, tributo: str = ""
 ) -> bytes:
-    # 1. Prova accesso diretto tramite ?nome=...
     r = requests.get(DOWNLOAD_LIB_URL, params={"nome": nome_file}, headers=HEADERS, timeout=45)
     if r.status_code == 200 and r.content.lstrip()[:4] == b"%PDF":
         return r.content
 
-    # 2. Fallback tramite risultato.htm per recuperare l'eventuale ?key=...
     url_con_key = recupera_url_con_key(anno, regione, pr, cc, nome_file, tributo=tributo)
     if url_con_key:
         r2 = requests.get(url_con_key, headers=HEADERS, timeout=45)
@@ -169,7 +153,7 @@ def main():
     for anno in anni:
         for tipo_cod, tipo_nome in tipi:
             csv_key = f"{anno}_{tipo_cod}"
-            print(f"Scarico indice CSV TARI/AT {anno} ({tipo_nome})...", flush=True)
+            print(f"Scarico indice CSV Altri Tributi {anno} ({tipo_nome})...", flush=True)
 
             try:
                 r_csv = requests.get(
@@ -198,7 +182,6 @@ def main():
                 print(f"  [INVARIATO] CSV {anno} ({tipo_nome}) già aggiornato.", flush=True)
                 continue
 
-            # Salva la copia aggiornata dell'indice CSV nella repo
             csv_path = os.path.join(INDICI_DIR, f"at_{tipo_nome}_{anno}.csv")
             with open(csv_path, "wb") as f:
                 f.write(raw_bytes)
@@ -215,7 +198,7 @@ def main():
                 tributo = _get_ci(
                     row, "TRIBUTO", "COD_TRIBUTO", "DESCRIZIONE_TRIBUTO", "TIPO_TRIBUTO"
                 )
-                if not regione or not is_tari_row(row, tributo):
+                if not regione:
                     continue
 
                 nomi_file = []
@@ -258,7 +241,7 @@ def main():
 
                     files_db[file_id] = {
                         "tipo": tipo_nome,
-                        "tributo": tributo or "TARI",
+                        "tributo": tributo,
                         "regione": regione,
                         "provincia": pr,
                         "comune": comune,
@@ -274,21 +257,11 @@ def main():
                     nuovi_pdf += 1
                     scaricati_in_questo_csv += 1
 
-                    if scaricati_in_questo_csv % 100 == 0:
+                    if scaricati_in_questo_csv % SAVE_EVERY_N_PDFS == 0:
                         print(
-                            f"    Scaricati {scaricati_in_questo_csv} PDF TARI per {anno} ({tipo_nome})...",
+                            f"    Scaricati {scaricati_in_questo_csv} PDF per {anno} ({tipo_nome})...",
                             flush=True,
                         )
                         save_manifest(manifest)
 
-                    time.sleep(0.02)
-
-            csv_hashes[csv_key] = nuovo_csv_hash
-            save_manifest(manifest)
-            print(f"  Completato {anno} ({tipo_nome}): +{scaricati_in_questo_csv} nuovi PDF TARI.", flush=True)
-
-    print(f"\nTutto completato! Nuovi PDF TARI scaricati oggi: {nuovi_pdf}", flush=True)
-
-
-if __name__ == "__main__":
-    main()
+                    time.sleep(0.0
