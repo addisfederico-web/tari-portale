@@ -52,6 +52,8 @@ jobs:
       - name: Salva manifest.json e indici CSV nel repository Git
         if: always()
         run: |
+          set -euo pipefail
+          rm -rf release_zips release_zips_at
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add indici_csv/ manifest.json || true
@@ -59,6 +61,6 @@ jobs:
             echo "Nessun nuovo atto Altri Tributi pubblicato oggi."
           else
             git commit -m "Aggiornamento manifest Altri Tributi ($(date +'%Y-%m-%d'))"
-            git pull --rebase origin main || true
+            git pull --rebase -X ours origin main
             git push
           fi
