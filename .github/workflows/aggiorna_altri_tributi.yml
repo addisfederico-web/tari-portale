@@ -1,66 +1,53 @@
-name: Aggiornamento Quotidiano Altri Tributi per Comune
+name: Aggiorna TARI per Anno
 
 on:
   schedule:
-    - cron: '0 2 * * *'
+    - cron: "0 5 * * 1"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  scrape-altri-tributi:
+  aggiorna-tari:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
+          cache: "pip"
 
-      - name: Installa dipendenze
-        run: pip install -r requirements.txt
-
-      - name: Scarica nuovi atti comunali Altri Tributi
-        timeout-minutes: 330
-        continue-on-error: true
-        run: python -u scarica_comuni_at.py
-
-      - name: Aggiorna archivi regionali nelle GitHub Releases
-        if: always()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Installa dipendenze di sistema per OCR e PDF
         run: |
-          set -euo pipefail
-          if [ -d "atti_at" ] && [ -n "$(ls -A atti_at)" ]; then
-            ZIP_DIR="$RUNNER_TEMP/release_zips_at"
-            mkdir -p "$ZIP_DIR"
-            gh release view archivio-altri-tributi-comuni >/dev/null 2>&1 || gh release create archivio-altri-tributi-comuni --title "Archivio PDF Altri Tributi per Regione" --notes "Aggiornamento quotidiano automatico degli atti Altri Tributi comunali."
-            shopt -s nullglob
-            for reg_dir in atti_at/*/; do
-              reg_name=$(basename "$reg_dir")
-              zip_file="$ZIP_DIR/${reg_name}.zip"
-              gh release download archivio-altri-tributi-comuni -p "${reg_name}.zip" -D "$ZIP_DIR" 2>/dev/null || true
-              zip -ruq "$zip_file" "$reg_dir"
-            done
-            gh release upload archivio-altri-tributi-comuni "$ZIP_DIR"/*.zip --clobber
-          fi
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
 
-      - name: Salva manifest.json e indici CSV nel repository Git
-        if: always()
+      - name: Installa dipendenze Python
         run: |
-          set -euo pipefail
-          rm -rf release_zips release_zips_at
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add indici_csv/ manifest.json || true
-          if git diff --staged --quiet; then
-            echo "Nessun nuovo atto Altri Tributi pubblicato oggi."
-          else
-            git commit -m "Aggiornamento manifest Altri Tributi ($(date +'%Y-%m-%d'))"
-            git pull --rebase -X ours origin main
+          pip install -r requirements.txt
+
+      - name: Esegui scraper TARI (delibere + link regolamenti e allegati AT1/AT2/AM)
+        run: |
+          python scraper_tari.py
+
+      - name: Estrai tariffe TARI per anno in CSV
+        run: |
+          python estrai_tariffe_tari.py
+
+      - name: Commit e push dei CSV TARI per anno e del manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add export_tari/ indici_tari_csv/ manifest_tari.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Aggiorna CSV TARI per anno e manifest"
             git push
+          else
+            echo "Nessuna modifica da committare."
           fi
