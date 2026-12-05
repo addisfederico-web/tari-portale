@@ -5,10 +5,22 @@ on:
     - cron: "0 5 * * 1"
   workflow_dispatch:
     inputs:
-      anni:
-        description: "Anni da processare separati da virgola (es. 2026,2025 oppure vuoto per tutti)"
+      anno_corrente:
+        description: "Anno da processare ora (es. 2027). Scendera automaticamente fino a 2014"
         required: false
-        default: "2026"
+        default: "2027"
+      anno_minimo:
+        description: "Ultimo anno storico da raggiungere prima di fermarsi"
+        required: false
+        default: "2014"
+      auto_continua:
+        description: "Avvia automaticamente l'anno successivo al termine"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
       esegui_estrazione:
         description: "Esegui estrazione CSV dopo il download"
         required: false
@@ -20,11 +32,12 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   aggiorna-tari:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 350
 
     steps:
       - name: Checkout repository
@@ -47,16 +60,16 @@ jobs:
 
       - name: Esegui scraper TARI (delibere aliquote + link regolamenti)
         env:
-          ANNI_TARI: ${{ github.event.inputs.anni }}
+          ANNI_TARI: ${{ github.event.inputs.anno_corrente || '2027' }}
         run: |
           python scraper_tari.py
 
       - name: Estrai aliquote TARI (residenti/non residenti), Soggiorno e Canone Unico
-        if: ${{ github.event.inputs.esegui_estrazione == 'true' }}
+        if: ${{ (github.event.inputs.esegui_estrazione || 'true') == 'true' }}
         run: |
           python estrai_tariffe_tari.py
 
-      - name: Commit e push progressi TARI (anche in caso di timeout o annullamento)
+      - name: Commit e push progressi TARI
         if: always()
         run: |
           git config user.name "github-actions[bot]"
@@ -64,8 +77,28 @@ jobs:
           git add -A
           git status --short
           if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna dati e CSV TARI/Soggiorno/Canone Unico per anno"
+            git commit -m "Aggiorna dati e CSV TARI/Soggiorno/Canone Unico anno ${{ github.event.inputs.anno_corrente || '2027' }}"
             git push
           else
             echo "Nessuna modifica da committare."
+          fi
+
+      - name: Avvia automaticamente l'anno precedente fino al minimo
+        if: always() && (github.event.inputs.auto_continua || 'true') == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT != '' && secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          ANNO_ATTUALE: ${{ github.event.inputs.anno_corrente || '2027' }}
+          ANNO_MIN: ${{ github.event.inputs.anno_minimo || '2014' }}
+          ESTRAI: ${{ github.event.inputs.esegui_estrazione || 'true' }}
+        run: |
+          NEXT_ANNO=$((ANNO_ATTUALE - 1))
+          if [ "$NEXT_ANNO" -ge "$ANNO_MIN" ]; then
+            echo "Avvio automatico TARI per anno $NEXT_ANNO..."
+            gh workflow run "tari_pipeline.yml" \
+              -f anno_corrente="$NEXT_ANNO" \
+              -f anno_minimo="$ANNO_MIN" \
+              -f auto_continua="true" \
+              -f esegui_estrazione="$ESTRAI"
+          else
+            echo "Tutti gli anni fino a $ANNO_MIN completati!"
           fi
