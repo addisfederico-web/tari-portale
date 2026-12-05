@@ -1,76 +1,64 @@
-name: Aggiorna Altri Tributi Comunali (MEF)
+name: Aggiornamento Quotidiano Atti TARI per Comune
 
 on:
   schedule:
-    - cron: "0 4 * * 1"
-  workflow_dispatch: {}
+    - cron: '0 5 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  scrape-e-archivia:
+  scrape-tari:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Setup Python
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.12"
-          cache: "pip"
+          python-version: '3.11'
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
 
-      - name: Run scraper for nuova_at
-        run: |
-          python scarica_comuni_at.py
+      - name: Scarica nuovi atti comunali TARI
+        timeout-minutes: 330
+        continue-on-error: true
+        run: python -u scarica_comuni_tari.py
 
-      - name: Ensure release exists
+      - name: Aggiorna archivi regionali nelle GitHub Releases
         if: always()
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          TAG="archivio-altri-tributi-comuni"
-          if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" \
-              --title "Archivio Altri Tributi Comunali (MEF nuova_at)" \
-              --notes "Archivio permanente per regione di tutti i PDF (delibere e regolamenti, inclusa TARI e tutti gli altri tributi locali) da MEF nuova_at."
-          fi
-
-      - name: Zip per region and upload to release
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          TAG="archivio-altri-tributi-comuni"
-          ZIP_DIR="$RUNNER_TEMP/zips_regioni"
-          mkdir -p "$ZIP_DIR"
-
-          if [ -d "atti_at" ]; then
+          if [ -d "atti_tari" ] && [ -n "$(ls -A atti_tari)" ]; then
+            ZIP_DIR="$RUNNER_TEMP/release_zips_tari"
+            mkdir -p "$ZIP_DIR"
+            gh release view archivio-tari-comuni >/dev/null 2>&1 || gh release create archivio-tari-comuni --title "Archivio PDF TARI per Regione" --notes "Aggiornamento quotidiano automatico degli atti TARI comunali."
             shopt -s nullglob
-            for dir in atti_at/*/; do
-              reg="$(basename "$dir")"
-              zip -rq "$ZIP_DIR/${reg}.zip" "$dir"
-              gh release upload "$TAG" "$ZIP_DIR/${reg}.zip" --clobber
+            for reg_dir in atti_tari/*/; do
+              reg_name=$(basename "$reg_dir")
+              zip_file="$ZIP_DIR/${reg_name}.zip"
+              gh release download archivio-tari-comuni -p "${reg_name}.zip" -D "$ZIP_DIR" 2>/dev/null || true
+              zip -ruq "$zip_file" "$reg_dir"
             done
+            gh release upload archivio-tari-comuni "$ZIP_DIR"/*.zip --clobber
           fi
 
-      - name: Commit CSV indices and manifest.json
+      - name: Salva manifest_tari.json e indici CSV nel repository Git
         if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add indici_csv/ manifest.json || true
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: aggiorna indici CSV e manifest nuova_at"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add indici_csv/ manifest_tari.json || true
+          if git diff --staged --quiet; then
+            echo "Nessun nuovo atto TARI pubblicato oggi."
+          else
+            git commit -m "Aggiornamento manifest TARI ($(date +'%Y-%m-%d'))"
+            git pull --rebase origin main || true
             git push
           fi
