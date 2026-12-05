@@ -13,7 +13,7 @@ import requests
 HOST = "https://www1.finanze.gov.it"
 BASE_PATH = "/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/"
 BASE_DIR_URL = HOST + BASE_PATH
-CSV_ENDPOINT = BASE_DIR_URL + "dati/download_csv_AT.php"
+CSV_ENDPOINT = BASE_DIR_URL + "dati/download_csv_nuova_at.php"
 DOWNLOAD_LIB_URL = BASE_DIR_URL + "download_lib.php"
 RISULTATO_URL = BASE_DIR_URL + "risultato.htm"
 
