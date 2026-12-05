@@ -264,4 +264,17 @@ def main():
                         )
                         save_manifest(manifest)
 
-                    time.sleep(0.0
+                    time.sleep(0.02)
+
+            csv_hashes[csv_key] = nuovo_csv_hash
+            save_manifest(manifest)
+            print(
+                f"  Completato {anno} ({tipo_nome}): +{scaricati_in_questo_csv} nuovi PDF.",
+                flush=True,
+            )
+
+    print(f"\nTutto completato! Nuovi PDF scaricati oggi: {nuovi_pdf}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
