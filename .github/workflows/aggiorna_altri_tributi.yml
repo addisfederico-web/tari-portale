@@ -1,9 +1,14 @@
-name: Aggiorna TARI per Anno
+name: Aggiorna TARI, Soggiorno e Canone Unico per Anno
 
 on:
   schedule:
     - cron: "0 5 * * 1"
   workflow_dispatch:
+    inputs:
+      anni:
+        description: "Anni da processare separati da virgola (vuoto = tutti dal 2014 in poi)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,21 +37,23 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Esegui scraper TARI (delibere + link regolamenti e allegati AT1/AT2/AM)
+      - name: Esegui scraper (delibere aliquote + link regolamenti)
+        env:
+          ANNI_TARI: ${{ github.event.inputs.anni }}
         run: |
           python scraper_tari.py
 
-      - name: Estrai tariffe TARI per anno in CSV
+      - name: Estrai aliquote TARI (residenti/non residenti), Soggiorno e Canone Unico
         run: |
           python estrai_tariffe_tari.py
 
-      - name: Commit e push dei CSV TARI per anno e del manifest
+      - name: Commit e push dei CSV per anno e del manifest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add export_tari/ indici_tari_csv/ manifest_tari.json
           if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna CSV TARI per anno e manifest"
+            git commit -m "Aggiorna CSV TARI/Soggiorno/Canone Unico e manifest"
             git push
           else
             echo "Nessuna modifica da committare."
