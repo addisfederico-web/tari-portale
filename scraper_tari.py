@@ -394,3 +394,37 @@ def main():
                         "tributo": tributo_d,
                         "regione": regione,
                         "provincia": pr,
+                        "comune": comune,
+                        "codice_catastale": cc,
+                        "numero_delibera": _get_ci(row, "NUMERO", "N_DELIBERA", "NUM_ATTO"),
+                        "data_delibera": _get_ci(row, "DATA_DELIBERA", "DATA_ATTO", "DATA"),
+                        "data_pubblicazione": _get_ci(row, "DATA_PUBBLICAZIONE", "DATA_PUBB"),
+                        "note": _get_ci(row, "NOTE", "OGGETTO", "DESCRIZIONE"),
+                        "anno": anno,
+                        "url_documento": costruisci_url_documento(session, anno, regione, pr, cc, nome_file, tipo_cod="D"),
+                        "sha256": hashlib.sha256(contenuto).hexdigest(),
+                        "bytes": len(contenuto),
+                    }
+                    nuove_delibere += 1
+                    scaricati_anno += 1
+
+                    if scaricati_anno % SAVE_EVERY_N_PDFS == 0:
+                        print(f"    Scaricate {scaricati_anno} delibere TARI per {anno}...", flush=True)
+                        save_manifest(manifest)
+
+                    time.sleep(0.01)
+
+            csv_hashes[csv_key_d] = nuovo_hash_d
+            save_manifest(manifest)
+            print(f"  Completato {anno} (delibere TARI): +{scaricati_anno} nuovi PDF.", flush=True)
+
+    anni_reg = sorted({str(v.get("anno")) for v in regolamenti_links.values() if v.get("anno")})
+    for a in anni_reg:
+        salva_csv_regolamenti_tari_anno(a, [v for v in regolamenti_links.values() if str(v.get("anno")) == a])
+
+    save_manifest(manifest)
+    print(f"Completato TARI! Nuove delibere scaricate: {nuove_delibere} | Nuovi link regolamenti: {nuovi_link_reg}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
