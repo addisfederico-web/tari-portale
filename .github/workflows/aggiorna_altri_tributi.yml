@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       anni:
-        description: "Anni da processare separati da virgola (es. 2027,2026 oppure vuoto per tutti)"
+        description: "Anni da processare separati da virgola (es. 2026,2025 oppure vuoto per tutti)"
         required: false
-        default: "2027,2026"
+        default: "2026"
       esegui_estrazione:
         description: "Esegui estrazione CSV dopo il download"
         required: false
@@ -28,10 +28,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Setup Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: "pip"
@@ -61,10 +61,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add export_tari/ indici_tari_csv/ manifest_tari.json atti_tari/ || true
+          git add -A
+          git status --short
           if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna dati e CSV TARI/Soggiorno/Canone Unico per anno" || true
-            git push || true
+            git commit -m "Aggiorna dati e CSV TARI/Soggiorno/Canone Unico per anno"
+            git push
           else
             echo "Nessuna modifica da committare."
           fi
