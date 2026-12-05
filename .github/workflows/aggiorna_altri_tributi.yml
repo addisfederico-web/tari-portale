@@ -6,9 +6,17 @@ on:
   workflow_dispatch:
     inputs:
       anni:
-        description: "Anni da processare separati da virgola (vuoto = tutti dal 2014 in poi)"
+        description: "Anni da processare separati da virgola (es. 2027,2026 oppure vuoto per tutti)"
         required: false
-        default: ""
+        default: "2027,2026"
+      esegui_estrazione:
+        description: "Esegui estrazione CSV dopo il download"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
 
 permissions:
   contents: write
@@ -20,10 +28,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: "pip"
@@ -37,24 +45,26 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Esegui scraper (delibere aliquote + link regolamenti)
+      - name: Esegui scraper TARI (delibere aliquote + link regolamenti)
         env:
           ANNI_TARI: ${{ github.event.inputs.anni }}
         run: |
           python scraper_tari.py
 
       - name: Estrai aliquote TARI (residenti/non residenti), Soggiorno e Canone Unico
+        if: ${{ github.event.inputs.esegui_estrazione == 'true' }}
         run: |
           python estrai_tariffe_tari.py
 
-      - name: Commit e push dei CSV per anno e del manifest
+      - name: Commit e push progressi TARI (anche in caso di timeout o annullamento)
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add export_tari/ indici_tari_csv/ manifest_tari.json
+          git add export_tari/ indici_tari_csv/ manifest_tari.json atti_tari/ || true
           if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna CSV TARI/Soggiorno/Canone Unico e manifest"
-            git push
+            git commit -m "Aggiorna dati e CSV TARI/Soggiorno/Canone Unico per anno" || true
+            git push || true
           else
             echo "Nessuna modifica da committare."
           fi
