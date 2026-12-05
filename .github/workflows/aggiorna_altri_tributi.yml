@@ -1,15 +1,15 @@
-name: Aggiornamento Quotidiano Atti TARI per Comune
+name: Aggiornamento Quotidiano Altri Tributi per Comune
 
 on:
   schedule:
-    - cron: '0 5 * * *'
+    - cron: '0 2 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  scrape-tari:
+  scrape-altri-tributi:
     runs-on: ubuntu-latest
 
     steps:
@@ -24,10 +24,10 @@ jobs:
       - name: Installa dipendenze
         run: pip install -r requirements.txt
 
-      - name: Scarica nuovi atti comunali TARI
+      - name: Scarica nuovi atti comunali Altri Tributi
         timeout-minutes: 330
         continue-on-error: true
-        run: python -u scarica_comuni_tari.py
+        run: python -u scarica_comuni_at.py
 
       - name: Aggiorna archivi regionali nelle GitHub Releases
         if: always()
@@ -35,30 +35,30 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          if [ -d "atti_tari" ] && [ -n "$(ls -A atti_tari)" ]; then
-            ZIP_DIR="$RUNNER_TEMP/release_zips_tari"
+          if [ -d "atti_at" ] && [ -n "$(ls -A atti_at)" ]; then
+            ZIP_DIR="$RUNNER_TEMP/release_zips_at"
             mkdir -p "$ZIP_DIR"
-            gh release view archivio-tari-comuni >/dev/null 2>&1 || gh release create archivio-tari-comuni --title "Archivio PDF TARI per Regione" --notes "Aggiornamento quotidiano automatico degli atti TARI comunali."
+            gh release view archivio-altri-tributi-comuni >/dev/null 2>&1 || gh release create archivio-altri-tributi-comuni --title "Archivio PDF Altri Tributi per Regione" --notes "Aggiornamento quotidiano automatico degli atti Altri Tributi comunali."
             shopt -s nullglob
-            for reg_dir in atti_tari/*/; do
+            for reg_dir in atti_at/*/; do
               reg_name=$(basename "$reg_dir")
               zip_file="$ZIP_DIR/${reg_name}.zip"
-              gh release download archivio-tari-comuni -p "${reg_name}.zip" -D "$ZIP_DIR" 2>/dev/null || true
+              gh release download archivio-altri-tributi-comuni -p "${reg_name}.zip" -D "$ZIP_DIR" 2>/dev/null || true
               zip -ruq "$zip_file" "$reg_dir"
             done
-            gh release upload archivio-tari-comuni "$ZIP_DIR"/*.zip --clobber
+            gh release upload archivio-altri-tributi-comuni "$ZIP_DIR"/*.zip --clobber
           fi
 
-      - name: Salva manifest_tari.json e indici CSV nel repository Git
+      - name: Salva manifest.json e indici CSV nel repository Git
         if: always()
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add indici_csv/ manifest_tari.json || true
+          git add indici_csv/ manifest.json || true
           if git diff --staged --quiet; then
-            echo "Nessun nuovo atto TARI pubblicato oggi."
+            echo "Nessun nuovo atto Altri Tributi pubblicato oggi."
           else
-            git commit -m "Aggiornamento manifest TARI ($(date +'%Y-%m-%d'))"
+            git commit -m "Aggiornamento manifest Altri Tributi ($(date +'%Y-%m-%d'))"
             git pull --rebase origin main || true
             git push
           fi
