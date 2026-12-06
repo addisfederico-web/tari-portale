@@ -117,7 +117,9 @@ def misura(t: str) -> str:
             prima = t[max(0, m.start() - 45):m.start()]
             dopo = t[m.end():m.end() + 45]
             secondo_estremo = re.search(r"\d\s*(?:%|per\s*cento)\s*(?:e|ed|a|al|né|ne)\s*(?:superiore\s+)?(?:il|al|l.)?\s*$", prima, re.I)
-            contesto = t[max(0, m.start() - 150):m.end() + 60]
+            frase = t[max(0, m.start() - 150):m.start()]
+            frase = re.split(r"[.;]\s", frase)[-1] + t[m.start():m.end() + 40]
+            contesto = frase
             if re.search(r"commission|compens|riversament|al netto", contesto, re.I):
                 continue  # es. "commissione spettante al comune nella misura dello 0,30 per cento"
             if limite.search(prima) or secondo_estremo or re.match(r"\s*(?:né|ne|e|a|al)\s+(?:superiore\s+)?(?:al|il)?\s*5\s*(?:%|per\s*cento)", dopo, re.I):
