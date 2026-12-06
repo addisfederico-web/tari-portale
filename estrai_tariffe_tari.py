@@ -86,7 +86,11 @@ def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str
                     da_tabelle += tt.tariffe_da_tabella(tabella)
                 t = pg.extract_text() or ""
                 testi_pagina.append(t)
-                if len(re.sub(r"\s+", "", t)) < 50:
+                # pagina scansionata: quasi senza testo, o occupata in gran parte da un'immagine
+                # (le scansioni hanno spesso un piccolo strato di testo, es. intestazioni o timbri)
+                area_pagina = float(pg.width * pg.height) or 1.0
+                area_immagini = sum(float(im.get("width", 0)) * float(im.get("height", 0)) for im in pg.images)
+                if len(re.sub(r"\s+", "", t)) < 50 or area_immagini / area_pagina > 0.4:
                     pagine_scansionate.append(i)
             letture.append((da_tabelle, "tabella"))
             testo = "\n".join(testi_pagina)
@@ -153,6 +157,7 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
         tariffe: List[Dict[str, Any]] = []
         metodi: List[str] = []
         visti: set = set()
+        voci_da_tabella: set = set()
         letture = []
         testi = []
         for url, path in ordine:
@@ -172,7 +177,13 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                 chiave = (r["tipo_utenza"], voce, r["quota_fissa_raw"], r["quota_variabile_raw"])
                 if chiave in visti:
                     continue
+                # una voce già letta da una tabella non riceve altre versioni dal testo o dall'OCR,
+                # che in quei documenti prendono spesso colonne sbagliate (importi totali, superfici)
+                if metodo != "tabella" and (r["tipo_utenza"], voce) in voci_da_tabella:
+                    continue
                 visti.add(chiave)
+                if metodo == "tabella":
+                    voci_da_tabella.add((r["tipo_utenza"], voce))
                 tariffe.append({**r, "file_fonte": url, "modalita_estrazione": metodo})
                 metodi.append(metodo)
         metodo = "+".join(sorted(set(metodi))) or "+".join(sorted({m for _, _, m in letture}))
