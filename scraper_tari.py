@@ -353,6 +353,11 @@ def main():
                             continue
                         atti[rec.pop("_chiave")] = rec
                         risolti += 1
+                        if risolti % 200 == 0:
+                            # salvataggio intermedio: un run interrotto non perde l'anno in corso
+                            salva_csv_anno(tipo_cod, anno, atti)
+                            save_manifest(manifest)
+                            print(f"  [{anno} {TIPI_ATTO[tipo_cod]}] risolti {risolti}/{len(tasks)}...", flush=True)
             if risolti < len(tasks):
                 completo = False
             salva_csv_anno(tipo_cod, anno, atti)
