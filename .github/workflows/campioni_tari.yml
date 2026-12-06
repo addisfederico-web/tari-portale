@@ -44,8 +44,32 @@ jobs:
                   print("  ", anno, s._get_ci(r, "COMUNE"), principale, "allegati:", len(allegati))
           print(len(os.listdir("campioni")), "file")
           PY
-      - uses: actions/upload-artifact@v6
-        with:
-          name: campioni-tari
-          path: campioni/
-          retention-days: 3
+      - name: Analisi della struttura dei PDF (solo testo e tabelle nel log)
+        run: |
+          pip install pdfplumber pypdf
+          python - <<'PY'
+          import glob, re, pdfplumber
+          for p in sorted(glob.glob("campioni/*.pdf")):
+              print("\n######## FILE", p.split("/")[-1])
+              try:
+                  with pdfplumber.open(p) as pdf:
+                      testo = "\n".join((pg.extract_text() or "") for pg in pdf.pages)
+                      print("pagine:", len(pdf.pages), "| caratteri di testo:", len(testo.strip()))
+                      print("--- testo (estratto) ---")
+                      righe = [r for r in testo.splitlines() if r.strip()]
+                      chiave = [r for r in righe if re.search(r"(?i)tariff|domestic|quota|fissa|variabile|€|euro|/mq|categoria|componenti", r)]
+                      print("\n".join(righe[:12]))
+                      print("--- righe con parole chiave (max 40) ---")
+                      print("\n".join(chiave[:40]))
+                      n = 0
+                      for i, pg in enumerate(pdf.pages):
+                          for t in pg.extract_tables():
+                              n += 1
+                              if n > 4:
+                                  break
+                              print(f"--- tabella {n} (pagina {i + 1}, {len(t)} righe) ---")
+                              for r in t[:18]:
+                                  print([(c or "").replace("\n", " ")[:40] for c in r])
+              except Exception as e:
+                  print("errore", e)
+          PY
