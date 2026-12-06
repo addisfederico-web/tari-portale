@@ -113,6 +113,8 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
             for r in righe:
                 if not r.get("quota_fissa") and not r.get("quota_variabile"):
                     continue  # righe a zero (categorie non presenti nel comune)
+                if not tt.plausibile(r):
+                    continue
                 # la stessa tariffa può comparire nella tabella e nel testo (o in documento e allegato)
                 voce = r["componenti"] or r["categoria_codice"] or r["descrizione"]
                 chiave = (r["tipo_utenza"], voce, r["quota_fissa_raw"], r["quota_variabile_raw"])

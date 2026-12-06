@@ -129,6 +129,18 @@ def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
     return info
 
 
+def plausibile(r: Dict[str, Any]) -> bool:
+    """Scarta valori fuori scala, segno che la tabella non era di tariffe (es. percentuali, totali)."""
+    fissa, variabile = r.get("quota_fissa"), r.get("quota_variabile")
+    fissa = fissa if isinstance(fissa, (int, float)) else None
+    variabile = variabile if isinstance(variabile, (int, float)) else None
+    if fissa is None and variabile is None:
+        return False
+    if r["tipo_utenza"].startswith("domestica"):
+        return (fissa is None or 0 < fissa <= 10) and (variabile is None or 0 <= variabile <= 2000)
+    return (fissa is None or 0 < fissa <= 50) and (variabile is None or 0 <= variabile <= 50)
+
+
 def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
     righe = [[_pulisci(c) for c in r] for r in righe_grezze if r and any(_pulisci(c) for c in r)]
     if len(righe) < 2:
@@ -152,8 +164,8 @@ def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
                 c for i, c in enumerate(riga)
                 if c and numero(c) is None and i not in (c_fissa, c_var, c_tot) and not (codice and i == 0)
             ]
-            # nelle descrizioni restano a volte importi di altre colonne ("€ 4 .580,59"): si tolgono
-            testi = [t for t in (re.sub(r"€\s*[\d .,]+", "", c).strip(" -") for c in testi) if t]
+            # nelle descrizioni restano a volte importi di altre colonne ("€ 4 .580,59", "3,94 6,72 3%"): si tolgono
+            testi = [t for t in (re.sub(r"€\s*[\d .,]+", "", c).strip(" -") for c in testi) if len(re.findall(r"[A-Za-zÀ-ÿ]", t)) >= 3]
             etichetta = " ".join(([codice] if codice else []) + testi).strip()
             if not etichetta or _RE_TOTALI.match(etichetta):
                 if etichetta and re.search(r"non\s+domestic", etichetta, flags=re.IGNORECASE):
