@@ -24,7 +24,7 @@ _TARIFFA_GENERICA = re.compile(r"tariff|€|euro", flags=re.IGNORECASE)
 
 _NUMERI_IN_LETTERE = {"un": "1", "uno": "1", "una": "1", "due": "2", "tre": "3", "quattro": "4", "cinque": "5", "sei": "6", "sette": "7"}
 _RE_COMPONENTI = re.compile(
-    r"(\d|un|uno|una|due|tre|quattro|cinque|sei|sette)\s*(?:o\s+pi[uù]\s+|e\s+oltre\s+|\+\s*|o\s+superiore\s+)?(?:componenti|componente|occupanti|occupante|persone|persona)\b"
+    r"(\d|un|uno|una|due|tre|quattro|cinque|sei|sette)\s*(?:o\s+pi[uù]'?\s*|e\s+oltre\s+|\+\s*|o\s+superiore\s+)?(?:componenti|componente|occupanti|occupante|persone|persona)\b"
     r"|famiglie\s+di\s+(\d)|nucle[oi]\s+(?:familiar[ei]\s+)?(?:di\s+|con\s+)?(\d)",
     flags=re.IGNORECASE,
 )
@@ -106,12 +106,18 @@ def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
     if m or (_RE_DOMESTICA.search(testo) and not _RE_NON_DOMESTICA.search(testo)):
         if re.search(r"accessori|pertinenz|box|cantin", testo, flags=re.IGNORECASE):
             info["tipo_utenza"] = "domestica_pertinenza"
+        elif m and re.search(r"compostagg|\baire\b|riduz|agevol|esenz|ridott", testo, flags=re.IGNORECASE):
+            info["tipo_utenza"] = "domestica_agevolata"
         elif re.search(r"non\s+resident|a\s+disposizione", testo, flags=re.IGNORECASE):
             info["tipo_utenza"] = "domestica_non_residenti"
-        else:
+        elif m:
             info["tipo_utenza"] = "domestica"
+        # una riga "domestica" senza numero di componenti (es. "compostaggio domestico") non è una tariffa
         return info
-    m_cat = re.match(r"^\s*(?:T0?)?(\d{1,3}[a-z]?)\b[\s.\-)]*", etichetta, flags=re.IGNORECASE)
+    # codici a due livelli "2 .1 Musei" / "2.10 Negozi": classe 2 (non domestiche), categoria 1 / 10
+    m_cat = re.match(r"^\s*\d\s*\.\s*(\d{1,2}[a-z]?)\b", etichetta) or re.match(
+        r"^\s*(?:T0?)?(\d{1,3}[a-z]?)\b[\s.\-)]*", etichetta, flags=re.IGNORECASE
+    )
     if m_cat or contesto == "non_domestica":
         info["tipo_utenza"] = "non_domestica"
         if m_cat:
@@ -146,6 +152,8 @@ def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
                 c for i, c in enumerate(riga)
                 if c and numero(c) is None and i not in (c_fissa, c_var, c_tot) and not (codice and i == 0)
             ]
+            # nelle descrizioni restano a volte importi di altre colonne ("€ 4 .580,59"): si tolgono
+            testi = [t for t in (re.sub(r"€\s*[\d .,]+", "", c).strip(" -") for c in testi) if t]
             etichetta = " ".join(([codice] if codice else []) + testi).strip()
             if not etichetta or _RE_TOTALI.match(etichetta):
                 if etichetta and re.search(r"non\s+domestic", etichetta, flags=re.IGNORECASE):

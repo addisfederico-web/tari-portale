@@ -105,13 +105,17 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
         tariffe: List[Dict[str, Any]] = []
         metodi: List[str] = []
         visti: set = set()
-        for url, path in ordine:
-            righe, metodo = _tariffe_pdf(path)
+        letture = [(url, *_tariffe_pdf(path)) for url, path in ordine]
+        # prima le letture da tabella, più affidabili: a parità di voce vincono sul testo
+        letture.sort(key=lambda x: {"tabella": 0, "testo": 1, "ocr": 2}.get(x[2], 3))
+        for url, righe, metodo in letture:
             metodi.append(metodo)
             for r in righe:
                 if not r.get("quota_fissa") and not r.get("quota_variabile"):
                     continue  # righe a zero (categorie non presenti nel comune)
-                chiave = (r["tipo_utenza"], r["componenti"], r["categoria_codice"] or r["descrizione"], r["quota_fissa_raw"], r["quota_variabile_raw"])
+                # la stessa tariffa può comparire nella tabella e nel testo (o in documento e allegato)
+                voce = r["componenti"] or r["categoria_codice"] or r["descrizione"]
+                chiave = (r["tipo_utenza"], voce, r["quota_fissa_raw"], r["quota_variabile_raw"])
                 if chiave in visti:
                     continue
                 visti.add(chiave)
