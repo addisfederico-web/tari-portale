@@ -1,4 +1,4 @@
-# tari-portale-immobiliare
+# tari-portale
 
 Atti degli "altri tributi" comunali (TARI, imposta di soggiorno, canone unico, ...) pubblicati dal Dipartimento delle Finanze (MEF), per comune e anno.
 
