@@ -34,6 +34,7 @@ COLONNE_TARIFFE = [
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
     "nome_file_principale", "url_delibera", "url_allegati", "stato_estrazione", "metodo", "tariffe_trovate",
+    "anno_tariffe_confermate",
 ]
 
 
@@ -50,8 +51,8 @@ def _scarica(sess: requests.Session, url: str, dest: str) -> bool:
     return False
 
 
-def _tariffe_pdf(path: str) -> List[tuple[List[Dict[str, Any]], str]]:
-    """Letture di un PDF: [(tariffe, metodo)]. Tabelle e righe di testo vengono lette entrambe
+def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str]:
+    """Letture di un PDF ([(tariffe, metodo)]) e il suo testo. Tabelle e righe di testo vengono lette entrambe
     (una tabella riconosciuta non esclude tariffe scritte come testo nello stesso file);
     l'OCR solo per le scansioni."""
     import pdfplumber
@@ -72,7 +73,7 @@ def _tariffe_pdf(path: str) -> List[tuple[List[Dict[str, Any]], str]]:
 
     if len(re.sub(r"\s+", "", testo)) >= 200:
         letture.append((tt.tariffe_da_testo(testo), "testo"))
-        return letture
+        return letture, testo
 
     try:
         import pytesseract
@@ -81,9 +82,32 @@ def _tariffe_pdf(path: str) -> List[tuple[List[Dict[str, Any]], str]]:
         immagini = convert_from_path(path, dpi=OCR_DPI, first_page=1, last_page=MAX_PAGINE_OCR, thread_count=1)
         testo_ocr = "\n".join(pytesseract.image_to_string(img, lang="ita", config="--psm 6") for img in immagini)
         letture.append((tt.tariffe_da_testo(testo_ocr), "ocr"))
+        return letture, testo_ocr
     except Exception:
         letture.append(([], "nessun_testo"))
-    return letture
+    return letture, testo
+
+
+_RE_CONFERMA = re.compile(
+    r"conferm\w*[^.;]{0,160}?(?:tariff|articolazione\s+tariffaria)|"
+    r"(?:tariff\w*|articolazione\s+tariffaria)[^.;]{0,80}?conferm",
+    flags=re.IGNORECASE,
+)
+
+
+def anno_tariffe_confermate(testo: str, anno: str) -> str:
+    """Se la delibera conferma tariffe già approvate, l'anno di quelle tariffe ("" se non è una conferma).
+
+    Es. "confermare, per l'anno 2027, l'articolazione tariffaria dell'anno 2026" -> "2026".
+    In mancanza di un anno esplicito si intende l'anno precedente.
+    """
+    testo = re.sub(r"\s+", " ", testo)
+    m = _RE_CONFERMA.search(testo)
+    if not m:
+        return ""
+    finestra = testo[m.start(): m.end() + 200]
+    anni = [a for a in re.findall(r"\b(20\d{2})\b", finestra) if a < anno]
+    return anni[-1] if anni else str(int(anno) - 1)
 
 
 def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
@@ -109,7 +133,12 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
         tariffe: List[Dict[str, Any]] = []
         metodi: List[str] = []
         visti: set = set()
-        letture = [(url, righe, metodo) for url, path in ordine for righe, metodo in _tariffe_pdf(path)]
+        letture = []
+        testi = []
+        for url, path in ordine:
+            letture_file, testo_file = _tariffe_pdf(path)
+            letture += [(url, righe, metodo) for righe, metodo in letture_file]
+            testi.append(testo_file)
         # prima le letture da tabella, più affidabili: a parità di voce vincono sul testo
         letture.sort(key=lambda x: {"tabella": 0, "testo": 1, "ocr": 2}.get(x[2], 3))
         for url, righe, metodo in letture:
@@ -127,7 +156,8 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                 tariffe.append({**r, "file_fonte": url, "modalita_estrazione": metodo})
                 metodi.append(metodo)
         metodo = "+".join(sorted(set(metodi))) or "+".join(sorted({m for _, _, m in letture}))
-        return {"atto": atto, "tariffe": tariffe, "metodo": metodo}
+        anno_confermato = "" if tariffe else anno_tariffe_confermate("\n".join(testi), atto["anno"])
+        return {"atto": atto, "tariffe": tariffe, "metodo": metodo, "anno_confermato": anno_confermato}
     finally:
         shutil.rmtree(cartella, ignore_errors=True)
 
@@ -205,8 +235,11 @@ def main() -> None:
                 riepilogo[a["nome_file_principale"]] = {
                     **base, "nome_file_principale": a["nome_file_principale"], "url_delibera": a["url_documento"],
                     "url_allegati": " ".join(u for u in allegati if u),
-                    "stato_estrazione": "ok" if esito["tariffe"] else "nessuna_tariffa_riconosciuta",
+                    "stato_estrazione": "ok" if esito["tariffe"] else (
+                        "conferma_anno_precedente" if esito["anno_confermato"] else "nessuna_tariffa_riconosciuta"
+                    ),
                     "metodo": esito["metodo"], "tariffe_trovate": len(esito["tariffe"]),
+                    "anno_tariffe_confermate": esito["anno_confermato"],
                 }
                 fatti += 1
                 if fatti % 50 == 0:
