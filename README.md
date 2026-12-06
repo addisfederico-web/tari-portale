@@ -29,3 +29,5 @@ Il TEFA (tributo per l'esercizio delle funzioni di tutela, protezione e igiene d
 - `export_tari/tefa/tefa_province.csv`: misura per provincia e anno dal 2021: dalla delibera dell'anno, dall'ultima delibera precedente (confermata) oppure `5` predefinita se la provincia non ha pubblicato delibere.
 
 Per le province sarde istituite dal 2025 il MEF pubblica gli atti nella sezione della vecchia provincia (es. Gallura Nord-Est Sardegna e Città metropolitana di Sassari sotto Sassari). Il workflow `Aggiorna TEFA` gira ogni domenica; i PDF non vengono conservati.
+
+In `tefa_province.csv` la colonna `da_verificare` vale `si` quando la misura letta automaticamente dal PDF della delibera è diversa sia dall'anno precedente sia dal successivo: va controllata sul documento indicato in `url_documento`.

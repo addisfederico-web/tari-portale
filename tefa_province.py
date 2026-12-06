@@ -165,19 +165,29 @@ def main() -> int:
     province = sorted({(a["regione"], a["provincia"]) for a in tutti} |
                       {(r.title(), p.title()) for r, p, _ in elenco_province()})
     anni = range(2021, date.today().year + 2)
+    righe_out = []
+    for reg, prov in province:
+        serie = []
+        for anno in anni:
+            cand = [a for a in tutti if a["provincia"] == prov and int(a["anno"]) <= anno and a.get("misura_percento")
+                    and a["tipo_atto"] == "delibera tariffaria"]
+            if cand:
+                c = max(cand, key=lambda a: (a["anno"], a["data_atto"]))
+                fonte = "delibera" if int(c["anno"]) == anno else f"delibera {c['anno']} (confermata)"
+                serie.append([anno, reg, prov, c["misura_percento"], fonte, c["url_documento"]])
+            else:
+                serie.append([anno, reg, prov, MISURA_PREDEFINITA, "predefinita (nessuna delibera pubblicata)", ""])
+        # misura letta automaticamente dal PDF diversa sia dall'anno prima sia dall'anno dopo: da controllare a mano
+        for i, r in enumerate(serie):
+            prima = serie[i - 1][3] if i > 0 else None
+            dopo = serie[i + 1][3] if i + 1 < len(serie) else None
+            sospetta = r[4] == "delibera" and str(r[3]) != str(MISURA_PREDEFINITA) and \
+                str(r[3]) != str(prima) and str(r[3]) != str(dopo)
+            righe_out.append(r + ["si" if sospetta else ""])
     with (OUT / "tefa_province.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["anno", "regione", "provincia", "misura_percento", "fonte", "url_documento"])
-        for reg, prov in province:
-            for anno in anni:
-                cand = [a for a in tutti if a["provincia"] == prov and int(a["anno"]) <= anno and a.get("misura_percento")
-                        and a["tipo_atto"] == "delibera tariffaria"]
-                if cand:
-                    c = max(cand, key=lambda a: (a["anno"], a["data_atto"]))
-                    fonte = "delibera" if int(c["anno"]) == anno else f"delibera {c['anno']} (confermata)"
-                    w.writerow([anno, reg, prov, c["misura_percento"], fonte, c["url_documento"]])
-                else:
-                    w.writerow([anno, reg, prov, MISURA_PREDEFINITA, "predefinita (nessuna delibera pubblicata)", ""])
+        w.writerow(["anno", "regione", "provincia", "misura_percento", "fonte", "url_documento", "da_verificare"])
+        w.writerows(righe_out)
     STATO.write_text(json.dumps(stato, indent=1, ensure_ascii=False), encoding="utf-8")
     trovate = sum(1 for a in tutti if a.get("misura_percento"))
     print(f"atti TEFA: {len(tutti)}, con misura letta: {trovate}")
