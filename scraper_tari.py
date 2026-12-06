@@ -158,29 +158,18 @@ def nomi_pdf_riga(row: dict) -> list[str]:
     return nomi
 
 
-def classifica_file(nomi: list[str]) -> tuple[str, str, list[str]]:
-    """(principale, variante_am, allegati_ordinati) a partire dai nomi dei file.
+def classifica_file(nomi: list[str]) -> tuple[str, str]:
+    """(principale, variante_am) tra i nomi di file dell'indice.
 
-    Convenzione MEF: "<id>_CIMUNIC-<...>d.pdf" è il documento, "...AM.pdf" la sua variante,
-    gli allegati riportano "AT<n>" nel nome.
+    Convenzione MEF: "<id>_xIMUNIC-<...>d.pdf" è il documento, "...AM.pdf" la sua variante
+    (nell'indice dei regolamenti le colonne NOME_DOCO/NOME_DOCAM non seguono un ordine fisso).
+    Se esiste solo la variante AM, diventa il documento principale.
     """
-    am = ""
-    allegati: list[tuple[int, str]] = []
-    altri: list[str] = []
-    for nome in nomi:
-        base = nome[:-4]
-        m_at = re.search(r"AT(\d+)$", base, flags=re.IGNORECASE)
-        if m_at:
-            allegati.append((int(m_at.group(1)), nome))
-        elif base.upper().endswith("AM"):
-            am = am or nome
-        else:
-            altri.append(nome)
-    principale = altri[0] if altri else am
-    if principale == am:
-        am = ""
-    allegati_ordinati = [n for _, n in sorted(allegati)] + altri[1:]
-    return principale, am, allegati_ordinati
+    am = next((n for n in nomi if n[:-4].upper().endswith("AM")), "")
+    altri = [n for n in nomi if n != am]
+    if altri:
+        return altri[0], am
+    return am, ""
 
 
 def link_documenti_comune(anno: str, regione: str, pr: str, cc: str) -> dict[str, str]:
@@ -241,12 +230,33 @@ def url_file(links: dict[str, str], nome: str) -> str:
     return ""
 
 
+def file_collegati(principale: str, nomi_indice: list[str], links: dict[str, str]) -> tuple[str, list[str]]:
+    """(variante_am, allegati) di un atto.
+
+    Gli allegati compaiono solo nella pagina del comune, non nell'indice: hanno il nome del documento
+    seguito da "-at<n>" (es. 453965_DIMUNIC-01pe26a120d-at1.pdf). La variante AM ha "AM" al posto della "d" finale.
+    """
+    base = principale[:-4]
+    am = next((n for n in nomi_indice if n != principale and n[:-4].upper().endswith("AM")), "")
+    if not am and base.lower().endswith("d"):
+        candidato = f"{base[:-1]}AM.pdf".lower()
+        am = next((n for n in links if n.lower() == candidato), "")
+    allegati: list[tuple[int, str]] = []
+    pattern = re.compile(re.escape(base) + r"[-_]?at(\d+)\.pdf$", flags=re.IGNORECASE)
+    for nome in set(links) | set(nomi_indice):
+        m = pattern.match(nome)
+        if m:
+            allegati.append((int(m.group(1)), nome))
+    return am, [n for _, n in sorted(allegati)]
+
+
 def risolvi_atto(task: dict) -> dict | None:
     if _SCADENZA and time.time() > _SCADENZA:
         return None
     links = link_documenti_comune(task["anno"], task["regione"], task["provincia"], task["codice_catastale"])
     record = {k: v for k, v in task.items() if k not in ("tipo", "_nomi")}
-    principale, am, allegati = classifica_file(task["_nomi"])
+    principale = classifica_file(task["_nomi"])[0]
+    am, allegati = file_collegati(principale, task["_nomi"], links)
     record["nome_file_principale"] = principale
     record["url_documento"] = url_file(links, principale)
     record["url_variante_am"] = url_file(links, am)
