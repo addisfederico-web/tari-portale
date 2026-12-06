@@ -13,6 +13,22 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests
+      - name: Diagnostica modulo MEF (nuova_at)
+        run: |
+          python - <<'PY'
+          import re, requests
+          base = "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/"
+          s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0"
+          r = s.get(base + "sceltaanno.htm?lista=1&r=1&pagina=abruzzo.htm&pr=PE&cm=&cc=A120", timeout=60)
+          r.encoding = "latin-1"
+          html = r.text
+          i = html.find("<form")
+          print("=== FORM sceltaanno.htm ===")
+          print(html[i:html.find("</form>", i) + 7] if i >= 0 else html[:3000])
+          for m in re.finditer(r"<script[^>]*>(.*?)</script>", html, flags=re.S):
+              if "anno" in m.group(1) or "tributo" in m.group(1):
+                  print("=== SCRIPT ===", m.group(1)[:2000])
+          PY
       - name: Scarica un campione di delibere TARI
         run: |
           python - <<'PY'
