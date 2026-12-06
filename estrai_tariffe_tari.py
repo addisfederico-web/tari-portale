@@ -1,0 +1,212 @@
+"""Tariffe TARI per comune e anno, lette dalle delibere TARI (documento e allegati -atN).
+
+Usa i link risolti da scraper_tari.py (manifest_tari.json). Elabora solo le delibere TARI non ancora
+presenti nel riepilogo; i PDF vengono scaricati in una cartella temporanea ed eliminati subito dopo.
+"""
+
+import concurrent.futures
+import csv
+import json
+import os
+import re
+import shutil
+import tempfile
+import time
+from typing import Any, Dict, List
+
+import requests
+
+import tariffe_tari as tt
+
+MANIFEST_FILE = "manifest_tari.json"
+EXPORT_DIR = "export_tari"
+MAX_PAGINE_TABELLE = 60
+MAX_PAGINE_OCR = 15
+OCR_DPI = 200
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+
+COLONNE_TARIFFE = [
+    "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
+    "url_delibera", "file_fonte", "tipo_utenza", "componenti", "categoria_codice", "descrizione",
+    "quota_fissa", "quota_fissa_raw", "unita_quota_fissa", "quota_variabile", "quota_variabile_raw",
+    "unita_quota_variabile", "tariffa_totale", "modalita_estrazione",
+]
+COLONNE_RIEPILOGO = [
+    "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
+    "nome_file_principale", "url_delibera", "url_allegati", "stato_estrazione", "metodo", "tariffe_trovate",
+]
+
+
+def _scarica(sess: requests.Session, url: str, dest: str) -> bool:
+    for tentativo in range(2):
+        try:
+            r = sess.get(url, timeout=90)
+            if r.status_code == 200 and r.content[:4] == b"%PDF":
+                with open(dest, "wb") as f:
+                    f.write(r.content)
+                return True
+        except Exception:
+            time.sleep(2 * (tentativo + 1))
+    return False
+
+
+def _tariffe_pdf(path: str) -> tuple[List[Dict[str, Any]], str]:
+    """(tariffe, metodo) di un PDF: tabelle, poi testo, poi OCR per le scansioni."""
+    import pdfplumber
+
+    testo = ""
+    try:
+        with pdfplumber.open(path) as pdf:
+            pagine = pdf.pages[:MAX_PAGINE_TABELLE]
+            risultati: List[Dict[str, Any]] = []
+            for pg in pagine:
+                for tabella in pg.extract_tables():
+                    risultati += tt.tariffe_da_tabella(tabella)
+            if risultati:
+                return risultati, "tabella"
+            testo = "\n".join((pg.extract_text() or "") for pg in pagine)
+    except Exception:
+        pass
+
+    if len(re.sub(r"\s+", "", testo)) >= 200:
+        return tt.tariffe_da_testo(testo), "testo"
+
+    try:
+        import pytesseract
+        from pdf2image import convert_from_path
+
+        immagini = convert_from_path(path, dpi=OCR_DPI, first_page=1, last_page=MAX_PAGINE_OCR, thread_count=1)
+        testo_ocr = "\n".join(pytesseract.image_to_string(img, lang="ita", config="--psm 6") for img in immagini)
+        return tt.tariffe_da_testo(testo_ocr), "ocr"
+    except Exception:
+        return [], "nessun_testo"
+
+
+def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
+    scadenza = float(os.environ.get("SCADENZA_ESTRAZIONE_EPOCH") or 0)
+    if scadenza and time.time() > scadenza:
+        return None
+    urls = [atto["url_documento"]] + [atto.get(f"url_allegato_at{i}", "") for i in range(1, 4)]
+    urls += [u for u in (atto.get("altri_allegati") or "").split() if u]
+    urls = [u for u in urls if u]
+    cartella = tempfile.mkdtemp(prefix="tari_")
+    sess = requests.Session()
+    sess.headers.update(HEADERS)
+    try:
+        file_locali = []
+        for i, url in enumerate(urls):
+            dest = os.path.join(cartella, f"{i}.pdf")
+            if not _scarica(sess, url, dest):
+                return None  # download non riuscito: la delibera resta da fare al run successivo
+            file_locali.append((url, dest))
+
+        # Allegati prima del documento: di solito le tariffe sono negli allegati
+        ordine = file_locali[1:] + file_locali[:1]
+        tariffe: List[Dict[str, Any]] = []
+        metodi: List[str] = []
+        visti: set = set()
+        for url, path in ordine:
+            righe, metodo = _tariffe_pdf(path)
+            metodi.append(metodo)
+            for r in righe:
+                if not r.get("quota_fissa") and not r.get("quota_variabile"):
+                    continue  # righe a zero (categorie non presenti nel comune)
+                chiave = (r["tipo_utenza"], r["componenti"], r["categoria_codice"] or r["descrizione"], r["quota_fissa_raw"], r["quota_variabile_raw"])
+                if chiave in visti:
+                    continue
+                visti.add(chiave)
+                tariffe.append({**r, "file_fonte": url, "modalita_estrazione": metodo})
+        return {"atto": atto, "tariffe": tariffe, "metodo": "+".join(sorted(set(metodi)))}
+    finally:
+        shutil.rmtree(cartella, ignore_errors=True)
+
+
+def _leggi_csv(path: str) -> List[Dict[str, str]]:
+    if not os.path.exists(path):
+        return []
+    with open(path, "r", encoding="utf-8") as f:
+        return list(csv.DictReader(f, delimiter=";"))
+
+
+def _scrivi_csv(path: str, colonne: List[str], righe: List[Dict[str, Any]]) -> None:
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = f"{path}.tmp"
+    with open(tmp, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=colonne, delimiter=";", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(righe)
+    os.replace(tmp, path)
+
+
+def _numero_csv(v: Any) -> Any:
+    return "" if v in ("", None) else round(float(v), 6)
+
+
+def main() -> None:
+    anni = [a for a in re.split(r"[\s,;]+", os.environ.get("ANNI_TARI", "")) if a]
+    max_atti = int(os.environ.get("MAX_ATTI_PER_RUN") or 0)
+    workers = int(os.environ.get("EXTRACT_WORKERS") or min(4, os.cpu_count() or 2))
+    with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
+        atti = json.load(f).get("atti", {})
+
+    for anno in anni:
+        path_tar = os.path.join(EXPORT_DIR, anno, f"tariffe_tari_{anno}.csv")
+        path_riep = os.path.join(EXPORT_DIR, anno, f"riepilogo_tariffe_tari_{anno}.csv")
+        riepilogo = {r["nome_file_principale"]: r for r in _leggi_csv(path_riep)}
+        tariffe = _leggi_csv(path_tar)
+
+        da_fare = [
+            a for k, a in atti.items()
+            if k.startswith(f"D|{anno}|") and a.get("tributo", "").strip().upper() == "TARI"
+            and a.get("link_completi") and a["nome_file_principale"] not in riepilogo
+        ]
+        if max_atti:
+            da_fare = da_fare[:max_atti]
+        print(f"[{anno}] delibere TARI da elaborare: {len(da_fare)} (già nel riepilogo: {len(riepilogo)})", flush=True)
+        if not da_fare:
+            continue
+
+        fatti = 0
+        with concurrent.futures.ProcessPoolExecutor(max_workers=workers) as ex:
+            for esito in ex.map(elabora_delibera, da_fare, chunksize=1):
+                if esito is None:
+                    continue
+                a = esito["atto"]
+                base = {
+                    "codice_catastale": a["codice_catastale"], "comune": a["comune"], "provincia": a["provincia"],
+                    "regione": a["regione"], "anno": a["anno"], "numero_delibera": a["numero_atto"],
+                    "data_delibera": a["data_atto"],
+                }
+                for r in esito["tariffe"]:
+                    domestica = r["tipo_utenza"].startswith("domestica")
+                    tariffe.append({
+                        **base, "url_delibera": a["url_documento"], "file_fonte": r["file_fonte"],
+                        "tipo_utenza": r["tipo_utenza"], "componenti": r["componenti"],
+                        "categoria_codice": r["categoria_codice"], "descrizione": r["descrizione"],
+                        "quota_fissa": _numero_csv(r["quota_fissa"]), "quota_fissa_raw": r["quota_fissa_raw"],
+                        "unita_quota_fissa": "euro_mq",
+                        "quota_variabile": _numero_csv(r["quota_variabile"]), "quota_variabile_raw": r["quota_variabile_raw"],
+                        "unita_quota_variabile": "euro_anno" if domestica else "euro_mq",
+                        "tariffa_totale": _numero_csv(r["tariffa_totale"]),
+                        "modalita_estrazione": r["modalita_estrazione"],
+                    })
+                allegati = [a.get(f"url_allegato_at{i}", "") for i in range(1, 4)] + (a.get("altri_allegati") or "").split()
+                riepilogo[a["nome_file_principale"]] = {
+                    **base, "nome_file_principale": a["nome_file_principale"], "url_delibera": a["url_documento"],
+                    "url_allegati": " ".join(u for u in allegati if u),
+                    "stato_estrazione": "ok" if esito["tariffe"] else "nessuna_tariffa_riconosciuta",
+                    "metodo": esito["metodo"], "tariffe_trovate": len(esito["tariffe"]),
+                }
+                fatti += 1
+                if fatti % 50 == 0:
+                    print(f"  [{anno}] elaborate {fatti}/{len(da_fare)}", flush=True)
+
+        chiave_ord = lambda r: (r["codice_catastale"], r.get("nome_file_principale") or r.get("url_delibera", ""))
+        _scrivi_csv(path_riep, COLONNE_RIEPILOGO, sorted(riepilogo.values(), key=chiave_ord))
+        _scrivi_csv(path_tar, COLONNE_TARIFFE, sorted(tariffe, key=lambda r: (r["codice_catastale"], r["url_delibera"], r["tipo_utenza"], str(r["componenti"]), str(r["categoria_codice"]))))
+        ok = sum(1 for r in riepilogo.values() if r["stato_estrazione"] == "ok")
+        print(f"  [{anno}] elaborate ora: {fatti} | delibere con tariffe: {ok}/{len(riepilogo)} | righe tariffe: {len(tariffe)}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

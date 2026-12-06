@@ -1,7 +1,8 @@
 name: Aggiorna TARI e altri tributi
 
-# Ogni giorno controlla gli indici MEF (nuova_at) di tutti gli anni, dal 2014 all'anno prossimo,
-# e aggiunge ai CSV i link degli atti nuovi o non ancora risolti. Gli atti già completi non vengono rifatti.
+# Ogni giorno controlla gli indici MEF (nuova_at) di tutti gli anni, dal 2014 all'anno prossimo:
+# aggiunge ai CSV i link degli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate.
+# Atti e delibere già fatti non vengono rifatti; i PDF vengono eliminati subito dopo la lettura.
 on:
   schedule:
     - cron: "43 3 * * *"
@@ -19,6 +20,8 @@ env:
   # Repo pubblica: minuti di Actions illimitati. Repo privata: si resta nei minuti del piano.
   MINUTI_MASSIMI_PUBBLICA: "300"
   MINUTI_MASSIMI_PRIVATA: "50"
+  # Delibere TARI per blocco: dopo ogni blocco i CSV vengono salvati
+  DELIBERE_PER_BLOCCO: "150"
 
 jobs:
   aggiorna-tari:
@@ -35,11 +38,16 @@ jobs:
           python-version: "3.11"
           cache: "pip"
 
+      - name: Installa dipendenze di sistema per OCR e PDF
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
+
       - name: Installa dipendenze Python
         run: |
           pip install -r requirements.txt
 
-      - name: Aggiorna link di delibere e regolamenti
+      - name: Aggiorna link e tariffe
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -58,19 +66,34 @@ jobs:
           export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
           FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
 
-          # Un anno alla volta, con salvataggio dopo ognuno
+          export MAX_ATTI_PER_RUN="$DELIBERE_PER_BLOCCO"
+          salva() {
+            git add -A export_tari indici_tari_csv manifest_tari.json
+            if git diff --cached --quiet; then return 1; fi
+            git commit -q -m "$1"
+            git pull -q --rebase origin main
+            git push -q origin main
+          }
+
+          # Un anno alla volta: prima i link, poi le tariffe TARI a blocchi
           for ANNO in $ANNI_TARI; do
             [ "$SECONDS" -ge "$FINE" ] && { echo "Tempo massimo raggiunto: si riprende al prossimo run."; break; }
             export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
-            echo "::group::Anno $ANNO"
+            echo "::group::Anno $ANNO: link"
             ANNI_TARI="$ANNO" python scraper_tari.py
             echo "::endgroup::"
-            git add -A export_tari indici_tari_csv manifest_tari.json
-            if ! git diff --cached --quiet; then
-              git commit -q -m "Aggiorna link TARI e altri tributi $ANNO"
-              git pull -q --rebase origin main
-              git push -q origin main
-            fi
+            salva "Aggiorna link TARI e altri tributi $ANNO" || true
+
+            BLOCCO=0
+            while [ "$SECONDS" -lt "$FINE" ]; do
+              BLOCCO=$(( BLOCCO + 1 ))
+              # L'OCR può sforare di poco: oltre, le delibere restano per il run successivo
+              export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
+              echo "::group::Anno $ANNO: tariffe, blocco $BLOCCO"
+              ANNI_TARI="$ANNO" python estrai_tariffe_tari.py
+              echo "::endgroup::"
+              salva "Aggiorna tariffe TARI $ANNO (blocco $BLOCCO)" || break
+            done
           done
 
       - name: Salva i progressi anche se il run è stato interrotto
