@@ -13,47 +13,35 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests
-      - name: Verifica link dal sito MEF (nuova_at)
+      - name: Scarica un campione di delibere TARI di anni diversi
         run: |
           pip install beautifulsoup4
           python - <<'PY'
+          import os, random, re
           import scraper_tari as s
-          for anno, reg, pr, cc in [("2026", "Abruzzo", "PE", "A120"), ("2027", "Abruzzo", "AQ", "G766"), ("2020", "Lombardia", "MI", "F205")]:
-              links = s.link_documenti_comune(anno, reg, pr, cc)
-              print(anno, cc, len(links), "link")
-              for n, u in list(links.items())[:6]:
-                  print("   ", n, u[-90:])
-          PY
-      - name: Scarica un campione di delibere TARI
-        run: |
-          python - <<'PY'
-          import csv, glob, os, random, re, requests
-          random.seed(7)
-          righe = []
-          for p in glob.glob("export_tari/*/link_delibere_tari_*.csv"):
-              righe += [r for r in csv.DictReader(open(p, encoding="utf-8"), delimiter=";") if "TARI" in r["tributo"].upper()]
-          per_anno = {}
-          for r in righe:
-              per_anno.setdefault(r["anno"], []).append(r)
-          scelti = []
-          for anno, rr in sorted(per_anno.items()):
-              scelti += random.sample(rr, min(len(rr), 8))
+          random.seed(11)
           os.makedirs("campioni", exist_ok=True)
-          s = requests.Session()
-          s.headers["User-Agent"] = "Mozilla/5.0"
-          for r in scelti:
-              for col in ["url_documento", "url_variante_am", "url_allegato_at1", "url_allegato_at2", "url_allegato_at3"]:
-                  url = r.get(col)
-                  if not url:
-                      continue
-                  nome = re.search(r"nome=([^&]+)", url).group(1)
-                  try:
-                      c = s.get(url, timeout=60).content
-                  except Exception as e:
-                      print("errore", nome, e); continue
-                  if c[:4] == b"%PDF":
-                      open(f"campioni/{r['anno']}_{r['codice_catastale']}_{nome}", "wb").write(c)
-              print(r["anno"], r["comune"], r["tributo"], r["nome_file_principale"])
+          sess = s.get_session()
+          for anno in ["2026", "2025", "2023", "2021", "2019", "2017", "2015"]:
+              righe = s.scarica_indice(anno, "D") or []
+              tari = [r for r in righe if s._get_ci(r, "DESCRIZIONE_TRIBUTO").upper() == "TARI"]
+              print(anno, "delibere TARI nell'indice:", len(tari))
+              for r in random.sample(tari, min(6, len(tari))):
+                  cc = s._get_ci(r, "CODICE_CATASTALE")
+                  links = s.link_documenti_comune(anno, s._get_ci(r, "REGIONE"), s._get_ci(r, "PR"), cc)
+                  principale = s.classifica_file(s.nomi_pdf_riga(r))[0]
+                  am, allegati = s.file_collegati(principale, s.nomi_pdf_riga(r), links)
+                  for nome in [principale] + allegati:
+                      url = s.url_file(links, nome)
+                      if not url:
+                          print("   senza link:", nome); continue
+                      try:
+                          c = sess.get(url, timeout=90).content
+                      except Exception as e:
+                          print("   errore", nome, e); continue
+                      if c[:4] == b"%PDF":
+                          open(f"campioni/{anno}_{cc}_{nome}", "wb").write(c)
+                  print("  ", anno, s._get_ci(r, "COMUNE"), principale, "allegati:", len(allegati))
           print(len(os.listdir("campioni")), "file")
           PY
       - uses: actions/upload-artifact@v6
