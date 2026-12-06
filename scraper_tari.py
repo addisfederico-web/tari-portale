@@ -1,14 +1,24 @@
+"""Link di delibere e regolamenti degli "altri tributi" (TARI, imposta di soggiorno, canone unico, ...)
+pubblicati dal MEF (sezione nuova_at), per comune e anno.
+
+Per ogni atto vengono risolti i link con key (una sola richiesta per comune, anno e tipo di atto)
+del documento principale, della variante AM e degli allegati AT1, AT2, AT3, ...
+"""
+
+import concurrent.futures
 import csv
 import datetime
-import hashlib
 import io
 import json
 import os
 import re
+import threading
 import time
-from urllib.parse import urljoin, urlencode
-from bs4 import BeautifulSoup
+from urllib.parse import unquote, urljoin
+
 import requests
+from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
 
 HOST = "https://www1.finanze.gov.it"
 BASE_PATH = "/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/"
@@ -17,11 +27,11 @@ CSV_ENDPOINT = BASE_DIR_URL + "dati/download_csv_nuova_at.php"
 DOWNLOAD_LIB_URL = BASE_DIR_URL + "download_lib.php"
 RISULTATO_URL = BASE_DIR_URL + "risultato.htm"
 
-OUTPUT_ATTI_DIR = "atti_tari"
 INDICI_DIR = "indici_tari_csv"
 EXPORT_DIR = "export_tari"
 MANIFEST_FILE = "manifest_tari.json"
-SAVE_EVERY_N_PDFS = 10
+DEFAULT_WORKERS = 6
+NUMERO_ALLEGATI_CSV = 3  # colonne url_allegato_at1..at3; gli eventuali successivi in "altri_allegati"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -56,16 +66,42 @@ MAPPA_PAGINA_REGIONE = {
     "veneto": "veneto.htm",
 }
 
-TRIBUTI_TARGET = [
-    ("tari", r"(?:\btari\b|rifiuti|utenze\s+domestic|utenze\s+non\s+domestic|tariff[ae]\s+rifiuti)"),
-    ("imposta_soggiorno", r"(?:imposta\s+(?:di\s+)?soggiorno|contributo\s+soggiorno|strutture\s+ricettiv)"),
-    ("canone_unico", r"(?:canone\s+unico|816|160/2019|occupazione\s+suolo|diffusione\s+messaggi)"),
+TIPI_ATTO = {"R": "regolamenti", "D": "delibere"}
+
+COLONNE_CSV = [
+    "codice_catastale",
+    "comune",
+    "provincia",
+    "regione",
+    "anno",
+    "tributo",
+    "numero_atto",
+    "data_atto",
+    "data_pubblicazione",
+    "nome_file_principale",
+    "url_documento",
+    "url_variante_am",
+] + [f"url_allegato_at{i}" for i in range(1, NUMERO_ALLEGATI_CSV + 1)] + [
+    "altri_allegati",
+    "note",
 ]
 
+_THREAD_LOCAL = threading.local()
+_LOCK = threading.Lock()
+_CACHE_LINK_COMUNE: dict[tuple[str, str, str], dict[str, str]] = {}
+_SCADENZA: float = 0.0
+_DIAGNOSTICA_STAMPATA = False
 
-def clean_name(text: str) -> str:
-    text = re.sub(r'[\\/*?:"<>|]', "_", (text or "").strip())
-    return re.sub(r"\s+", "_", text)
+
+def get_session() -> requests.Session:
+    sess = getattr(_THREAD_LOCAL, "session", None)
+    if sess is None:
+        sess = requests.Session()
+        adapter = HTTPAdapter(pool_connections=16, pool_maxsize=16, max_retries=1)
+        sess.mount("https://", adapter)
+        sess.headers.update(HEADERS)
+        _THREAD_LOCAL.session = sess
+    return sess
 
 
 def _get_ci(row: dict, *candidates: str) -> str:
@@ -74,356 +110,246 @@ def _get_ci(row: dict, *candidates: str) -> str:
         val = lowered.get(cand.upper(), "")
         if val:
             return val
-    for k, v in lowered.items():
-        if v and any(cand.upper() in k for cand in candidates):
-            return v
     return ""
 
 
-def classifica_tributo_riga(row: dict) -> str:
-    testo_riga = " ".join(f"{k or ''} {v or ''}" for k, v in row.items())
-    for cod, pattern in TRIBUTI_TARGET:
-        if re.search(pattern, testo_riga, flags=re.IGNORECASE):
-            return cod
-    return "altro_atto_tari"
+def leggi_intero_env(nome_var: str, predefinito: int) -> int:
+    try:
+        val = int((os.environ.get(nome_var) or "").strip())
+        return val if val > 0 else predefinito
+    except ValueError:
+        return predefinito
 
 
-def estrai_nomi_pdf(row: dict) -> list[str]:
-    nomi = []
-    for col_name, val in row.items():
-        if col_name and any(k in col_name.upper() for k in ("FILE", "PDF", "ATTO", "DOC", "LINK", "URL", "ALL", "AT1", "AT2")) and val:
-            for part in re.split(r"[,;\s]+", val):
-                fn = part.strip().strip('"').strip("'")
-                if fn.lower().endswith(".pdf") or fn.startswith("http"):
-                    if fn not in nomi:
-                        nomi.append(fn)
-    return nomi
+def risolvi_anni_target() -> list[str]:
+    raw = (os.environ.get("ANNI_TARI") or "").strip()
+    anni = [a for a in re.split(r"[\s,;]+", raw) if a]
+    if anni:
+        return anni
+    anno_corrente = datetime.date.today().year
+    return [str(y) for y in range(anno_corrente + 1, 2013, -1)]
 
 
 def load_manifest() -> dict:
     if os.path.exists(MANIFEST_FILE):
         with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
-        data.setdefault("files", {})
-        data.setdefault("csv_hashes", {})
-        data.setdefault("regolamenti_links", {})
-        return data
-    return {"files": {}, "csv_hashes": {}, "regolamenti_links": {}}
+    else:
+        data = {}
+    return {"atti": data.get("atti", {})}
 
 
-def save_manifest(manifest: dict):
-    with open(MANIFEST_FILE, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=2, ensure_ascii=False)
+def save_manifest(manifest: dict) -> None:
+    with _LOCK:
+        tmp_path = f"{MANIFEST_FILE}.tmp"
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(manifest, f, indent=1, ensure_ascii=False, sort_keys=True)
+        os.replace(tmp_path, MANIFEST_FILE)
 
 
-def recupera_url_con_key(
-    session: requests.Session, anno: str, regione: str, pr: str, cc: str, nome_file: str, tipo_cod: str = "D"
-) -> str:
-    pagina_htm = MAPPA_PAGINA_REGIONE.get((regione or "").lower().strip(), "sceltaregione.htm")
+def nomi_pdf_riga(row: dict) -> list[str]:
+    """Tutti i nomi di file PDF citati nella riga dell'indice (documento, AM, allegati)."""
+    nomi: list[str] = []
+    for valore in row.values():
+        for parte in re.split(r"[,;\s|]+", valore or ""):
+            nome = parte.strip().strip('"').strip("'")
+            if nome.lower().endswith(".pdf") and nome not in nomi:
+                nomi.append(nome)
+    return nomi
+
+
+def classifica_file(nomi: list[str]) -> tuple[str, str, list[str]]:
+    """(principale, variante_am, allegati_ordinati) a partire dai nomi dei file.
+
+    Convenzione MEF: "<id>_CIMUNIC-<...>d.pdf" è il documento, "...AM.pdf" la sua variante,
+    gli allegati riportano "AT<n>" nel nome.
+    """
+    am = ""
+    allegati: list[tuple[int, str]] = []
+    altri: list[str] = []
+    for nome in nomi:
+        base = nome[:-4]
+        m_at = re.search(r"AT(\d+)$", base, flags=re.IGNORECASE)
+        if m_at:
+            allegati.append((int(m_at.group(1)), nome))
+        elif base.upper().endswith("AM"):
+            am = am or nome
+        else:
+            altri.append(nome)
+    principale = altri[0] if altri else am
+    if principale == am:
+        am = ""
+    allegati_ordinati = [n for _, n in sorted(allegati)] + altri[1:]
+    return principale, am, allegati_ordinati
+
+
+def link_documenti_comune(anno: str, regione: str, pr: str, cc: str, tipo_cod: str) -> dict[str, str]:
+    """Una sola POST a risultato.htm per (anno, tipo, comune): {nome_file: url_con_key}."""
+    global _DIAGNOSTICA_STAMPATA
+    chiave = (anno, tipo_cod, cc)
+    with _LOCK:
+        if chiave in _CACHE_LINK_COMUNE:
+            return _CACHE_LINK_COMUNE[chiave]
+
     payload = {
         "anno": anno,
         "lista": "1",
         "r": "1",
-        "pagina": pagina_htm,
+        "pagina": MAPPA_PAGINA_REGIONE.get((regione or "").lower().strip(), "sceltaregione.htm"),
         "cm": "",
         "pr": pr,
         "cc": cc,
         "tipo": tipo_cod,
         "DOWNLOAD": "Procedi",
     }
+    links: dict[str, str] = {}
     try:
-        r = session.post(RISULTATO_URL, data=payload, headers=HEADERS, timeout=20)
+        r = get_session().post(RISULTATO_URL, data=payload, timeout=25)
         r.raise_for_status()
         r.encoding = "latin-1"
         soup = BeautifulSoup(r.text, "html.parser")
         for a in soup.find_all("a", href=True):
             href = a["href"]
-            if "download_lib.php" in href and nome_file in href:
-                return urljoin(RISULTATO_URL, href)
-        for a in soup.find_all("a", href=True):
-            href = a["href"]
-            if nome_file.lower().endswith(".pdf") and nome_file.lower() in href.lower():
-                return urljoin(RISULTATO_URL, href)
-    except Exception:
-        pass
+            m = re.search(r"[?&]nome=([^&]+)", href)
+            if "download_lib.php" in href and m:
+                links[unquote(m.group(1)).strip()] = urljoin(RISULTATO_URL, href)
+        if not links and not _DIAGNOSTICA_STAMPATA:
+            _DIAGNOSTICA_STAMPATA = True
+            testo = re.sub(r"\s+", " ", soup.get_text(" "))[:600]
+            print(f"  [diagnostica] nessun link in risultato.htm per {cc} {anno} {tipo_cod}: {testo}", flush=True)
+    except Exception as e:
+        print(f"  [diagnostica] risultato.htm non raggiungibile per {cc} {anno} {tipo_cod}: {e}", flush=True)
+        return {}
+
+    with _LOCK:
+        _CACHE_LINK_COMUNE[chiave] = links
+    return links
+
+
+def url_file(links: dict[str, str], nome: str) -> str:
+    if not nome:
+        return ""
+    if nome in links:
+        return links[nome]
+    for n, url in links.items():
+        if n.lower() == nome.lower():
+            return url
     return ""
 
 
-def costruisci_url_documento(
-    session: requests.Session, anno: str, regione: str, pr: str, cc: str, nome_o_url: str, tipo_cod: str
-) -> str:
-    if nome_o_url.startswith("http"):
-        return nome_o_url
-    url_risolta = recupera_url_con_key(session, anno, regione, pr, cc, nome_o_url, tipo_cod=tipo_cod)
-    if url_risolta:
-        return url_risolta
-    return f"{DOWNLOAD_LIB_URL}?{urlencode({'nome': nome_o_url})}"
+def risolvi_atto(task: dict) -> dict | None:
+    if _SCADENZA and time.time() > _SCADENZA:
+        return None
+    links = link_documenti_comune(task["anno"], task["regione"], task["provincia"], task["codice_catastale"], task["tipo"])
+    record = {k: v for k, v in task.items() if k not in ("tipo", "_nomi")}
+    principale, am, allegati = classifica_file(task["_nomi"])
+    record["nome_file_principale"] = principale
+    record["url_documento"] = url_file(links, principale)
+    record["url_variante_am"] = url_file(links, am)
+    url_allegati = [url_file(links, n) for n in allegati]
+    for i in range(NUMERO_ALLEGATI_CSV):
+        record[f"url_allegato_at{i + 1}"] = url_allegati[i] if i < len(url_allegati) else ""
+    record["altri_allegati"] = " ".join(u for u in url_allegati[NUMERO_ALLEGATI_CSV:] if u)
+    record["link_completi"] = bool(record["url_documento"]) and all(url_allegati) and (not am or bool(record["url_variante_am"]))
+    return record
 
 
-def verifica_varianti_allegati_tari(
-    session: requests.Session, anno: str, regione: str, pr: str, cc: str, nome_file: str, tipo_cod: str = "R"
-) -> dict[str, str]:
-    """Verifica varianti AM.pdf e allegati comuni (-AT1.pdf, -AT2.pdf)."""
-    trovati: dict[str, str] = {}
-    if not nome_file.lower().endswith(".pdf"):
-        return trovati
-    base = nome_file[:-4]
-    candidati = []
-    if not base.lower().endswith("am"):
-        candidati.append(("am", f"{base}AM.pdf"))
-    for suffix in ("-AT1.pdf", "-AT2.pdf", "_AT1.pdf", "_AT2.pdf", "AT1.pdf", "AT2.pdf"):
-        if not base.lower().endswith(suffix[:-4].lower()):
-            candidati.append((suffix.strip("-_").replace(".pdf", "").lower(), f"{base}{suffix}"))
-
-    for etichetta, nome_var in candidati:
-        url_key = recupera_url_con_key(session, anno, regione, pr, cc, nome_var, tipo_cod=tipo_cod)
-        if url_key:
-            trovati[etichetta] = url_key
-            continue
-        url_dir = f"{DOWNLOAD_LIB_URL}?{urlencode({'nome': nome_var})}"
-        try:
-            resp = session.head(url_dir, headers=HEADERS, timeout=10, allow_redirects=True)
-            ctype = (resp.headers.get("Content-Type") or "").lower()
-            if resp.status_code == 200 and ("pdf" in ctype or "octet-stream" in ctype):
-                trovati[etichetta] = url_dir
-        except Exception:
-            pass
-    return trovati
+def scarica_indice(anno: str, tipo_cod: str) -> list[dict] | None:
+    try:
+        r = get_session().get(CSV_ENDPOINT, params={"tipo": tipo_cod, "anno": anno}, timeout=90)
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  Indice {TIPI_ATTO[tipo_cod]} {anno} non disponibile: {e}", flush=True)
+        return None
+    raw = r.content
+    if len(raw) < 100 or b"CODICE_CATASTALE" not in raw[:1000]:
+        print(f"  Nessun dato valido nell'indice {TIPI_ATTO[tipo_cod]} {anno}", flush=True)
+        return None
+    os.makedirs(INDICI_DIR, exist_ok=True)
+    with open(os.path.join(INDICI_DIR, f"tari_{TIPI_ATTO[tipo_cod]}_{anno}.csv"), "wb") as f:
+        f.write(raw)
+    return list(csv.DictReader(io.StringIO(raw.decode("latin-1", errors="replace")), delimiter=";"))
 
 
-def scarica_pdf(
-    session: requests.Session, anno: str, regione: str, pr: str, cc: str, nome_file: str, tipo_cod: str = "D"
-) -> bytes:
-    r = session.get(DOWNLOAD_LIB_URL, params={"nome": nome_file}, headers=HEADERS, timeout=30)
-    if r.status_code == 200 and r.content.lstrip()[:4] == b"%PDF":
-        return r.content
-
-    url_con_key = recupera_url_con_key(session, anno, regione, pr, cc, nome_file, tipo_cod=tipo_cod)
-    if url_con_key:
-        r2 = session.get(url_con_key, headers=HEADERS, timeout=30)
-        r2.raise_for_status()
-        if r2.content.lstrip()[:4] == b"%PDF" or len(r2.content) > 500:
-            return r2.content
-    return b""
-
-
-def salva_csv_regolamenti_tari_anno(anno: str, items: list[dict]):
-    anno_dir = os.path.join(EXPORT_DIR, str(anno))
+def salva_csv_anno(tipo_cod: str, anno: str, atti: dict) -> None:
+    anno_dir = os.path.join(EXPORT_DIR, anno)
     os.makedirs(anno_dir, exist_ok=True)
-    csv_path = os.path.join(anno_dir, f"link_regolamenti_tari_{anno}.csv")
-    fieldnames = [
-        "codice_catastale",
-        "comune",
-        "provincia",
-        "regione",
-        "anno",
-        "tributo",
-        "numero_atto",
-        "data_atto",
-        "data_pubblicazione",
-        "nome_file_principale",
-        "url_regolamento",
-        "url_variante_am",
-        "url_allegato_at1",
-        "url_allegato_at2",
-        "note",
-    ]
-    with open(csv_path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        for item in sorted(
-            items,
-            key=lambda x: (x.get("codice_catastale", ""), x.get("nome_file_principale", "")),
-        ):
-            writer.writerow({k: item.get(k, "") for k in fieldnames})
+    righe = sorted(
+        (v for k, v in atti.items() if k.startswith(f"{tipo_cod}|{anno}|")),
+        key=lambda x: (x.get("codice_catastale", ""), x.get("tributo", ""), x.get("nome_file_principale", "")),
+    )
+    path = os.path.join(anno_dir, f"link_{TIPI_ATTO[tipo_cod]}_tari_{anno}.csv")
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=COLONNE_CSV, delimiter=";", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(righe)
 
 
 def main():
-    os.makedirs(OUTPUT_ATTI_DIR, exist_ok=True)
-    os.makedirs(INDICI_DIR, exist_ok=True)
-    os.makedirs(EXPORT_DIR, exist_ok=True)
-
+    global _SCADENZA
     manifest = load_manifest()
-    files_db = manifest.setdefault("files", {})
-    csv_hashes = manifest.setdefault("csv_hashes", {})
-    regolamenti_links = manifest.setdefault("regolamenti_links", {})
+    atti = manifest["atti"]
+    workers = leggi_intero_env("SCRAPER_WORKERS", DEFAULT_WORKERS)
+    max_minuti = leggi_intero_env("MAX_MINUTI_SCRAPER", 0)
+    _SCADENZA = time.time() + max_minuti * 60 if max_minuti else 0.0
+    completo = True
 
-    anno_corrente = datetime.date.today().year
-    anni_env = os.environ.get("ANNI_TARI", "").strip()
-    if anni_env:
-        anni = [a.strip() for a in anni_env.split(",") if a.strip()]
-    else:
-        anni = [str(y) for y in range(anno_corrente + 1, 2013, -1)]
+    anni = risolvi_anni_target()
+    print(f"Anni: {', '.join(anni)} | workers={workers}", flush=True)
 
-    nuove_delibere = 0
-    nuovi_link_reg = 0
-
-    with requests.Session() as session:
-        for anno in anni:
-            # 1. REGOLAMENTI (tipo=R): solo link in export_tari/<anno>/link_regolamenti_tari_<anno>.csv
-            csv_key_r = f"{anno}_R"
-            print(f"[TARI REGOLAMENTI - SOLO LINK] Indice CSV {anno}...", flush=True)
-            try:
-                r_csv_r = session.get(
-                    CSV_ENDPOINT, params={"tipo": "R", "anno": anno}, headers=HEADERS, timeout=60
-                )
-                r_csv_r.raise_for_status()
-                raw_r = r_csv_r.content
-                if len(raw_r) >= 100 and b"CODICE_CATASTALE" in raw_r[:1000]:
-                    hash_r = hashlib.sha256(raw_r).hexdigest()
-                    csv_path_r = os.path.join(INDICI_DIR, f"tari_regolamenti_{anno}.csv")
-                    with open(csv_path_r, "wb") as f:
-                        f.write(raw_r)
-
-                    testo_r = raw_r.decode("latin-1", errors="replace")
-                    reader_r = csv.DictReader(io.StringIO(testo_r), delimiter=";")
-                    for row in reader_r:
-                        cc = _get_ci(row, "CODICE_CATASTALE", "COD_CATASTALE")
-                        comune = _get_ci(row, "COMUNE", "DENOMINAZIONE_COMUNE")
-                        pr = _get_ci(row, "PR", "PROVINCIA")
-                        regione = _get_ci(row, "REGIONE", "DENOMINAZIONE_REGIONE")
-                        if not regione and not cc:
-                            continue
-
-                        tributo_r = classifica_tributo_riga(row)
-                        nomi_reg = estrai_nomi_pdf(row)
-                        for fn in nomi_reg:
-                            reg_key = f"{cc}_{anno}_{fn}"
-                            if reg_key in regolamenti_links:
-                                continue
-                            url_reg = costruisci_url_documento(session, anno, regione, pr, cc, fn, tipo_cod="R")
-                            varianti = verifica_varianti_allegati_tari(session, anno, regione, pr, cc, fn, tipo_cod="R")
-
-                            regolamenti_links[reg_key] = {
-                                "codice_catastale": cc,
-                                "comune": comune,
-                                "provincia": pr,
-                                "regione": regione,
-                                "anno": anno,
-                                "tributo": tributo_r,
-                                "numero_atto": _get_ci(row, "NUMERO", "N_DELIBERA", "NUM_ATTO"),
-                                "data_atto": _get_ci(row, "DATA_DELIBERA", "DATA_ATTO", "DATA"),
-                                "data_pubblicazione": _get_ci(row, "DATA_PUBBLICAZIONE", "DATA_PUBB"),
-                                "nome_file_principale": fn,
-                                "url_regolamento": url_reg,
-                                "url_variante_am": varianti.get("am", ""),
-                                "url_allegato_at1": varianti.get("at1", ""),
-                                "url_allegato_at2": varianti.get("at2", ""),
-                                "note": _get_ci(row, "NOTE", "OGGETTO", "DESCRIZIONE"),
-                            }
-                            nuovi_link_reg += 1
-                            time.sleep(0.01)
-
-                    csv_hashes[csv_key_r] = hash_r
-                    items_anno = [v for v in regolamenti_links.values() if str(v.get("anno")) == anno]
-                    salva_csv_regolamenti_tari_anno(anno, items_anno)
-                    save_manifest(manifest)
-            except Exception as e:
-                print(f"  Indice regolamenti TARI non disponibile per {anno}: {e}", flush=True)
-
-            # 2. DELIBERE / TARIFFE (tipo=D): scarica PDF per TARI, Imposta soggiorno, Canone unico
-            csv_key_d = f"{anno}_D"
-            print(f"[TARI DELIBERE - TARI / SOGGIORNO / CANONE UNICO] Indice CSV {anno}...", flush=True)
-            try:
-                r_csv_d = session.get(
-                    CSV_ENDPOINT, params={"tipo": "D", "anno": anno}, headers=HEADERS, timeout=60
-                )
-                r_csv_d.raise_for_status()
-            except Exception as e:
-                print(f"  Indice delibere TARI non disponibile per {anno}: {e}", flush=True)
+    for anno in anni:
+        for tipo_cod in ("R", "D"):
+            righe = scarica_indice(anno, tipo_cod)
+            if righe is None:
                 continue
+            if righe:
+                print(f"[{anno} {TIPI_ATTO[tipo_cod]}] colonne indice: {';'.join(righe[0].keys())}", flush=True)
 
-            raw_d = r_csv_d.content
-            if len(raw_d) < 100 or b"CODICE_CATASTALE" not in raw_d[:1000]:
-                print(f"  Nessun dato valido nel CSV delibere TARI {anno}", flush=True)
-                continue
-
-            nuovo_hash_d = hashlib.sha256(raw_d).hexdigest()
-            if csv_hashes.get(csv_key_d) == nuovo_hash_d:
-                print(f"  [INVARIATO] CSV delibere TARI {anno} già aggiornato.", flush=True)
-                continue
-
-            csv_path_d = os.path.join(INDICI_DIR, f"tari_delibere_{anno}.csv")
-            with open(csv_path_d, "wb") as f:
-                f.write(raw_d)
-
-            testo_d = raw_d.decode("latin-1", errors="replace")
-            reader_d = csv.DictReader(io.StringIO(testo_d), delimiter=";")
-            scaricati_anno = 0
-
-            for row in reader_d:
-                cc = _get_ci(row, "CODICE_CATASTALE", "COD_CATASTALE")
-                comune = _get_ci(row, "COMUNE", "DENOMINAZIONE_COMUNE")
-                pr = _get_ci(row, "PR", "PROVINCIA")
-                regione = _get_ci(row, "REGIONE", "DENOMINAZIONE_REGIONE")
-                if not regione:
+            tasks = []
+            for row in righe:
+                cc = _get_ci(row, "CODICE_CATASTALE")
+                nomi = nomi_pdf_riga(row)
+                if not cc or not nomi:
                     continue
+                principale = classifica_file(nomi)[0]
+                chiave = f"{tipo_cod}|{anno}|{cc}|{principale}"
+                if atti.get(chiave, {}).get("link_completi"):
+                    continue
+                tasks.append({
+                    "_chiave": chiave,
+                    "_nomi": nomi,
+                    "tipo": tipo_cod,
+                    "codice_catastale": cc,
+                    "comune": _get_ci(row, "COMUNE"),
+                    "provincia": _get_ci(row, "PR", "PROVINCIA"),
+                    "regione": _get_ci(row, "REGIONE"),
+                    "anno": anno,
+                    "tributo": _get_ci(row, "DESCRIZIONE_TRIBUTO", "TRIBUTO"),
+                    "numero_atto": _get_ci(row, "NUMERO"),
+                    "data_atto": _get_ci(row, "DATA_REGOLAMENTO", "DATA_DELIBERA", "DATA_ATTO"),
+                    "data_pubblicazione": _get_ci(row, "DATA_PUBBLICAZIONE"),
+                    "note": _get_ci(row, "NOTE"),
+                })
 
-                tributo_d = classifica_tributo_riga(row)
-                nomi_file = estrai_nomi_pdf(row)
-                for nome_file in nomi_file:
-                    if nome_file.startswith("http"):
-                        continue
-                    reg_clean = clean_name(regione.title())
-                    com_clean = clean_name(comune)
-                    file_id = f"{reg_clean}/{com_clean}_{cc}/{anno}/{nome_file}"
-
-                    if file_id in files_db:
-                        if "tributo" not in files_db[file_id]:
-                            files_db[file_id]["tributo"] = tributo_d
-                        continue
-
-                    try:
-                        contenuto = scarica_pdf(session, anno, regione, pr, cc, nome_file, tipo_cod="D")
-                    except Exception as e:
-                        print(f"    Errore download {nome_file}: {e}", flush=True)
-                        continue
-
-                    if not contenuto:
-                        continue
-
-                    rel_path = os.path.join(
-                        OUTPUT_ATTI_DIR, reg_clean, f"{com_clean}_{cc}", anno, nome_file
-                    )
-                    os.makedirs(os.path.dirname(rel_path), exist_ok=True)
-                    with open(rel_path, "wb") as f:
-                        f.write(contenuto)
-
-                    files_db[file_id] = {
-                        "tipo": "delibere_tari",
-                        "tributo": tributo_d,
-                        "regione": regione,
-                        "provincia": pr,
-                        "comune": comune,
-                        "codice_catastale": cc,
-                        "numero_delibera": _get_ci(row, "NUMERO", "N_DELIBERA", "NUM_ATTO"),
-                        "data_delibera": _get_ci(row, "DATA_DELIBERA", "DATA_ATTO", "DATA"),
-                        "data_pubblicazione": _get_ci(row, "DATA_PUBBLICAZIONE", "DATA_PUBB"),
-                        "note": _get_ci(row, "NOTE", "OGGETTO", "DESCRIZIONE"),
-                        "anno": anno,
-                        "url_documento": costruisci_url_documento(session, anno, regione, pr, cc, nome_file, tipo_cod="D"),
-                        "sha256": hashlib.sha256(contenuto).hexdigest(),
-                        "bytes": len(contenuto),
-                    }
-                    nuove_delibere += 1
-                    scaricati_anno += 1
-
-                    if scaricati_anno % SAVE_EVERY_N_PDFS == 0:
-                        print(f"    Scaricate {scaricati_anno} delibere TARI per {anno}...", flush=True)
-                        save_manifest(manifest)
-
-                    time.sleep(0.01)
-
-            csv_hashes[csv_key_d] = nuovo_hash_d
+            risolti = 0
+            if tasks:
+                with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
+                    for rec in ex.map(risolvi_atto, tasks):
+                        if rec is None:
+                            continue
+                        atti[rec.pop("_chiave")] = rec
+                        risolti += 1
+            if risolti < len(tasks):
+                completo = False
+            salva_csv_anno(tipo_cod, anno, atti)
             save_manifest(manifest)
-            print(f"  Completato {anno} (delibere TARI): +{scaricati_anno} nuovi PDF.", flush=True)
+            print(f"  [{anno} {TIPI_ATTO[tipo_cod]}] atti: {len(righe)} | risolti ora: {risolti}/{len(tasks)}", flush=True)
 
-    anni_reg = sorted({str(v.get("anno")) for v in regolamenti_links.values() if v.get("anno")})
-    for a in anni_reg:
-        salva_csv_regolamenti_tari_anno(a, [v for v in regolamenti_links.values() if str(v.get("anno")) == a])
-
-    save_manifest(manifest)
-    print(f"Completato TARI! Nuove delibere scaricate: {nuove_delibere} | Nuovi link regolamenti: {nuovi_link_reg}", flush=True)
+    print(f"{'Completato' if completo else 'Incompleto'}.", flush=True)
+    esito_file = os.environ.get("SCRAPER_ESITO")
+    if esito_file:
+        with open(esito_file, "w", encoding="utf-8") as f:
+            f.write("completo" if completo else "incompleto")
 
 
 if __name__ == "__main__":

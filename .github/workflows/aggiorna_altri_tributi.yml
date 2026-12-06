@@ -1,43 +1,29 @@
-name: Aggiorna TARI, Soggiorno e Canone Unico per Anno
+name: Aggiorna TARI e altri tributi
 
+# Ogni giorno controlla gli indici MEF (nuova_at) di tutti gli anni, dal 2014 all'anno prossimo,
+# e aggiunge ai CSV i link degli atti nuovi o non ancora risolti. Gli atti già completi non vengono rifatti.
 on:
   schedule:
-    - cron: "0 5 * * 1"
+    - cron: "43 3 * * *"
   workflow_dispatch:
-    inputs:
-      anno_corrente:
-        description: "Anno da processare ora (es. 2027). Scendera automaticamente fino a 2014"
-        required: false
-        default: "2027"
-      anno_minimo:
-        description: "Ultimo anno storico da raggiungere prima di fermarsi"
-        required: false
-        default: "2014"
-      auto_continua:
-        description: "Avvia automaticamente l'anno successivo al termine"
-        required: false
-        default: "true"
-        type: choice
-        options:
-          - "true"
-          - "false"
-      esegui_estrazione:
-        description: "Esegui estrazione CSV dopo il download"
-        required: false
-        default: "true"
-        type: choice
-        options:
-          - "true"
-          - "false"
 
 permissions:
   contents: write
-  actions: write
+
+concurrency:
+  group: tari-pipeline
+  cancel-in-progress: false
+
+env:
+  ANNO_MINIMO: "2014"
+  # Repo pubblica: minuti di Actions illimitati. Repo privata: si resta nei minuti del piano.
+  MINUTI_MASSIMI_PUBBLICA: "300"
+  MINUTI_MASSIMI_PRIVATA: "50"
 
 jobs:
   aggiorna-tari:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 330
 
     steps:
       - name: Checkout repository
@@ -49,56 +35,40 @@ jobs:
           python-version: "3.11"
           cache: "pip"
 
-      - name: Installa dipendenze di sistema per OCR e PDF
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
-
       - name: Installa dipendenze Python
         run: |
           pip install -r requirements.txt
 
-      - name: Esegui scraper TARI (delibere aliquote + link regolamenti)
+      - name: Aggiorna link di delibere e regolamenti
         env:
-          ANNI_TARI: ${{ github.event.inputs.anno_corrente || '2027' }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python scraper_tari.py
+          # Se la verifica non riesce si usa il limite più prudente (repo privata)
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private 2>/dev/null)" = "false" ]; then
+            MINUTI_MASSIMI="$MINUTI_MASSIMI_PUBBLICA"
+          else
+            MINUTI_MASSIMI="$MINUTI_MASSIMI_PRIVATA"
+          fi
+          echo "Tempo massimo per questo run: $MINUTI_MASSIMI minuti"
 
-      - name: Estrai aliquote TARI (residenti/non residenti), Soggiorno e Canone Unico
-        if: ${{ (github.event.inputs.esegui_estrazione || 'true') == 'true' }}
-        run: |
-          python estrai_tariffe_tari.py
-
-      - name: Commit e push progressi TARI
-        if: always()
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git status --short
-          if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna dati e CSV TARI/Soggiorno/Canone Unico anno ${{ github.event.inputs.anno_corrente || '2027' }}"
-            git push
-          else
-            echo "Nessuna modifica da committare."
-          fi
 
-      - name: Avvia automaticamente l'anno precedente fino al minimo
-        if: always() && (github.event.inputs.auto_continua || 'true') == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GH_PAT != '' && secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-          ANNO_ATTUALE: ${{ github.event.inputs.anno_corrente || '2027' }}
-          ANNO_MIN: ${{ github.event.inputs.anno_minimo || '2014' }}
-          ESTRAI: ${{ github.event.inputs.esegui_estrazione || 'true' }}
-        run: |
-          NEXT_ANNO=$((ANNO_ATTUALE - 1))
-          if [ "$NEXT_ANNO" -ge "$ANNO_MIN" ]; then
-            echo "Avvio automatico TARI per anno $NEXT_ANNO..."
-            gh workflow run "tari_pipeline.yml" \
-              -f anno_corrente="$NEXT_ANNO" \
-              -f anno_minimo="$ANNO_MIN" \
-              -f auto_continua="true" \
-              -f esegui_estrazione="$ESTRAI"
-          else
-            echo "Tutti gli anni fino a $ANNO_MIN completati!"
-          fi
+          export ANNI_TARI="$(seq -s ' ' $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO")"
+          export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
+          FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
+
+          # Un anno alla volta, con salvataggio dopo ognuno
+          for ANNO in $ANNI_TARI; do
+            [ "$SECONDS" -ge "$FINE" ] && { echo "Tempo massimo raggiunto: si riprende al prossimo run."; break; }
+            export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
+            echo "::group::Anno $ANNO"
+            ANNI_TARI="$ANNO" python scraper_tari.py
+            echo "::endgroup::"
+            git add -A export_tari indici_tari_csv manifest_tari.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Aggiorna link TARI e altri tributi $ANNO"
+              git pull -q --rebase origin main
+              git push -q origin main
+            fi
+          done
