@@ -31,7 +31,7 @@ SITO = "https://www.finanze.gov.it"
 RICERCA = SITO + "/it/fiscalita/fiscalita-regionale-e-locale/Tributi-provinciali/regolamenti-e-tariffericerca/ricerca-delibere-e-regolamenti-per-singola-provincia/"
 OUT = Path("export_tari") / "tefa"
 STATO = OUT / "stato_tefa.json"
-VERSIONE_LETTURA = 2
+VERSIONE_LETTURA = 3
 MISURA_PREDEFINITA = "5"
 S = requests.Session()
 S.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -117,6 +117,9 @@ def misura(t: str) -> str:
             prima = t[max(0, m.start() - 45):m.start()]
             dopo = t[m.end():m.end() + 45]
             secondo_estremo = re.search(r"\d\s*(?:%|per\s*cento)\s*(?:e|ed|a|al|né|ne)\s*(?:superiore\s+)?(?:il|al|l.)?\s*$", prima, re.I)
+            contesto = t[max(0, m.start() - 150):m.end() + 60]
+            if re.search(r"commission|compens|riversament|al netto", contesto, re.I):
+                continue  # es. "commissione spettante al comune nella misura dello 0,30 per cento"
             if limite.search(prima) or secondo_estremo or re.match(r"\s*(?:né|ne|e|a|al)\s+(?:superiore\s+)?(?:al|il)?\s*5\s*(?:%|per\s*cento)", dopo, re.I):
                 continue
             v = float(m.group(1).replace(",", "."))
