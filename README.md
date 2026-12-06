@@ -19,4 +19,4 @@ Formato di tutti i CSV: UTF-8, separatore `;`.
 
 ## Aggiornamento (automatico)
 
-Il workflow `Aggiorna TARI e altri tributi` gira ogni giorno da solo, controlla gli indici di tutti gli anni dal 2014 all'anno prossimo aggiunge solo gli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate. I PDF vengono scaricati, letti e subito eliminati: nella repo restano solo i CSV. Al massimo 300 minuti al giorno se la repo è pubblica, 50 se è privata (lo rileva da solo).
+Il workflow `Aggiorna TARI e altri tributi` gira ogni giorno da solo, controlla gli indici di tutti gli anni dal 2014 all'anno prossimo, aggiunge solo gli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate. I PDF vengono scaricati, letti e subito eliminati: nella repo restano solo i CSV. Al massimo 300 minuti al giorno se la repo è pubblica, 50 se è privata (lo rileva da solo).
