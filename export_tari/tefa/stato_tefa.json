@@ -1,5 +1,5 @@
 {
- "_versione": 2,
+ "_versione": 3,
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230800873bc-Decreto42.pdf": {
   "misura_percento": "5",
   "modalita_estrazione": "ocr"
@@ -117,7 +117,7 @@
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080ad6b5c-Delibera5527112025.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d2608d-TEFA00072869002.pdf": {
@@ -133,7 +133,7 @@
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080752b3f-DELDELC632024.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308074c314-DELATSIND2642024.pdf": {
@@ -213,7 +213,7 @@
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308051f081-DeliberaConsiglioProvincialeapprovazioneregolamento442023.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308051ed75-PP1222023APPROVAZIONEALIQUOTE.pdf": {
@@ -309,7 +309,7 @@
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230804b3df1-SUDELDELC482023.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230804b3c2b-SUDELDELP1182023.pdf": {
@@ -317,7 +317,7 @@
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d065e3-Delibera1362026ApplicazioneTEFAanno2027.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308007eb0a-PD2020130TEFA.pdf": {
@@ -409,27 +409,27 @@
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230800bda5e-DDPN.90DEL21.9.2021APPLICAZIONEPERLANNO2022DELLAMISURADELCINQUE.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f2308024e811-sub18328726501685599611MemDocCreaPdf11655376457876691427192116182550.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080488472-TEFADDP150DEL28SETTEMBRE2023.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f230806e8bf7-TEFADDPN.130DEL10OTTOBRE2024.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "ocr"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080a3d5c7-TEFADDP133DEL9OTTOBRE2025.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d39654-DDPN.151DEL05-11-2026TEFA2027.pdf": {
-  "misura_percento": "0.3",
+  "misura_percento": "5",
   "modalita_estrazione": "testo"
  },
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080343606-DeliberaApprovazioneRegolamentoTEFA.pdf": {
