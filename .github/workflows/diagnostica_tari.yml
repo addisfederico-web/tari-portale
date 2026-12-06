@@ -15,28 +15,21 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ita poppler-utils
           pip install -q -r requirements.txt
-      - name: Testo OCR e tabelle della scansione (solo nel log)
+      - name: Lettura completa con il codice della pipeline (solo nel log)
         run: |
           python - <<'PY'
-          import requests, pytesseract, pdfplumber
-          from pdf2image import convert_from_path
-          import tariffe_tari as tt
+          import re, requests
+          import estrai_tariffe_tari as e
           url = "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6ae10&nome=407813_DIMUNIC-02mt27i029d.pdf"
           open("d.pdf", "wb").write(requests.get(url, timeout=90, headers={"User-Agent": "Mozilla/5.0"}).content)
-          with pdfplumber.open("d.pdf") as pdf:
-              print("pagine:", len(pdf.pages))
-              for i, pg in enumerate(pdf.pages):
-                  for t in pg.extract_tables():
-                      print(f"--- tabella pagina {i+1}")
-                      for r in t[:40]:
-                          print([(c or "").replace("\n", " ")[:45] for c in r])
-          for psm in ("6", "4"):
-              imgs = convert_from_path("d.pdf", dpi=200, first_page=1, last_page=15)
-              testo = "\n".join(pytesseract.image_to_string(im, lang="ita", config=f"--psm {psm}") for im in imgs)
-              print(f"===== OCR psm {psm}: righe con componenti/domestic/occupanti =====")
-              righe = testo.splitlines()
-              for j, r in enumerate(righe):
-                  if any(k in r.lower() for k in ("compon", "domestic", "occupant", "nucle", "famigl")):
-                      print(j, "|", r)
-              print("tariffe lette dal testo:", len(tt.tariffe_da_testo(testo)))
+          letture, testo = e._tariffe_pdf("d.pdf")
+          for righe, metodo in letture:
+              print("=====", metodo, len(righe))
+              for r in righe:
+                  print("  ", r["tipo_utenza"], r["componenti"], r["categoria_codice"], "|", r["descrizione"][:50], "|", r["quota_fissa_raw"], "/", r["quota_variabile_raw"])
+          print("===== righe OCR con occupanti/componenti")
+          for l in testo.splitlines():
+              if re.search(r"(?i)occupant|pertinenz|componen", l) and re.search(r"\d,\d", l):
+                  print("  ", l)
+          print("conferma:", repr(e.anno_tariffe_confermate(testo, "2027")))
           PY

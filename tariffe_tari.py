@@ -247,6 +247,13 @@ _RE_IMPORTO_EURO = re.compile(r"€\s*(\d{1,4},\d{2,6})")
 _RE_CATEGORIA_TESTO = re.compile(r"^(?:T0?)?\d{1,3}[a-z]?[\s.\-)]+\s*[A-Za-zÀ-ÿ]")
 
 
+def pulisci_ocr(testo: str) -> str:
+    """Toglie dal testo OCR i segni dei bordi di tabella e unisce le cifre spezzate ("0, 72" -> "0,72")."""
+    testo = re.sub(r"[|\[\]{}_—–]+", " ", testo)
+    testo = re.sub(r"(\d),\s+(\d)", r"\1,\2", testo)
+    return re.sub(r"[ \t]+", " ", testo)
+
+
 def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
     risultati: List[Dict[str, Any]] = []
     sezione = ""

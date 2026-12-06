@@ -22,7 +22,7 @@ MANIFEST_FILE = "manifest_tari.json"
 EXPORT_DIR = "export_tari"
 MAX_PAGINE_TABELLE = 60
 MAX_PAGINE_OCR = 15
-OCR_DPI = 200
+OCR_DPI = 300
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
 
 COLONNE_TARIFFE = [
@@ -51,39 +51,59 @@ def _scarica(sess: requests.Session, url: str, dest: str) -> bool:
     return False
 
 
+def _ocr_pagine(path: str, numeri_pagina: List[int]) -> str:
+    """Testo OCR delle pagine indicate (1-based)."""
+    import pytesseract
+    from pdf2image import convert_from_path
+
+    parti = []
+    for n in numeri_pagina[:MAX_PAGINE_OCR]:
+        immagini = convert_from_path(path, dpi=OCR_DPI, first_page=n, last_page=n, thread_count=1)
+        for img in immagini:
+            parti.append(pytesseract.image_to_string(img, lang="ita", config="--psm 6"))
+    return tt.pulisci_ocr("\n".join(parti))
+
+
 def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str]:
-    """Letture di un PDF ([(tariffe, metodo)]) e il suo testo. Tabelle e righe di testo vengono lette entrambe
-    (una tabella riconosciuta non esclude tariffe scritte come testo nello stesso file);
-    l'OCR solo per le scansioni."""
+    """Letture di un PDF ([(tariffe, metodo)]) e il suo testo.
+
+    Tabelle e righe di testo vengono lette entrambe (una tabella riconosciuta non esclude tariffe
+    scritte come testo). Le pagine senza testo (scansioni, anche dentro documenti per il resto
+    digitali) passano dall'OCR, pagina per pagina.
+    """
     import pdfplumber
 
     letture: List[tuple[List[Dict[str, Any]], str]] = []
     testo = ""
+    pagine_scansionate: List[int] = []
     try:
         with pdfplumber.open(path) as pdf:
             pagine = pdf.pages[:MAX_PAGINE_TABELLE]
             da_tabelle: List[Dict[str, Any]] = []
-            for pg in pagine:
+            testi_pagina = []
+            for i, pg in enumerate(pagine, start=1):
                 for tabella in pg.extract_tables():
                     da_tabelle += tt.tariffe_da_tabella(tabella)
+                t = pg.extract_text() or ""
+                testi_pagina.append(t)
+                if len(re.sub(r"\s+", "", t)) < 50:
+                    pagine_scansionate.append(i)
             letture.append((da_tabelle, "tabella"))
-            testo = "\n".join((pg.extract_text() or "") for pg in pagine)
+            testo = "\n".join(testi_pagina)
     except Exception:
-        pass
+        pagine_scansionate = list(range(1, MAX_PAGINE_OCR + 1))
 
     if len(re.sub(r"\s+", "", testo)) >= 200:
         letture.append((tt.tariffe_da_testo(testo), "testo"))
-        return letture, testo
 
-    try:
-        import pytesseract
-        from pdf2image import convert_from_path
-
-        immagini = convert_from_path(path, dpi=OCR_DPI, first_page=1, last_page=MAX_PAGINE_OCR, thread_count=1)
-        testo_ocr = "\n".join(pytesseract.image_to_string(img, lang="ita", config="--psm 6") for img in immagini)
-        letture.append((tt.tariffe_da_testo(testo_ocr), "ocr"))
-        return letture, testo_ocr
-    except Exception:
+    if pagine_scansionate:
+        try:
+            testo_ocr = _ocr_pagine(path, pagine_scansionate)
+            letture.append((tt.tariffe_da_testo(testo_ocr), "ocr"))
+            testo = f"{testo}\n{testo_ocr}"
+        except Exception:
+            pass
+    if not letture:
         letture.append(([], "nessun_testo"))
     return letture, testo
 
