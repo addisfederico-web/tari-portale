@@ -72,3 +72,13 @@ jobs:
               git push -q origin main
             fi
           done
+
+      - name: Salva i progressi anche se il run è stato interrotto
+        if: cancelled() || failure()
+        run: |
+          git add -A export_tari indici_tari_csv manifest_tari.json
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Aggiorna link TARI (salvataggio dopo interruzione)"
+            git pull -q --rebase origin main
+            git push -q origin main
+          fi
