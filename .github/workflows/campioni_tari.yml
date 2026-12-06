@@ -22,9 +22,9 @@ jobs:
           r = s.get(base + "sceltaanno.htm?lista=1&r=1&pagina=abruzzo.htm&pr=PE&cm=&cc=A120", timeout=60)
           r.encoding = "latin-1"
           html = r.text
-          i = html.find("<form")
+          i = html.find("Selezionare l")
           print("=== FORM sceltaanno.htm ===")
-          print(html[i:html.find("</form>", i) + 7] if i >= 0 else html[:3000])
+          print(html[max(0, i - 2500):i + 6000])
           for m in re.finditer(r"<script[^>]*>(.*?)</script>", html, flags=re.S):
               if "anno" in m.group(1) or "tributo" in m.group(1):
                   print("=== SCRIPT ===", m.group(1)[:2000])
