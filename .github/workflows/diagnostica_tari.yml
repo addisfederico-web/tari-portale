@@ -32,11 +32,22 @@ jobs:
               print("=====", metodo, len(righe))
               for r in righe:
                   print("  ", r["tipo_utenza"], r["componenti"], r["categoria_codice"], "|", r["descrizione"][:50], "|", r["quota_fissa_raw"], "/", r["quota_variabile_raw"])
-          for n in (5, 6, 7, 8, 12, 13):
-              t = e._ocr_pagine("d.pdf", [n])
-              print(f"===== pagina {n}")
-              for l in t.splitlines():
-                  if re.search(r"(?i)occupant|pertinenz|componen|domestic|tariff|fissa|variab", l):
-                      print("  ", l)
+          import pytesseract
+          from pdf2image import convert_from_path
+          from PIL import ImageOps, ImageFilter
+          for dpi in (300, 400):
+              img = convert_from_path("d.pdf", dpi=dpi, first_page=12, last_page=12)[0]
+              varianti = {
+                  "originale": img,
+                  "bn_180": ImageOps.grayscale(img).point(lambda p: 255 if p > 180 else 0),
+                  "bn_150_nitida": ImageOps.grayscale(img).filter(ImageFilter.SHARPEN).point(lambda p: 255 if p > 150 else 0),
+              }
+              for nome, im in varianti.items():
+                  for psm in ("6", "4"):
+                      t = pytesseract.image_to_string(im, lang="ita", config=f"--psm {psm}")
+                      righe = [l for l in t.splitlines() if re.search(r"(?i)occupant|pertinenz", l)]
+                      print(f"===== dpi {dpi} {nome} psm {psm}")
+                      for l in righe[:7]:
+                          print("  ", l)
           print("conferma:", repr(e.anno_tariffe_confermate(testo, "2027")))
           PY
