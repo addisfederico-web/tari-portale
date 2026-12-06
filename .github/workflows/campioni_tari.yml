@@ -13,21 +13,16 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests
-      - name: Diagnostica modulo MEF (nuova_at)
+      - name: Verifica link dal sito MEF (nuova_at)
         run: |
+          pip install beautifulsoup4
           python - <<'PY'
-          import re, requests
-          base = "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/"
-          s = requests.Session(); s.headers["User-Agent"] = "Mozilla/5.0"
-          r = s.get(base + "sceltaanno.htm?lista=1&r=1&pagina=abruzzo.htm&pr=PE&cm=&cc=A120", timeout=60)
-          r.encoding = "latin-1"
-          html = r.text
-          i = html.find("Selezionare l")
-          print("=== FORM sceltaanno.htm ===")
-          print(html[max(0, i - 2500):i + 6000])
-          for m in re.finditer(r"<script[^>]*>(.*?)</script>", html, flags=re.S):
-              if "anno" in m.group(1) or "tributo" in m.group(1):
-                  print("=== SCRIPT ===", m.group(1)[:2000])
+          import scraper_tari as s
+          for anno, reg, pr, cc in [("2026", "Abruzzo", "PE", "A120"), ("2027", "Abruzzo", "AQ", "G766"), ("2020", "Lombardia", "MI", "F205")]:
+              links = s.link_documenti_comune(anno, reg, pr, cc)
+              print(anno, cc, len(links), "link")
+              for n, u in list(links.items())[:6]:
+                  print("   ", n, u[-90:])
           PY
       - name: Scarica un campione di delibere TARI
         run: |

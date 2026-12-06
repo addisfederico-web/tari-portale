@@ -88,7 +88,7 @@ COLONNE_CSV = [
 
 _THREAD_LOCAL = threading.local()
 _LOCK = threading.Lock()
-_CACHE_LINK_COMUNE: dict[tuple[str, str, str], dict[str, str]] = {}
+_CACHE_LINK_COMUNE: dict[tuple[str, str], dict[str, str]] = {}
 _SCADENZA: float = 0.0
 _DIAGNOSTICA_STAMPATA = False
 
@@ -183,23 +183,27 @@ def classifica_file(nomi: list[str]) -> tuple[str, str, list[str]]:
     return principale, am, allegati_ordinati
 
 
-def link_documenti_comune(anno: str, regione: str, pr: str, cc: str, tipo_cod: str) -> dict[str, str]:
-    """Una sola POST a risultato.htm per (anno, tipo, comune): {nome_file: url_con_key}."""
+def link_documenti_comune(anno: str, regione: str, pr: str, cc: str) -> dict[str, str]:
+    """Una sola POST a risultato.htm per (anno, comune), tutti i tributi e tipi di atto: {nome_file: url_con_key}.
+
+    Campi del modulo MEF nuova_at (sceltaanno.htm): annosel, tipo_trib ("tutti" o codice tributo), lista, r,
+    pagina, cm, pr, cc, DOWNLOAD.
+    """
     global _DIAGNOSTICA_STAMPATA
-    chiave = (anno, tipo_cod, cc)
+    chiave = (anno, cc)
     with _LOCK:
         if chiave in _CACHE_LINK_COMUNE:
             return _CACHE_LINK_COMUNE[chiave]
 
     payload = {
-        "anno": anno,
+        "tipo_trib": "tutti",
         "lista": "1",
         "r": "1",
         "pagina": MAPPA_PAGINA_REGIONE.get((regione or "").lower().strip(), "sceltaregione.htm"),
         "cm": "",
         "pr": pr,
         "cc": cc,
-        "tipo": tipo_cod,
+        "annosel": anno,
         "DOWNLOAD": "Procedi",
     }
     links: dict[str, str] = {}
@@ -216,9 +220,9 @@ def link_documenti_comune(anno: str, regione: str, pr: str, cc: str, tipo_cod: s
         if not links and not _DIAGNOSTICA_STAMPATA:
             _DIAGNOSTICA_STAMPATA = True
             testo = re.sub(r"\s+", " ", soup.get_text(" "))[:600]
-            print(f"  [diagnostica] nessun link in risultato.htm per {cc} {anno} {tipo_cod}: {testo}", flush=True)
+            print(f"  [diagnostica] nessun link in risultato.htm per {cc} {anno}: {testo}", flush=True)
     except Exception as e:
-        print(f"  [diagnostica] risultato.htm non raggiungibile per {cc} {anno} {tipo_cod}: {e}", flush=True)
+        print(f"  [diagnostica] risultato.htm non raggiungibile per {cc} {anno}: {e}", flush=True)
         return {}
 
     with _LOCK:
@@ -240,7 +244,7 @@ def url_file(links: dict[str, str], nome: str) -> str:
 def risolvi_atto(task: dict) -> dict | None:
     if _SCADENZA and time.time() > _SCADENZA:
         return None
-    links = link_documenti_comune(task["anno"], task["regione"], task["provincia"], task["codice_catastale"], task["tipo"])
+    links = link_documenti_comune(task["anno"], task["regione"], task["provincia"], task["codice_catastale"])
     record = {k: v for k, v in task.items() if k not in ("tipo", "_nomi")}
     principale, am, allegati = classifica_file(task["_nomi"])
     record["nome_file_principale"] = principale
