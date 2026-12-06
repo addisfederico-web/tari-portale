@@ -32,7 +32,7 @@ jobs:
               print("=====", metodo, len(righe))
               for r in righe:
                   print("  ", r["tipo_utenza"], r["componenti"], r["categoria_codice"], "|", r["descrizione"][:50], "|", r["quota_fissa_raw"], "/", r["quota_variabile_raw"])
-          print("===== testo OCR delle pagine 30 e 32")
-          print(e._ocr_pagine("d.pdf", [30, 32]))
+          print("===== testo OCR delle pagine 33 e 34")
+          print(e._ocr_pagine("d.pdf", [33, 34]))
           print("conferma:", repr(e.anno_tariffe_confermate(testo, "2027")))
           PY
