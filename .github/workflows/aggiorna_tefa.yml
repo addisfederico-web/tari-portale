@@ -1,0 +1,57 @@
+name: Aggiorna TEFA
+
+# Ogni settimana: legge le delibere TEFA di province e città metropolitane pubblicate dal MEF
+# ed estrae la misura (percentuale sulla TARI). Gli atti già letti non vengono riscaricati.
+on:
+  schedule:
+    - cron: "23 4 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tari-pipeline
+  cancel-in-progress: false
+
+jobs:
+  aggiorna-tefa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Installa dipendenze di sistema per PDF e OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-ita
+
+      - name: Installa dipendenze Python
+        run: pip install requests
+
+      - name: Leggi le delibere TEFA
+        run: python tefa_province.py
+
+      - name: Salva i dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add export_tari/tefa
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo"
+            exit 0
+          fi
+          git commit -m "TEFA: aggiornamento $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1

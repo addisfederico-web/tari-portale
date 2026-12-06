@@ -20,3 +20,12 @@ Formato di tutti i CSV: UTF-8, separatore `;`.
 ## Aggiornamento (automatico)
 
 Il workflow `Aggiorna TARI e altri tributi` gira ogni giorno da solo, controlla gli indici di tutti gli anni dal 2014 all'anno prossimo, aggiunge solo gli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate. I PDF vengono scaricati, letti e subito eliminati: nella repo restano solo i CSV. Al massimo 300 minuti al giorno se la repo è pubblica, 50 se è privata (lo rileva da solo).
+
+## TEFA (addizionale provinciale sulla TARI)
+
+Il TEFA (tributo per l'esercizio delle funzioni di tutela, protezione e igiene dell'ambiente, art. 19 D.Lgs. 504/1992) è una percentuale che si aggiunge alla TARI, decisa da ogni provincia o città metropolitana (tra 0 e 5%; 5% se non ne delibera una diversa).
+
+- `export_tari/tefa/atti_tefa.csv`: atti TEFA pubblicati dal MEF (Tributi provinciali), con provincia, anno, numero e data dell'atto, link al documento e `misura_percento` letta dal PDF (`modalita_estrazione`: `testo` o `ocr`).
+- `export_tari/tefa/tefa_province.csv`: misura per provincia e anno dal 2021: dalla delibera dell'anno, dall'ultima delibera precedente (confermata) oppure `5` predefinita se la provincia non ha pubblicato delibere.
+
+Per le province sarde istituite dal 2025 il MEF pubblica gli atti nella sezione della vecchia provincia (es. Gallura Nord-Est Sardegna e Città metropolitana di Sassari sotto Sassari). Il workflow `Aggiorna TEFA` gira ogni domenica; i PDF non vengono conservati.
