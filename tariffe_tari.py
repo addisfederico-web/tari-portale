@@ -244,7 +244,7 @@ def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
 #   "3 Stabilimenti balneari € 1,26 3 Stabilimenti balneari € 3,36"
 _RE_IMPORTO = re.compile(r"(?<![\d,.])(\d{1,4},\d{2,6})(?![\d,])")
 _RE_IMPORTO_EURO = re.compile(r"€\s*(\d{1,4},\d{2,6})")
-_RE_CATEGORIA_TESTO = re.compile(r"^(?:\d{3}-|\d{1,2}[a-z]?[\s.\-)]+)\s*[A-Za-zÀ-ÿ]")
+_RE_CATEGORIA_TESTO = re.compile(r"^(?:T0?)?\d{1,3}[a-z]?[\s.\-)]+\s*[A-Za-zÀ-ÿ]")
 
 
 def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
@@ -252,11 +252,18 @@ def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
     sezione = ""
     visti: set = set()
     for riga in (re.sub(r"\s+", " ", r).strip() for r in testo.splitlines()):
-        if re.search(r"non\s+domestic|attivit[aà]\s+produttiv|usi\s+non\s+domestic", riga, flags=re.IGNORECASE):
+        if re.search(r"non[\s_]+domestic|attivit[aà]\s+produttiv|usi\s+non\s+domestic", riga, flags=re.IGNORECASE):
             sezione = "non_domestica"
-        elif re.search(r"utenze\s+domestiche|usi\s+domestici", riga, flags=re.IGNORECASE):
+        elif re.search(r"utenze[\s_]+domestiche|usi\s+domestici", riga, flags=re.IGNORECASE):
             sezione = "domestica"
         importi = _RE_IMPORTO_EURO.findall(riga) or _RE_IMPORTO.findall(riga)
+        totale = ""
+        # tre importi: valido solo se il terzo è il totale di fissa + variabile (es. "0,7332 0,3449 1,0782")
+        if len(importi) == 3:
+            a, b, c = (numero(x) for x in importi)
+            if None not in (a, b, c) and abs(a + b - c) <= 0.0002 * max(1.0, c) + 0.0002:
+                totale = c
+                importi = importi[:2]
         if len(importi) != 2:
             continue
         etichetta = re.split(r"€|\d{1,4},\d", riga)[0].strip(" :-")
@@ -278,6 +285,6 @@ def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
             **info, "descrizione": etichetta,
             "quota_fissa": numero(importi[0]), "quota_fissa_raw": importi[0],
             "quota_variabile": numero(importi[1]), "quota_variabile_raw": importi[1],
-            "tariffa_totale": "",
+            "tariffa_totale": totale,
         })
     return risultati

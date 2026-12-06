@@ -50,26 +50,29 @@ def _scarica(sess: requests.Session, url: str, dest: str) -> bool:
     return False
 
 
-def _tariffe_pdf(path: str) -> tuple[List[Dict[str, Any]], str]:
-    """(tariffe, metodo) di un PDF: tabelle, poi testo, poi OCR per le scansioni."""
+def _tariffe_pdf(path: str) -> List[tuple[List[Dict[str, Any]], str]]:
+    """Letture di un PDF: [(tariffe, metodo)]. Tabelle e righe di testo vengono lette entrambe
+    (una tabella riconosciuta non esclude tariffe scritte come testo nello stesso file);
+    l'OCR solo per le scansioni."""
     import pdfplumber
 
+    letture: List[tuple[List[Dict[str, Any]], str]] = []
     testo = ""
     try:
         with pdfplumber.open(path) as pdf:
             pagine = pdf.pages[:MAX_PAGINE_TABELLE]
-            risultati: List[Dict[str, Any]] = []
+            da_tabelle: List[Dict[str, Any]] = []
             for pg in pagine:
                 for tabella in pg.extract_tables():
-                    risultati += tt.tariffe_da_tabella(tabella)
-            if risultati:
-                return risultati, "tabella"
+                    da_tabelle += tt.tariffe_da_tabella(tabella)
+            letture.append((da_tabelle, "tabella"))
             testo = "\n".join((pg.extract_text() or "") for pg in pagine)
     except Exception:
         pass
 
     if len(re.sub(r"\s+", "", testo)) >= 200:
-        return tt.tariffe_da_testo(testo), "testo"
+        letture.append((tt.tariffe_da_testo(testo), "testo"))
+        return letture
 
     try:
         import pytesseract
@@ -77,9 +80,10 @@ def _tariffe_pdf(path: str) -> tuple[List[Dict[str, Any]], str]:
 
         immagini = convert_from_path(path, dpi=OCR_DPI, first_page=1, last_page=MAX_PAGINE_OCR, thread_count=1)
         testo_ocr = "\n".join(pytesseract.image_to_string(img, lang="ita", config="--psm 6") for img in immagini)
-        return tt.tariffe_da_testo(testo_ocr), "ocr"
+        letture.append((tt.tariffe_da_testo(testo_ocr), "ocr"))
     except Exception:
-        return [], "nessun_testo"
+        letture.append(([], "nessun_testo"))
+    return letture
 
 
 def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
@@ -105,11 +109,10 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
         tariffe: List[Dict[str, Any]] = []
         metodi: List[str] = []
         visti: set = set()
-        letture = [(url, *_tariffe_pdf(path)) for url, path in ordine]
+        letture = [(url, righe, metodo) for url, path in ordine for righe, metodo in _tariffe_pdf(path)]
         # prima le letture da tabella, più affidabili: a parità di voce vincono sul testo
         letture.sort(key=lambda x: {"tabella": 0, "testo": 1, "ocr": 2}.get(x[2], 3))
         for url, righe, metodo in letture:
-            metodi.append(metodo)
             for r in righe:
                 if not r.get("quota_fissa") and not r.get("quota_variabile"):
                     continue  # righe a zero (categorie non presenti nel comune)
@@ -122,7 +125,9 @@ def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                     continue
                 visti.add(chiave)
                 tariffe.append({**r, "file_fonte": url, "modalita_estrazione": metodo})
-        return {"atto": atto, "tariffe": tariffe, "metodo": "+".join(sorted(set(metodi)))}
+                metodi.append(metodo)
+        metodo = "+".join(sorted(set(metodi))) or "+".join(sorted({m for _, _, m in letture}))
+        return {"atto": atto, "tariffe": tariffe, "metodo": metodo}
     finally:
         shutil.rmtree(cartella, ignore_errors=True)
 
