@@ -189847,7 +189847,7 @@
    "comune": "SANTA SOFIA",
    "data_atto": "29/04/2016",
    "data_pubblicazione": "01/06/2016",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "183178_CIMUNIC-05fc16i310d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -189857,8 +189857,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050cccc&nome=183178_CIMUNIC-05fc16i310d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050d00d&nome=183178_CIMUNIC-05fc16i310AM.pdf"
   },
   "R|2016|I310|183712_CIMUNIC-05fc16i310d.pdf": {
    "altri_allegati": "",
