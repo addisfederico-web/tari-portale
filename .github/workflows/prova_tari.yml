@@ -1,0 +1,16 @@
+name: Prova TARI
+on:
+  push:
+    branches: [prova-tari]
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
+      - run: pip install -r requirements.txt
+      - run: python .github/sonda/profila.py
