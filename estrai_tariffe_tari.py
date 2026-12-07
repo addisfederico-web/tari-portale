@@ -23,7 +23,8 @@ MANIFEST_DIR = "manifest_tari"
 EXPORT_DIR = "export_tari"
 MAX_PAGINE_TABELLE = 60
 MAX_PAGINE_OCR = 15
-OCR_DPI = 300
+# 200 dpi: a 300 la lettura delle scansioni non migliorava e i tempi raddoppiavano
+OCR_DPI = 200
 # Tempo massimo per una delibera (documento e allegati): una delibera anomala non deve bloccare il blocco
 TEMPO_MASSIMO_DELIBERA = 300
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}

@@ -23,7 +23,7 @@ env:
   MINUTI_MASSIMI_PUBBLICA: "300"
   MINUTI_MASSIMI_PRIVATA: "50"
   # Delibere TARI per blocco: dopo ogni blocco i CSV vengono salvati
-  DELIBERE_PER_BLOCCO: "150"
+  DELIBERE_PER_BLOCCO: "40"
 
 jobs:
   anni:
@@ -56,6 +56,9 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
+      # GitHub consente un numero limitato di job contemporanei per account, condiviso con l'IMU
+      # e con le altre repo: al massimo 7 anni alla volta, gli altri partono man mano
+      max-parallel: 7
       matrix:
         anno: ${{ fromJSON(needs.anni.outputs.anni) }}
     env:
