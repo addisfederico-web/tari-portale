@@ -33907,17 +33907,17 @@
    "comune": "CAORLE",
    "data_atto": "18/01/2024",
    "data_pubblicazione": "09/11/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "468904_DIMUNIC-20ve24b642d.pdf",
    "note": "",
    "numero_atto": "9",
    "provincia": "VE",
    "regione": "Veneto",
    "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cf0f82&nome=468904_DIMUNIC-20ve24b642d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cf0f90&nome=468904_DIMUNIC-20ve24b642d.pdf",
    "url_variante_am": ""
   },
   "D|2024|B643|360612_DIMUNIC-05pc24b643d.pdf": {
@@ -66540,6 +66540,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806d54b6&nome=357567_DIMUNIC-03vv24d253d.pdf",
    "url_variante_am": ""
   },
+  "D|2024|D253|476363_DIMUNIC-03vv24d253d.pdf": {
+   "altri_allegati": "",
+   "anno": "2024",
+   "codice_catastale": "D253",
+   "comune": "DASA'",
+   "data_atto": "22/11/2023",
+   "data_pubblicazione": "07/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476363_DIMUNIC-03vv24d253d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "84",
+   "provincia": "VV",
+   "regione": "Calabria",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d59db2&nome=476363_DIMUNIC-03vv24d253d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d59da9&nome=476363_DIMUNIC-03vv24d253d.pdf",
+   "url_variante_am": ""
+  },
   "D|2024|D255|353451_DIMUNIC-08ge24d255d.pdf": {
    "altri_allegati": "",
    "anno": "2024",
@@ -72181,23 +72201,23 @@
    "url_variante_am": ""
   },
   "D|2024|D561|352312_DIMUNIC-07rm24d561d.pdf": {
-   "altri_allegati": "",
+   "altri_allegati": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308068429f&nome=352312_DIMUNIC-07rm24d561d-at4.pdf https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806842a0&nome=352312_DIMUNIC-07rm24d561d-at5.pdf",
    "anno": "2024",
    "codice_catastale": "D561",
    "comune": "FIANO ROMANO",
    "data_atto": "12/06/2024",
    "data_pubblicazione": "04/07/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "352312_DIMUNIC-07rm24d561d.pdf",
    "note": "",
    "numero_atto": "27",
    "provincia": "RM",
    "regione": "Lazio",
    "tributo": "TARI",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
-   "url_allegato_at3": "",
-   "url_documento": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308068461d&nome=352312_DIMUNIC-07rm24d561d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308068429e&nome=352312_DIMUNIC-07rm24d561d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806842b1&nome=352312_DIMUNIC-07rm24d561d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806842b2&nome=352312_DIMUNIC-07rm24d561d.pdf",
    "url_variante_am": ""
   },
   "D|2024|D561|436501_DIMUNIC-07rm24d561d.pdf": {
@@ -78600,6 +78620,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806af07c&nome=354698_DIMUNIC-13le24d863d.pdf",
    "url_variante_am": ""
   },
+  "D|2024|D864|474886_DIMUNIC-03rc24d864d.pdf": {
+   "altri_allegati": "",
+   "anno": "2024",
+   "codice_catastale": "D864",
+   "comune": "GALATRO",
+   "data_atto": "19/02/2024",
+   "data_pubblicazione": "07/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "474886_DIMUNIC-03rc24d864d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "17",
+   "provincia": "RC",
+   "regione": "Calabria",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d2584c&nome=474886_DIMUNIC-03rc24d864d.pdf",
+   "url_variante_am": ""
+  },
   "D|2024|D865|345296_DIMUNIC-09lc24d865d.pdf": {
    "altri_allegati": "",
    "anno": "2024",
@@ -84838,6 +84878,26 @@
    "url_allegato_at2": "",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806fb3ce&nome=360610_DIMUNIC-07ri24e160d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2024|E161|475338_DIMUNIC-04av24e161d.pdf": {
+   "altri_allegati": "",
+   "anno": "2024",
+   "codice_catastale": "E161",
+   "comune": "GRECI",
+   "data_atto": "30/11/2023",
+   "data_pubblicazione": "07/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "475338_DIMUNIC-04av24e161d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "98",
+   "provincia": "AV",
+   "regione": "Campania",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d36082&nome=475338_DIMUNIC-04av24e161d.pdf",
    "url_variante_am": ""
   },
   "D|2024|E163|349048_DIMUNIC-12vc24e163d.pdf": {
@@ -211027,7 +211087,7 @@
    "comune": "ACQUANEGRA SUL CHIESE",
    "data_atto": "22/04/2024",
    "data_pubblicazione": "03/10/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "358040_CIMUNIC-09mn24a038d.pdf",
    "note": "TARIFFA CON NATURA CORRISPETTIVA AI SENSI DELL'ART. 1, COMMA 668, L. 147/2013",
    "numero_atto": "8",
@@ -211037,8 +211097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806d9ba3&nome=358040_CIMUNIC-09mn24a038d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806d9bbd&nome=358040_CIMUNIC-09mn24a038AM.pdf"
   },
   "R|2024|A038|446122_CIMUNIC-09mn24a038d.pdf": {
    "altri_allegati": "",
@@ -211987,7 +212047,7 @@
    "comune": "ALZANO LOMBARDO",
    "data_atto": "19/12/2023",
    "data_pubblicazione": "24/07/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "404903_CIMUNIC-09bg24a246d.pdf",
    "note": "",
    "numero_atto": "72",
@@ -211997,8 +212057,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c60312&nome=404903_CIMUNIC-09bg24a246d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c60324&nome=404903_CIMUNIC-09bg24a246AM.pdf"
   },
   "R|2024|A249|350269_CIMUNIC-09co24a249d.pdf": {
    "altri_allegati": "",
@@ -212327,7 +212387,7 @@
    "comune": "APRILIA",
    "data_atto": "30/04/2024",
    "data_pubblicazione": "13/05/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "348865_CIMUNIC-07lt24a341d.pdf",
    "note": "",
    "numero_atto": "27",
@@ -212337,8 +212397,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805e1923&nome=348865_CIMUNIC-07lt24a341d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805e1933&nome=348865_CIMUNIC-07lt24a341AM.pdf"
   },
   "R|2024|A345|355437_CIMUNIC-01aq24a345d.pdf": {
    "altri_allegati": "",
@@ -214827,7 +214887,7 @@
    "comune": "BISUSCHIO",
    "data_atto": "14/03/2024",
    "data_pubblicazione": "02/05/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "348160_CIMUNIC-09va24a891d.pdf",
    "note": "",
    "numero_atto": "3",
@@ -214837,8 +214897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805d9a82&nome=348160_CIMUNIC-09va24a891d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805d9d83&nome=348160_CIMUNIC-09va24a891AM.pdf"
   },
   "R|2024|A891|358819_CIMUNIC-09va24a891d.pdf": {
    "altri_allegati": "",
@@ -214947,7 +215007,7 @@
    "comune": "BOLLATE",
    "data_atto": "20/12/2023",
    "data_pubblicazione": "03/01/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "344571_CIMUNIC-09mi24a940d.pdf",
    "note": "",
    "numero_atto": "76",
@@ -214957,8 +215017,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055dedf&nome=344571_CIMUNIC-09mi24a940d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055ded3&nome=344571_CIMUNIC-09mi24a940AM.pdf"
   },
   "R|2024|A942|361027_CIMUNIC-02mt24a942d.pdf": {
    "altri_allegati": "",
@@ -216727,7 +216787,7 @@
    "comune": "BUSSERO",
    "data_atto": "14/03/2024",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432312_CIMUNIC-09mi24b292d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -216737,8 +216797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7c11b&nome=432312_CIMUNIC-09mi24b292d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7c12b&nome=432312_CIMUNIC-09mi24b292AM.pdf"
   },
   "R|2024|B300|417702_CIMUNIC-09va24b300d.pdf": {
    "altri_allegati": "",
@@ -218447,7 +218507,7 @@
    "comune": "CARLENTINI",
    "data_atto": "18/07/2024",
    "data_pubblicazione": "10/10/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "359172_CIMUNIC-15sr24b787d.pdf",
    "note": "",
    "numero_atto": "23",
@@ -218457,8 +218517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806e31fb&nome=359172_CIMUNIC-15sr24b787d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806e3078&nome=359172_CIMUNIC-15sr24b787AM.pdf"
   },
   "R|2024|B789|413963_CIMUNIC-14su24b789d.pdf": {
    "altri_allegati": "",
@@ -219907,7 +219967,7 @@
    "comune": "CASTEL DI SANGRO",
    "data_atto": "18/12/2023",
    "data_pubblicazione": "29/01/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "344953_CIMUNIC-01aq24c096d.pdf",
    "note": "",
    "numero_atto": "51",
@@ -219917,8 +219977,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805677e0&nome=344953_CIMUNIC-01aq24c096d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080567466&nome=344953_CIMUNIC-01aq24c096AM.pdf"
   },
   "R|2024|C097|353637_CIMUNIC-04ce24c097d.pdf": {
    "altri_allegati": "",
@@ -220547,7 +220607,7 @@
    "comune": "CASTELNUOVO DI PORTO",
    "data_atto": "25/05/2023",
    "data_pubblicazione": "04/09/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "355555_CIMUNIC-07rm24c237d.pdf",
    "note": "",
    "numero_atto": "22",
@@ -220557,8 +220617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806b7004&nome=355555_CIMUNIC-07rm24c237d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806b6ff3&nome=355555_CIMUNIC-07rm24c237AM.pdf"
   },
   "R|2024|C237|355556_CIMUNIC-07rm24c237d.pdf": {
    "altri_allegati": "",
@@ -223927,7 +223987,7 @@
    "comune": "CORMANO",
    "data_atto": "27/11/2024",
    "data_pubblicazione": "09/11/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "472697_CIMUNIC-09mi24d013d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -223937,8 +223997,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d0d420&nome=472697_CIMUNIC-09mi24d013d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d0d6b0&nome=472697_CIMUNIC-09mi24d013AM.pdf"
   },
   "R|2024|D014|376669_CIMUNIC-06go24d014d.pdf": {
    "altri_allegati": "",
@@ -224527,7 +224587,7 @@
    "comune": "CREMONA",
    "data_atto": "30/09/2024",
    "data_pubblicazione": "10/10/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "359269_CIMUNIC-09cr24d150d.pdf",
    "note": "",
    "numero_atto": "40",
@@ -224537,8 +224597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806e3b2e&nome=359269_CIMUNIC-09cr24d150d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806e3b2f&nome=359269_CIMUNIC-09cr24d150AM.pdf"
   },
   "R|2024|D150|359272_CIMUNIC-09cr24d150d.pdf": {
    "altri_allegati": "",
@@ -224567,7 +224627,7 @@
    "comune": "CREMONA",
    "data_atto": "30/09/2024",
    "data_pubblicazione": "11/10/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "359273_CIMUNIC-09cr24d150d.pdf",
    "note": "",
    "numero_atto": "42",
@@ -224577,8 +224637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806e3b60&nome=359273_CIMUNIC-09cr24d150d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806e3b3a&nome=359273_CIMUNIC-09cr24d150AM.pdf"
   },
   "R|2024|D166|365043_CIMUNIC-05bo24d166d.pdf": {
    "altri_allegati": "",
@@ -225507,7 +225567,7 @@
    "comune": "ERTO E CASSO",
    "data_atto": "26/06/2024",
    "data_pubblicazione": "10/07/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "352742_CIMUNIC-06pn24d426d.pdf",
    "note": "",
    "numero_atto": "6",
@@ -225517,7 +225577,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806912af&nome=352742_CIMUNIC-06pn24d426d.pdf",
    "url_variante_am": ""
   },
   "R|2024|D429|355559_CIMUNIC-10mc24d429d.pdf": {
@@ -225727,7 +225787,7 @@
    "comune": "FALCONARA MARITTIMA",
    "data_atto": "30/07/2024",
    "data_pubblicazione": "27/09/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "357339_CIMUNIC-10an24d472d.pdf",
    "note": "",
    "numero_atto": "48",
@@ -225737,8 +225797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806d1c9e&nome=357339_CIMUNIC-10an24d472d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806d1c8d&nome=357339_CIMUNIC-10an24d472AM.pdf"
   },
   "R|2024|D472|432917_CIMUNIC-10an24d472d.pdf": {
    "altri_allegati": "",
@@ -225747,7 +225807,7 @@
    "comune": "FALCONARA MARITTIMA",
    "data_atto": "30/07/2024",
    "data_pubblicazione": "17/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432917_CIMUNIC-10an24d472d.pdf",
    "note": "",
    "numero_atto": "47",
@@ -225757,8 +225817,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7d744&nome=432917_CIMUNIC-10an24d472d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7d745&nome=432917_CIMUNIC-10an24d472AM.pdf"
   },
   "R|2024|D477|357596_CIMUNIC-10fm24d477d.pdf": {
    "altri_allegati": "",
@@ -226067,7 +226127,7 @@
    "comune": "FERMO",
    "data_atto": "27/12/2023",
    "data_pubblicazione": "24/01/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "344829_CIMUNIC-10fm24d542d.pdf",
    "note": "",
    "numero_atto": "80",
@@ -226077,8 +226137,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055e2f3&nome=344829_CIMUNIC-10fm24d542d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055e0aa&nome=344829_CIMUNIC-10fm24d542AM.pdf"
   },
   "R|2024|D542|350661_CIMUNIC-10fm24d542d.pdf": {
    "altri_allegati": "",
@@ -226087,7 +226147,7 @@
    "comune": "FERMO",
    "data_atto": "09/04/2024",
    "data_pubblicazione": "30/05/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "350661_CIMUNIC-10fm24d542d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -226097,8 +226157,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080600ec4&nome=350661_CIMUNIC-10fm24d542d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080600c03&nome=350661_CIMUNIC-10fm24d542AM.pdf"
   },
   "R|2024|D542|350662_CIMUNIC-10fm24d542d.pdf": {
    "altri_allegati": "",
@@ -228547,7 +228607,7 @@
    "comune": "GOITO",
    "data_atto": "27/02/2024",
    "data_pubblicazione": "15/06/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "399927_CIMUNIC-09mn24e078d.pdf",
    "note": "",
    "numero_atto": "15",
@@ -228557,8 +228617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b970e3&nome=399927_CIMUNIC-09mn24e078d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b970f9&nome=399927_CIMUNIC-09mn24e078AM.pdf"
   },
   "R|2024|E085|352343_CIMUNIC-14su24e085d.pdf": {
    "altri_allegati": "",
@@ -229347,7 +229407,7 @@
    "comune": "GUIDIZZOLO",
    "data_atto": "13/03/2024",
    "data_pubblicazione": "22/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "446248_CIMUNIC-09mn24e261d.pdf",
    "note": "",
    "numero_atto": "7",
@@ -229357,8 +229417,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cb3ee9&nome=446248_CIMUNIC-09mn24e261d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cb3b5c&nome=446248_CIMUNIC-09mn24e261AM.pdf"
   },
   "R|2024|E263|356734_CIMUNIC-07rm24e263d.pdf": {
    "altri_allegati": "",
@@ -229387,7 +229447,7 @@
    "comune": "GUIDONIA MONTECELIO",
    "data_atto": "28/12/2023",
    "data_pubblicazione": "19/09/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "356740_CIMUNIC-07rm24e263d.pdf",
    "note": "",
    "numero_atto": "65",
@@ -229397,8 +229457,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806c636f&nome=356740_CIMUNIC-07rm24e263d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806c6347&nome=356740_CIMUNIC-07rm24e263AM.pdf"
   },
   "R|2024|E270|352542_CIMUNIC-14su24e270d.pdf": {
    "altri_allegati": "",
@@ -232247,7 +232307,7 @@
    "comune": "MALEGNO",
    "data_atto": "30/07/2024",
    "data_pubblicazione": "29/10/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "360409_CIMUNIC-09bs24e851d.pdf",
    "note": "",
    "numero_atto": "27",
@@ -232257,8 +232317,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806f11b1&nome=360409_CIMUNIC-09bs24e851d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806f11a6&nome=360409_CIMUNIC-09bs24e851AM.pdf"
   },
   "R|2024|E851|361351_CIMUNIC-09bs24e851d.pdf": {
    "altri_allegati": "",
@@ -232267,7 +232327,7 @@
    "comune": "MALEGNO",
    "data_atto": "18/11/2024",
    "data_pubblicazione": "02/12/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "361351_CIMUNIC-09bs24e851d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -232277,8 +232337,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230807240d6&nome=361351_CIMUNIC-09bs24e851d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230807240c6&nome=361351_CIMUNIC-09bs24e851AM.pdf"
   },
   "R|2024|E858|344795_CIMUNIC-09lc24e858d.pdf": {
    "altri_allegati": "",
@@ -233547,7 +233607,7 @@
    "comune": "MELILLI",
    "data_atto": "04/03/2024",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "452174_CIMUNIC-15sr24f107d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -233557,8 +233617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc8e33&nome=452174_CIMUNIC-15sr24f107d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc8c64&nome=452174_CIMUNIC-15sr24f107AM.pdf"
   },
   "R|2024|F107|452196_CIMUNIC-15sr24f107d.pdf": {
    "altri_allegati": "",
@@ -234407,7 +234467,7 @@
    "comune": "MODICA",
    "data_atto": "14/03/2024",
    "data_pubblicazione": "29/04/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "347860_CIMUNIC-15rg24f258d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -234417,8 +234477,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805d4ccb&nome=347860_CIMUNIC-15rg24f258d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805d4ef4&nome=347860_CIMUNIC-15rg24f258AM.pdf"
   },
   "R|2024|F258|350911_CIMUNIC-15rg24f258d.pdf": {
    "altri_allegati": "",
@@ -234427,7 +234487,7 @@
    "comune": "MODICA",
    "data_atto": "14/03/2024",
    "data_pubblicazione": "05/06/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "350911_CIMUNIC-15rg24f258d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -234437,8 +234497,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308060a871&nome=350911_CIMUNIC-15rg24f258d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308060ab2d&nome=350911_CIMUNIC-15rg24f258AM.pdf"
   },
   "R|2024|F258|350912_CIMUNIC-15rg24f258d.pdf": {
    "altri_allegati": "",
@@ -234447,7 +234507,7 @@
    "comune": "MODICA",
    "data_atto": "14/03/2024",
    "data_pubblicazione": "05/06/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "350912_CIMUNIC-15rg24f258d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -234457,8 +234517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308060ab4a&nome=350912_CIMUNIC-15rg24f258d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308060a8d1&nome=350912_CIMUNIC-15rg24f258AM.pdf"
   },
   "R|2024|F258|406606_CIMUNIC-15rg24f258d.pdf": {
    "altri_allegati": "",
@@ -234467,7 +234527,7 @@
    "comune": "MODICA",
    "data_atto": "14/03/2024",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "406606_CIMUNIC-15rg24f258d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -234477,8 +234537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c68578&nome=406606_CIMUNIC-15rg24f258d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c68596&nome=406606_CIMUNIC-15rg24f258AM.pdf"
   },
   "R|2024|F261|354140_CIMUNIC-14or24f261d.pdf": {
    "altri_allegati": "",
@@ -241467,7 +241527,7 @@
    "comune": "POGGIO SAN MARCELLO",
    "data_atto": "29/07/2024",
    "data_pubblicazione": "01/08/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "354019_CIMUNIC-10an24g771d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -241477,8 +241537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806a8cae&nome=354019_CIMUNIC-10an24g771d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806a8caf&nome=354019_CIMUNIC-10an24g771AM.pdf"
   },
   "R|2024|G771|361202_CIMUNIC-10an24g771d.pdf": {
    "altri_allegati": "",
@@ -243087,7 +243147,7 @@
    "comune": "PROVAGLIO D'ISEO",
    "data_atto": "29/07/2023",
    "data_pubblicazione": "22/03/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "346603_CIMUNIC-09bs24h078d.pdf",
    "note": "",
    "numero_atto": "24",
@@ -243097,8 +243157,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805adcab&nome=346603_CIMUNIC-09bs24h078d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805adf38&nome=346603_CIMUNIC-09bs24h078AM.pdf"
   },
   "R|2024|H078|347966_CIMUNIC-09bs24h078d.pdf": {
    "altri_allegati": "",
@@ -244107,7 +244167,7 @@
    "comune": "RICCIA",
    "data_atto": "28/07/2024",
    "data_pubblicazione": "29/08/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "355359_CIMUNIC-11cb24h273d.pdf",
    "note": "",
    "numero_atto": "33",
@@ -244117,8 +244177,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806b48ae&nome=355359_CIMUNIC-11cb24h273d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806b48a0&nome=355359_CIMUNIC-11cb24h273AM.pdf"
   },
   "R|2024|H273|360524_CIMUNIC-11cb24h273d.pdf": {
    "altri_allegati": "",
@@ -245667,7 +245727,7 @@
    "comune": "ROSORA",
    "data_atto": "28/11/2023",
    "data_pubblicazione": "07/07/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "403471_CIMUNIC-10an24h575d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -245677,8 +245737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c44b29&nome=403471_CIMUNIC-10an24h575d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c44b50&nome=403471_CIMUNIC-10an24h575AM.pdf"
   },
   "R|2024|H592|440560_CIMUNIC-04av24h592d.pdf": {
    "altri_allegati": "",
@@ -246527,7 +246587,7 @@
    "comune": "SAN BENEDETTO DEL TRONTO",
    "data_atto": "02/03/2024",
    "data_pubblicazione": "27/05/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "350271_CIMUNIC-10ap24h769d.pdf",
    "note": "",
    "numero_atto": "42",
@@ -246537,8 +246597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805f7baa&nome=350271_CIMUNIC-10ap24h769d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805f7ba0&nome=350271_CIMUNIC-10ap24h769AM.pdf"
   },
   "R|2024|H769|360697_CIMUNIC-10ap24h769d.pdf": {
    "altri_allegati": "",
@@ -246547,7 +246607,7 @@
    "comune": "SAN BENEDETTO DEL TRONTO",
    "data_atto": "29/10/2024",
    "data_pubblicazione": "31/10/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "360697_CIMUNIC-10ap24h769d.pdf",
    "note": "",
    "numero_atto": "191",
@@ -246557,8 +246617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806febcc&nome=360697_CIMUNIC-10ap24h769d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806fe8bf&nome=360697_CIMUNIC-10ap24h769AM.pdf"
   },
   "R|2024|H771|346334_CIMUNIC-09mn24h771d.pdf": {
    "altri_allegati": "",
@@ -250087,7 +250147,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "30/04/2024",
    "data_pubblicazione": "18/06/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "351587_CIMUNIC-10an24i608d.pdf",
    "note": "",
    "numero_atto": "38",
@@ -250097,8 +250157,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308062e9a0&nome=351587_CIMUNIC-10an24i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308062e99f&nome=351587_CIMUNIC-10an24i608AM.pdf"
   },
   "R|2024|I608|448535_CIMUNIC-10an24i608d.pdf": {
    "altri_allegati": "",
@@ -250107,7 +250167,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "28/12/2023",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "448535_CIMUNIC-10an24i608d.pdf",
    "note": "",
    "numero_atto": "111",
@@ -250117,8 +250177,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbe043&nome=448535_CIMUNIC-10an24i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbe044&nome=448535_CIMUNIC-10an24i608AM.pdf"
   },
   "R|2024|I624|352506_CIMUNIC-14su24i624d.pdf": {
    "altri_allegati": "",
@@ -250247,7 +250307,7 @@
    "comune": "SERRA SAN QUIRICO",
    "data_atto": "12/07/2024",
    "data_pubblicazione": "05/08/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "354216_CIMUNIC-10an24i653d.pdf",
    "note": "",
    "numero_atto": "23",
@@ -250257,8 +250317,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806ab545&nome=354216_CIMUNIC-10an24i653d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806ab538&nome=354216_CIMUNIC-10an24i653AM.pdf"
   },
   "R|2024|I653|436260_CIMUNIC-10an24i653d.pdf": {
    "altri_allegati": "",
@@ -251567,7 +251627,7 @@
    "comune": "TADASUNI",
    "data_atto": "06/06/2024",
    "data_pubblicazione": "07/08/2024",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "354387_CIMUNIC-14or24l023d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -251577,8 +251637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806ac9a5&nome=354387_CIMUNIC-14or24l023d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806ac9c8&nome=354387_CIMUNIC-14or24l023AM.pdf"
   },
   "R|2024|L023|354388_CIMUNIC-14or24l023d.pdf": {
    "altri_allegati": "",
@@ -253947,7 +254007,7 @@
    "comune": "UDINE",
    "data_atto": "11/12/2023",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "463061_CIMUNIC-06ud24l483d.pdf",
    "note": "",
    "numero_atto": "89",
@@ -253957,8 +254017,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce3070&nome=463061_CIMUNIC-06ud24l483d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce3085&nome=463061_CIMUNIC-06ud24l483AM.pdf"
   },
   "R|2024|L483|469513_CIMUNIC-06ud24l483d.pdf": {
    "altri_allegati": "",
@@ -253967,7 +254027,7 @@
    "comune": "UDINE",
    "data_atto": "11/12/2023",
    "data_pubblicazione": "16/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "469513_CIMUNIC-06ud24l483d.pdf",
    "note": "",
    "numero_atto": "89",
@@ -253977,8 +254037,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce3433&nome=469513_CIMUNIC-06ud24l483d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce3443&nome=469513_CIMUNIC-06ud24l483AM.pdf"
   },
   "R|2024|L484|344463_CIMUNIC-13le24l484d.pdf": {
    "altri_allegati": "",
@@ -258547,7 +258607,7 @@
    "comune": "TRESIGNANA",
    "data_atto": "27/12/2023",
    "data_pubblicazione": "17/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "441197_CIMUNIC-05fe24m409d.pdf",
    "note": "",
    "numero_atto": "53",
@@ -258557,8 +258617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c9a277&nome=441197_CIMUNIC-05fe24m409d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c99ee1&nome=441197_CIMUNIC-05fe24m409AM.pdf"
   },
   "R|2024|M409|441203_CIMUNIC-05fe24m409d.pdf": {
    "altri_allegati": "",
