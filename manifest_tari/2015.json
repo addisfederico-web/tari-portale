@@ -176507,7 +176507,7 @@
    "comune": "CARONNO PERTUSELLA",
    "data_atto": "11/06/2015",
    "data_pubblicazione": "03/07/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161120_CIMUNIC-09va15b805d.pdf",
    "note": "",
    "numero_atto": "16",
@@ -176517,8 +176517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e68&nome=161120_CIMUNIC-09va15b805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e70&nome=161120_CIMUNIC-09va15b805AM.pdf"
   },
   "R|2015|B805|161541_CIMUNIC-09va15b805d.pdf": {
    "altri_allegati": "",
@@ -176547,7 +176547,7 @@
    "comune": "CARONNO PERTUSELLA",
    "data_atto": "28/07/2015",
    "data_pubblicazione": "31/07/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161542_CIMUNIC-09va15b805d.pdf",
    "note": "",
    "numero_atto": "25",
@@ -176557,8 +176557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805061ce&nome=161542_CIMUNIC-09va15b805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505f7f&nome=161542_CIMUNIC-09va15b805AM.pdf"
   },
   "R|2015|B820|158400_CIMUNIC-09mi15b820d.pdf": {
    "altri_allegati": "",
@@ -177587,7 +177587,7 @@
    "comune": "CASTELFRANCO EMILIA",
    "data_atto": "10/04/2015",
    "data_pubblicazione": "12/05/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "157477_CIMUNIC-05mo15c107d.pdf",
    "note": "",
    "numero_atto": "33",
@@ -177597,8 +177597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805044f7&nome=157477_CIMUNIC-05mo15c107d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050465f&nome=157477_CIMUNIC-05mo15c107AM.pdf"
   },
   "R|2015|C107|158169_CIMUNIC-05mo15c107d.pdf": {
    "altri_allegati": "",
@@ -179707,7 +179707,7 @@
    "comune": "CHIUSI DELLA VERNA",
    "data_atto": "30/07/2015",
    "data_pubblicazione": "08/10/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "162645_CIMUNIC-16ar15c663d.pdf",
    "note": "",
    "numero_atto": "26",
@@ -179717,8 +179717,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050648b&nome=162645_CIMUNIC-16ar15c663d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506492&nome=162645_CIMUNIC-16ar15c663AM.pdf"
   },
   "R|2015|C665|157348_CIMUNIC-12to15c665d.pdf": {
    "altri_allegati": "",
@@ -180907,7 +180907,7 @@
    "comune": "CROTONE",
    "data_atto": "30/07/2015",
    "data_pubblicazione": "10/08/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161839_CIMUNIC-03kr15d122d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -180917,8 +180917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050602e&nome=161839_CIMUNIC-03kr15d122d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050628b&nome=161839_CIMUNIC-03kr15d122AM.pdf"
   },
   "R|2015|D122|161840_CIMUNIC-03kr15d122d.pdf": {
    "altri_allegati": "",
@@ -182247,7 +182247,7 @@
    "comune": "FIRENZUOLA",
    "data_atto": "30/03/2015",
    "data_pubblicazione": "30/04/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "157402_CIMUNIC-16fi15d613d.pdf",
    "note": "",
    "numero_atto": "9",
@@ -182257,8 +182257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805044b0&nome=157402_CIMUNIC-16fi15d613d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805044c9&nome=157402_CIMUNIC-16fi15d613AM.pdf"
   },
   "R|2015|D613|158002_CIMUNIC-16fi15d613d.pdf": {
    "altri_allegati": "",
@@ -183027,7 +183027,7 @@
    "comune": "FUCECCHIO",
    "data_atto": "29/07/2015",
    "data_pubblicazione": "19/08/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "158641_CIMUNIC-16fi15d815d.pdf",
    "note": "",
    "numero_atto": "39",
@@ -183037,7 +183037,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080504e5f&nome=158641_CIMUNIC-16fi15d815d.pdf",
    "url_variante_am": ""
   },
   "R|2015|D818|158643_CIMUNIC-20vr15d818d.pdf": {
@@ -184427,7 +184427,7 @@
    "comune": "GUIDIZZOLO",
    "data_atto": "27/04/2015",
    "data_pubblicazione": "01/09/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "158985_CIMUNIC-09mn15e261d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -184437,8 +184437,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080504fc0&nome=158985_CIMUNIC-09mn15e261d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805051ff&nome=158985_CIMUNIC-09mn15e261AM.pdf"
   },
   "R|2015|E265|158373_CIMUNIC-09pv15e265d.pdf": {
    "altri_allegati": "",
@@ -184607,7 +184607,7 @@
    "comune": "IMPRUNETA",
    "data_atto": "31/03/2015",
    "data_pubblicazione": "22/04/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "157331_CIMUNIC-16fi15e291d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -184617,8 +184617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080504487&nome=157331_CIMUNIC-16fi15e291d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805045d1&nome=157331_CIMUNIC-16fi15e291AM.pdf"
   },
   "R|2015|E291|160557_CIMUNIC-16fi15e291d.pdf": {
    "altri_allegati": "",
@@ -185727,7 +185727,7 @@
    "comune": "LISSONE",
    "data_atto": "27/02/2015",
    "data_pubblicazione": "20/03/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "160242_CIMUNIC-09mb15e617d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -185737,8 +185737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505a38&nome=160242_CIMUNIC-09mb15e617d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505a15&nome=160242_CIMUNIC-09mb15e617AM.pdf"
   },
   "R|2015|E618|158421_CIMUNIC-15cl15e618d.pdf": {
    "altri_allegati": "",
@@ -186167,7 +186167,7 @@
    "comune": "PORTO AZZURRO",
    "data_atto": "28/04/2015",
    "data_pubblicazione": "16/06/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161046_CIMUNIC-16li15e680d.pdf",
    "note": "",
    "numero_atto": "40",
@@ -186177,8 +186177,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e1a&nome=161046_CIMUNIC-16li15e680d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505ca6&nome=161046_CIMUNIC-16li15e680AM.pdf"
   },
   "R|2015|E684|159127_CIMUNIC-20pd15e684d.pdf": {
    "altri_allegati": "",
@@ -187047,7 +187047,7 @@
    "comune": "MARNATE",
    "data_atto": "13/06/2015",
    "data_pubblicazione": "10/07/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161242_CIMUNIC-09va15e965d.pdf",
    "note": "",
    "numero_atto": "25",
@@ -187057,8 +187057,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505eac&nome=161242_CIMUNIC-09va15e965d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e9f&nome=161242_CIMUNIC-09va15e965AM.pdf"
   },
   "R|2015|E965|162528_CIMUNIC-09va15e965d.pdf": {
    "altri_allegati": "",
@@ -194627,7 +194627,7 @@
    "comune": "PROVAGLIO D'ISEO",
    "data_atto": "06/06/2015",
    "data_pubblicazione": "30/06/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161137_CIMUNIC-09bs15h078d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -194637,8 +194637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e73&nome=161137_CIMUNIC-09bs15h078d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e74&nome=161137_CIMUNIC-09bs15h078AM.pdf"
   },
   "R|2015|H096|158541_CIMUNIC-13ba15h096d.pdf": {
    "altri_allegati": "",
@@ -195167,7 +195167,7 @@
    "comune": "RIETI",
    "data_atto": "09/09/2015",
    "data_pubblicazione": "08/10/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "162615_CIMUNIC-07ri15h282d.pdf",
    "note": "",
    "numero_atto": "72",
@@ -195177,7 +195177,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506480&nome=162615_CIMUNIC-07ri15h282d.pdf",
    "url_variante_am": ""
   },
   "R|2015|H282|162638_CIMUNIC-07ri15h282d.pdf": {
@@ -195187,7 +195187,7 @@
    "comune": "RIETI",
    "data_atto": "09/09/2015",
    "data_pubblicazione": "08/10/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "162638_CIMUNIC-07ri15h282d.pdf",
    "note": "",
    "numero_atto": "88",
@@ -195197,8 +195197,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050660b&nome=162638_CIMUNIC-07ri15h282d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506603&nome=162638_CIMUNIC-07ri15h282AM.pdf"
   },
   "R|2015|H284|161376_CIMUNIC-17bz15h284d.pdf": {
    "altri_allegati": "",
@@ -197247,7 +197247,7 @@
    "comune": "SAN LAZZARO DI SAVENA",
    "data_atto": "14/05/2015",
    "data_pubblicazione": "12/06/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161033_CIMUNIC-05bo15h945d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -197257,8 +197257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505ca2&nome=161033_CIMUNIC-05bo15h945d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505c8e&nome=161033_CIMUNIC-05bo15h945AM.pdf"
   },
   "R|2015|H952|163094_CIMUNIC-17bz15h952d.pdf": {
    "altri_allegati": "",
@@ -197407,7 +197407,7 @@
    "comune": "SAN MAURO PASCOLI",
    "data_atto": "16/06/2015",
    "data_pubblicazione": "23/07/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161435_CIMUNIC-05fc15i027d.pdf",
    "note": "",
    "numero_atto": "47",
@@ -197417,8 +197417,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505f4b&nome=161435_CIMUNIC-05fc15i027d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506193&nome=161435_CIMUNIC-05fc15i027AM.pdf"
   },
   "R|2015|I040|158544_CIMUNIC-20ve15i040d.pdf": {
    "altri_allegati": "",
@@ -197607,7 +197607,7 @@
    "comune": "SAN POSSIDONIO",
    "data_atto": "28/04/2015",
    "data_pubblicazione": "18/06/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "157902_CIMUNIC-05mo15i128d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -197617,8 +197617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080504a40&nome=157902_CIMUNIC-05mo15i128d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805047b8&nome=157902_CIMUNIC-05mo15i128AM.pdf"
   },
   "R|2015|I128|159206_CIMUNIC-05mo15i128d.pdf": {
    "altri_allegati": "",
@@ -197627,7 +197627,7 @@
    "comune": "SAN POSSIDONIO",
    "data_atto": "29/07/2015",
    "data_pubblicazione": "03/09/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "159206_CIMUNIC-05mo15i128d.pdf",
    "note": "",
    "numero_atto": "43",
@@ -197637,8 +197637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050509d&nome=159206_CIMUNIC-05mo15i128d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805052a5&nome=159206_CIMUNIC-05mo15i128AM.pdf"
   },
   "R|2015|I128|161066_CIMUNIC-05mo15i128d.pdf": {
    "altri_allegati": "",
@@ -197647,7 +197647,7 @@
    "comune": "SAN POSSIDONIO",
    "data_atto": "28/04/2015",
    "data_pubblicazione": "18/06/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161066_CIMUNIC-05mo15i128d.pdf",
    "note": "",
    "numero_atto": "23",
@@ -197657,8 +197657,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e1e&nome=161066_CIMUNIC-05mo15i128d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505e3f&nome=161066_CIMUNIC-05mo15i128AM.pdf"
   },
   "R|2015|I133|158039_CIMUNIC-05mo15i133d.pdf": {
    "altri_allegati": "",
@@ -197987,7 +197987,7 @@
    "comune": "SANT'AGATA SUL SANTERNO",
    "data_atto": "28/05/2015",
    "data_pubblicazione": "22/09/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "162224_CIMUNIC-05ra15i196d.pdf",
    "note": "",
    "numero_atto": "15",
@@ -197997,8 +197997,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050650c&nome=162224_CIMUNIC-05ra15i196d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805063a3&nome=162224_CIMUNIC-05ra15i196AM.pdf"
   },
   "R|2015|I203|158832_CIMUNIC-09pv15i203d.pdf": {
    "altri_allegati": "",
@@ -198247,7 +198247,7 @@
    "comune": "SANTA SOFIA",
    "data_atto": "22/04/2015",
    "data_pubblicazione": "20/05/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "160834_CIMUNIC-05fc15i310d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -198257,8 +198257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505bd1&nome=160834_CIMUNIC-05fc15i310d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505bf1&nome=160834_CIMUNIC-05fc15i310AM.pdf"
   },
   "R|2015|I311|159459_CIMUNIC-15me15i311d.pdf": {
    "altri_allegati": "",
@@ -199787,7 +199787,7 @@
    "comune": "SESTO SAN GIOVANNI",
    "data_atto": "23/04/2015",
    "data_pubblicazione": "26/05/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "157650_CIMUNIC-09mi15i690d.pdf",
    "note": "",
    "numero_atto": "26",
@@ -199797,8 +199797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805046ef&nome=157650_CIMUNIC-09mi15i690d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050496e&nome=157650_CIMUNIC-09mi15i690AM.pdf"
   },
   "R|2015|I690|160887_CIMUNIC-09mi15i690d.pdf": {
    "altri_allegati": "",
@@ -204547,7 +204547,7 @@
    "comune": "VALSAMOGGIA",
    "data_atto": "30/03/2015",
    "data_pubblicazione": "21/04/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "160504_CIMUNIC-05bo15m320d.pdf",
    "note": "",
    "numero_atto": "28",
@@ -204557,8 +204557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805058f8&nome=160504_CIMUNIC-05bo15m320d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505d12&nome=160504_CIMUNIC-05bo15m320AM.pdf"
   },
   "R|2015|M322|157550_CIMUNIC-16ar15m322d.pdf": {
    "altri_allegati": "",
@@ -204687,7 +204687,7 @@
    "comune": "CORNALE E BASTIDA",
    "data_atto": "18/07/2015",
    "data_pubblicazione": "31/07/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "158412_CIMUNIC-09pv15m338d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -204697,8 +204697,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080504be0&nome=158412_CIMUNIC-09pv15m338d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080504be1&nome=158412_CIMUNIC-09pv15m338AM.pdf"
   },
   "R|2015|M338|161558_CIMUNIC-09pv15m338d.pdf": {
    "altri_allegati": "",
@@ -204727,7 +204727,7 @@
    "comune": "CORNALE E BASTIDA",
    "data_atto": "18/07/2015",
    "data_pubblicazione": "31/07/2015",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "161560_CIMUNIC-09pv15m338d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -204737,8 +204737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080505f8b&nome=161560_CIMUNIC-09pv15m338d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805061f0&nome=161560_CIMUNIC-09pv15m338AM.pdf"
   },
   "R|2015|M338|161561_CIMUNIC-09pv15m338d.pdf": {
    "altri_allegati": "",
@@ -204867,7 +204867,7 @@
    "comune": "LA VALLETTA BRIANZA",
    "data_atto": "11/05/2015",
    "data_pubblicazione": "15/10/2019",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "163089_CIMUNIC-09lc15m348d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -204877,8 +204877,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506745&nome=163089_CIMUNIC-09lc15m348d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506770&nome=163089_CIMUNIC-09lc15m348AM.pdf"
   },
   "R|2015|M348|163091_CIMUNIC-09lc15m348d.pdf": {
    "altri_allegati": "",
@@ -204887,7 +204887,7 @@
    "comune": "LA VALLETTA BRIANZA",
    "data_atto": "11/05/2015",
    "data_pubblicazione": "18/10/2019",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "163091_CIMUNIC-09lc15m348d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -204897,8 +204897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050676a&nome=163091_CIMUNIC-09lc15m348d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080506763&nome=163091_CIMUNIC-09lc15m348AM.pdf"
   }
  }
 }
