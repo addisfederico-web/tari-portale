@@ -8447,7 +8447,7 @@
    "comune": "ASTI",
    "data_atto": "26/03/2018",
    "data_pubblicazione": "07/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "219138_DIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -8457,7 +8457,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080518aac&nome=219138_DIMUNIC-12at18a479d.pdf",
    "url_variante_am": ""
   },
   "D|2018|A479|219139_DIMUNIC-12at18a479d.pdf": {
@@ -8467,7 +8467,7 @@
    "comune": "ASTI",
    "data_atto": "26/03/2018",
    "data_pubblicazione": "07/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "219139_DIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -8477,7 +8477,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080518aad&nome=219139_DIMUNIC-12at18a479d.pdf",
    "url_variante_am": ""
   },
   "D|2018|A479|223745_DIMUNIC-12at18a479d.pdf": {
@@ -8487,7 +8487,7 @@
    "comune": "ASTI",
    "data_atto": "28/11/2017",
    "data_pubblicazione": "17/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223745_DIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "46",
@@ -8497,7 +8497,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a087&nome=223745_DIMUNIC-12at18a479d.pdf",
    "url_variante_am": ""
   },
   "D|2018|A481|217011_DIMUNIC-01aq18a481d.pdf": {
@@ -102727,7 +102727,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "17/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "218479_DIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -102737,7 +102737,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051895e&nome=218479_DIMUNIC-12no18g134d.pdf",
    "url_variante_am": ""
   },
   "D|2018|G134|225598_DIMUNIC-12no18g134d.pdf": {
@@ -102747,7 +102747,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "18/12/2017",
    "data_pubblicazione": "20/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225598_DIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "147",
@@ -102757,7 +102757,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051adb5&nome=225598_DIMUNIC-12no18g134d.pdf",
    "url_variante_am": ""
   },
   "D|2018|G134|225599_DIMUNIC-12no18g134d.pdf": {
@@ -102767,7 +102767,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "18/12/2017",
    "data_pubblicazione": "20/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225599_DIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "145",
@@ -102777,7 +102777,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ad95&nome=225599_DIMUNIC-12no18g134d.pdf",
    "url_variante_am": ""
   },
   "D|2018|G134|225600_DIMUNIC-12no18g134d.pdf": {
@@ -102787,7 +102787,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "18/12/2017",
    "data_pubblicazione": "23/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225600_DIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "146",
@@ -102797,7 +102797,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac92&nome=225600_DIMUNIC-12no18g134d.pdf",
    "url_variante_am": ""
   },
   "D|2018|G137|220766_DIMUNIC-10fm18g137d.pdf": {
@@ -159127,7 +159127,7 @@
    "comune": "VARALLO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "24/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "217486_DIMUNIC-12vc18l669d.pdf",
    "note": "",
    "numero_atto": "15",
@@ -159137,7 +159137,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080518359&nome=217486_DIMUNIC-12vc18l669d.pdf",
    "url_variante_am": ""
   },
   "D|2018|L669|219877_DIMUNIC-12vc18l669d.pdf": {
@@ -159227,7 +159227,7 @@
    "comune": "VARALLO",
    "data_atto": "06/06/2018",
    "data_pubblicazione": "12/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "457180_DIMUNIC-12vc18l669d.pdf",
    "note": "",
    "numero_atto": "81",
@@ -159237,7 +159237,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd41de&nome=457180_DIMUNIC-12vc18l669d.pdf",
    "url_variante_am": ""
   },
   "D|2018|L670|213837_DIMUNIC-12no18l670d.pdf": {
@@ -163907,7 +163907,7 @@
    "comune": "VILLANOVA D'ASTI",
    "data_atto": "27/02/2018",
    "data_pubblicazione": "17/08/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "219379_DIMUNIC-12at18l984d.pdf",
    "note": "",
    "numero_atto": "2",
@@ -163917,7 +163917,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080518835&nome=219379_DIMUNIC-12at18l984d.pdf",
    "url_variante_am": ""
   },
   "D|2018|L984|219380_DIMUNIC-12at18l984d.pdf": {
@@ -171727,7 +171727,7 @@
    "comune": "AGRIGENTO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "22/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226015_CIMUNIC-15ag18a089d.pdf",
    "note": "",
    "numero_atto": "48",
@@ -171737,8 +171737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b1ed&nome=226015_CIMUNIC-15ag18a089d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b1e7&nome=226015_CIMUNIC-15ag18a089AM.pdf"
   },
   "R|2018|A089|226018_CIMUNIC-15ag18a089d.pdf": {
    "altri_allegati": "",
@@ -171907,7 +171907,7 @@
    "comune": "ALASSIO",
    "data_atto": "15/02/2018",
    "data_pubblicazione": "28/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222431_CIMUNIC-08sv18a122d.pdf",
    "note": "",
    "numero_atto": "9",
@@ -171917,8 +171917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519776&nome=222431_CIMUNIC-08sv18a122d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519780&nome=222431_CIMUNIC-08sv18a122AM.pdf"
   },
   "R|2018|A122|224391_CIMUNIC-08sv18a122d.pdf": {
    "altri_allegati": "",
@@ -173187,7 +173187,7 @@
    "comune": "ASTI",
    "data_atto": "26/03/2018",
    "data_pubblicazione": "24/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222871_CIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -173197,8 +173197,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805198ef&nome=222871_CIMUNIC-12at18a479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519d2f&nome=222871_CIMUNIC-12at18a479AM.pdf"
   },
   "R|2018|A479|223744_CIMUNIC-12at18a479d.pdf": {
    "altri_allegati": "",
@@ -173207,7 +173207,7 @@
    "comune": "ASTI",
    "data_atto": "28/11/2017",
    "data_pubblicazione": "17/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223744_CIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "45",
@@ -173217,8 +173217,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a0a0&nome=223744_CIMUNIC-12at18a479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a091&nome=223744_CIMUNIC-12at18a479AM.pdf"
   },
   "R|2018|A479|225789_CIMUNIC-12at18a479d.pdf": {
    "altri_allegati": "",
@@ -173227,7 +173227,7 @@
    "comune": "ASTI",
    "data_atto": "26/03/2018",
    "data_pubblicazione": "28/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225789_CIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -173237,8 +173237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b128&nome=225789_CIMUNIC-12at18a479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b135&nome=225789_CIMUNIC-12at18a479AM.pdf"
   },
   "R|2018|A479|225790_CIMUNIC-12at18a479d.pdf": {
    "altri_allegati": "",
@@ -173247,7 +173247,7 @@
    "comune": "ASTI",
    "data_atto": "26/03/2018",
    "data_pubblicazione": "28/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225790_CIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "15",
@@ -173257,8 +173257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b138&nome=225790_CIMUNIC-12at18a479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae14&nome=225790_CIMUNIC-12at18a479AM.pdf"
   },
   "R|2018|A479|225791_CIMUNIC-12at18a479d.pdf": {
    "altri_allegati": "",
@@ -173267,7 +173267,7 @@
    "comune": "ASTI",
    "data_atto": "26/03/2018",
    "data_pubblicazione": "28/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225791_CIMUNIC-12at18a479d.pdf",
    "note": "",
    "numero_atto": "16",
@@ -173277,8 +173277,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b139&nome=225791_CIMUNIC-12at18a479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae1e&nome=225791_CIMUNIC-12at18a479AM.pdf"
   },
   "R|2018|A494|222969_CIMUNIC-15sr18a494d.pdf": {
    "altri_allegati": "",
@@ -173607,7 +173607,7 @@
    "comune": "BAGNO A RIPOLI",
    "data_atto": "31/01/2018",
    "data_pubblicazione": "22/02/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224303_CIMUNIC-16fi18a564d.pdf",
    "note": "",
    "numero_atto": "5",
@@ -173617,8 +173617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a634&nome=224303_CIMUNIC-16fi18a564d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a623&nome=224303_CIMUNIC-16fi18a564AM.pdf"
   },
   "R|2018|A564|224514_CIMUNIC-16fi18a564d.pdf": {
    "altri_allegati": "",
@@ -175647,7 +175647,7 @@
    "comune": "BRESCELLO",
    "data_atto": "09/03/2018",
    "data_pubblicazione": "04/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225969_CIMUNIC-05re18b156d.pdf",
    "note": "ERRATA CORRIGE",
    "numero_atto": "1",
@@ -175657,8 +175657,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae8a&nome=225969_CIMUNIC-05re18b156d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b1cc&nome=225969_CIMUNIC-05re18b156AM.pdf"
   },
   "R|2018|B162|222145_CIMUNIC-09mi18b162d.pdf": {
    "altri_allegati": "",
@@ -177347,7 +177347,7 @@
    "comune": "CAROVIGNO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "26/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222845_CIMUNIC-13br18b809d.pdf",
    "note": "",
    "numero_atto": "65",
@@ -177357,8 +177357,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519cfe&nome=222845_CIMUNIC-13br18b809d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519cf3&nome=222845_CIMUNIC-13br18b809AM.pdf"
   },
   "R|2018|B809|223593_CIMUNIC-13br18b809d.pdf": {
    "altri_allegati": "",
@@ -177367,7 +177367,7 @@
    "comune": "CAROVIGNO",
    "data_atto": "14/12/2017",
    "data_pubblicazione": "11/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223593_CIMUNIC-13br18b809d.pdf",
    "note": "",
    "numero_atto": "61",
@@ -177377,8 +177377,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a035&nome=223593_CIMUNIC-13br18b809d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a341&nome=223593_CIMUNIC-13br18b809AM.pdf"
   },
   "R|2018|B809|224068_CIMUNIC-13br18b809d.pdf": {
    "altri_allegati": "",
@@ -178667,7 +178667,7 @@
    "comune": "CASTELLARANO",
    "data_atto": "15/03/2018",
    "data_pubblicazione": "13/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222567_CIMUNIC-05re18c141d.pdf",
    "note": "",
    "numero_atto": "6",
@@ -178677,8 +178677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519b9a&nome=222567_CIMUNIC-05re18c141d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519b92&nome=222567_CIMUNIC-05re18c141AM.pdf"
   },
   "R|2018|C141|225296_CIMUNIC-05re18c141d.pdf": {
    "altri_allegati": "",
@@ -178707,7 +178707,7 @@
    "comune": "CASTELLARANO",
    "data_atto": "02/07/2018",
    "data_pubblicazione": "20/09/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226413_CIMUNIC-05re18c141d.pdf",
    "note": "",
    "numero_atto": "27",
@@ -178717,8 +178717,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051af8b&nome=226413_CIMUNIC-05re18c141d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b358&nome=226413_CIMUNIC-05re18c141AM.pdf"
   },
   "R|2018|C152|225075_CIMUNIC-10an18c152d.pdf": {
    "altri_allegati": "",
@@ -179547,7 +179547,7 @@
    "comune": "CATANZARO",
    "data_atto": "30/10/2017",
    "data_pubblicazione": "14/04/2023",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226855_CIMUNIC-03cz18c352d.pdf",
    "note": "",
    "numero_atto": "125",
@@ -179557,8 +179557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b4a2&nome=226855_CIMUNIC-03cz18c352d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b0f7&nome=226855_CIMUNIC-03cz18c352AM.pdf"
   },
   "R|2018|C357|224949_CIMUNIC-05rn18c357d.pdf": {
    "altri_allegati": "",
@@ -180167,7 +180167,7 @@
    "comune": "CESENATICO",
    "data_atto": "27/03/2018",
    "data_pubblicazione": "13/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222563_CIMUNIC-05fc18c574d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -180177,8 +180177,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519b99&nome=222563_CIMUNIC-05fc18c574d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519810&nome=222563_CIMUNIC-05fc18c574AM.pdf"
   },
   "R|2018|C574|224462_CIMUNIC-05fc18c574d.pdf": {
    "altri_allegati": "",
@@ -180387,7 +180387,7 @@
    "comune": "CHARVENSOD",
    "data_atto": "27/02/2018",
    "data_pubblicazione": "08/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222221_CIMUNIC-19ao18c598d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -180397,8 +180397,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519a7c&nome=222221_CIMUNIC-19ao18c598d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051969c&nome=222221_CIMUNIC-19ao18c598AM.pdf"
   },
   "R|2018|C598|224540_CIMUNIC-19ao18c598d.pdf": {
    "altri_allegati": "",
@@ -181107,7 +181107,7 @@
    "comune": "COLLECCHIO",
    "data_atto": "21/12/2017",
    "data_pubblicazione": "08/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "221898_CIMUNIC-05pr18c852d.pdf",
    "note": "",
    "numero_atto": "78",
@@ -181117,8 +181117,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519917&nome=221898_CIMUNIC-05pr18c852d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051956e&nome=221898_CIMUNIC-05pr18c852AM.pdf"
   },
   "R|2018|C852|223505_CIMUNIC-05pr18c852d.pdf": {
    "altri_allegati": "",
@@ -181127,7 +181127,7 @@
    "comune": "COLLECCHIO",
    "data_atto": "21/12/2017",
    "data_pubblicazione": "08/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223505_CIMUNIC-05pr18c852d.pdf",
    "note": "",
    "numero_atto": "76",
@@ -181137,8 +181137,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a30b&nome=223505_CIMUNIC-05pr18c852d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a308&nome=223505_CIMUNIC-05pr18c852AM.pdf"
   },
   "R|2018|C852|223511_CIMUNIC-05pr18c852d.pdf": {
    "altri_allegati": "",
@@ -181167,7 +181167,7 @@
    "comune": "COLLECCHIO",
    "data_atto": "05/02/2018",
    "data_pubblicazione": "09/02/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224108_CIMUNIC-05pr18c852d.pdf",
    "note": "",
    "numero_atto": "2",
@@ -181177,7 +181177,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a594&nome=224108_CIMUNIC-05pr18c852d.pdf",
    "url_variante_am": ""
   },
   "R|2018|C852|226249_CIMUNIC-05pr18c852d.pdf": {
@@ -181747,7 +181747,7 @@
    "comune": "COSENZA",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "11/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225392_CIMUNIC-03cs18d086d.pdf",
    "note": "",
    "numero_atto": "6",
@@ -181757,8 +181757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a8f3&nome=225392_CIMUNIC-03cs18d086d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac28&nome=225392_CIMUNIC-03cs18d086AM.pdf"
   },
   "R|2018|D086|226335_CIMUNIC-03cs18d086d.pdf": {
    "altri_allegati": "",
@@ -181767,7 +181767,7 @@
    "comune": "COSENZA",
    "data_atto": "31/07/2018",
    "data_pubblicazione": "03/08/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226335_CIMUNIC-03cs18d086d.pdf",
    "note": "",
    "numero_atto": "32",
@@ -181777,8 +181777,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051af5d&nome=226335_CIMUNIC-03cs18d086d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b323&nome=226335_CIMUNIC-03cs18d086AM.pdf"
   },
   "R|2018|D112|222205_CIMUNIC-09lc18d112d.pdf": {
    "altri_allegati": "",
@@ -185087,7 +185087,7 @@
    "comune": "GONZAGA",
    "data_atto": "30/11/2017",
    "data_pubblicazione": "08/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223406_CIMUNIC-09mn18e089d.pdf",
    "note": "",
    "numero_atto": "53",
@@ -185097,8 +185097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a2d3&nome=223406_CIMUNIC-09mn18e089d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519fba&nome=223406_CIMUNIC-09mn18e089AM.pdf"
   },
   "R|2018|E103|222066_CIMUNIC-09bg18e103d.pdf": {
    "altri_allegati": "",
@@ -185787,7 +185787,7 @@
    "comune": "ISOLA DI CAPO RIZZUTO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "30/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225839_CIMUNIC-03kr18e339d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -185797,8 +185797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b164&nome=225839_CIMUNIC-03kr18e339d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae41&nome=225839_CIMUNIC-03kr18e339AM.pdf"
   },
   "R|2018|E339|225840_CIMUNIC-03kr18e339d.pdf": {
    "altri_allegati": "",
@@ -185807,7 +185807,7 @@
    "comune": "ISOLA DI CAPO RIZZUTO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "26/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225840_CIMUNIC-03kr18e339d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -185817,8 +185817,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae31&nome=225840_CIMUNIC-03kr18e339d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b168&nome=225840_CIMUNIC-03kr18e339AM.pdf"
   },
   "R|2018|E339|225841_CIMUNIC-03kr18e339d.pdf": {
    "altri_allegati": "",
@@ -185827,7 +185827,7 @@
    "comune": "ISOLA DI CAPO RIZZUTO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "26/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225841_CIMUNIC-03kr18e339d.pdf",
    "note": "",
    "numero_atto": "15",
@@ -185837,8 +185837,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae38&nome=225841_CIMUNIC-03kr18e339d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b169&nome=225841_CIMUNIC-03kr18e339AM.pdf"
   },
   "R|2018|E339|225842_CIMUNIC-03kr18e339d.pdf": {
    "altri_allegati": "",
@@ -186627,7 +186627,7 @@
    "comune": "LAVAGNA",
    "data_atto": "22/12/2017",
    "data_pubblicazione": "22/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223823_CIMUNIC-08ge18e488d.pdf",
    "note": "",
    "numero_atto": "45",
@@ -186637,8 +186637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a0b8&nome=223823_CIMUNIC-08ge18e488d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a0be&nome=223823_CIMUNIC-08ge18e488AM.pdf"
   },
   "R|2018|E488|225640_CIMUNIC-08ge18e488d.pdf": {
    "altri_allegati": "",
@@ -186647,7 +186647,7 @@
    "comune": "LAVAGNA",
    "data_atto": "19/03/2018",
    "data_pubblicazione": "24/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225640_CIMUNIC-08ge18e488d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -186657,8 +186657,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac9e&nome=225640_CIMUNIC-08ge18e488d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac9f&nome=225640_CIMUNIC-08ge18e488AM.pdf"
   },
   "R|2018|E488|225641_CIMUNIC-08ge18e488d.pdf": {
    "altri_allegati": "",
@@ -188727,7 +188727,7 @@
    "comune": "MARTINA FRANCA",
    "data_atto": "15/02/2018",
    "data_pubblicazione": "07/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224500_CIMUNIC-13ta18e986d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -188737,8 +188737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a9c6&nome=224500_CIMUNIC-13ta18e986d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a6d1&nome=224500_CIMUNIC-13ta18e986AM.pdf"
   },
   "R|2018|E986|224979_CIMUNIC-13ta18e986d.pdf": {
    "altri_allegati": "",
@@ -188747,7 +188747,7 @@
    "comune": "MARTINA FRANCA",
    "data_atto": "19/03/2018",
    "data_pubblicazione": "29/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224979_CIMUNIC-13ta18e986d.pdf",
    "note": "",
    "numero_atto": "38",
@@ -188757,8 +188757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a807&nome=224979_CIMUNIC-13ta18e986d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ab03&nome=224979_CIMUNIC-13ta18e986AM.pdf"
   },
   "R|2018|F009|224868_CIMUNIC-20tv18f009d.pdf": {
    "altri_allegati": "",
@@ -189387,7 +189387,7 @@
    "comune": "MERONE",
    "data_atto": "28/03/2018",
    "data_pubblicazione": "23/08/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226376_CIMUNIC-09co18f151d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -189397,8 +189397,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b344&nome=226376_CIMUNIC-09co18f151d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051af6b&nome=226376_CIMUNIC-09co18f151AM.pdf"
   },
   "R|2018|F151|226383_CIMUNIC-09co18f151d.pdf": {
    "altri_allegati": "",
@@ -190807,7 +190807,7 @@
    "comune": "ROSETO DEGLI ABRUZZI",
    "data_atto": "27/03/2018",
    "data_pubblicazione": "18/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222630_CIMUNIC-01te18f585d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -190817,8 +190817,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051984f&nome=222630_CIMUNIC-01te18f585d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519850&nome=222630_CIMUNIC-01te18f585AM.pdf"
   },
   "R|2018|F585|223957_CIMUNIC-01te18f585d.pdf": {
    "altri_allegati": "",
@@ -191887,7 +191887,7 @@
    "comune": "NERVIANO",
    "data_atto": "30/11/2017",
    "data_pubblicazione": "23/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222010_CIMUNIC-09mi18f874d.pdf",
    "note": "",
    "numero_atto": "112",
@@ -191897,8 +191897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519991&nome=222010_CIMUNIC-09mi18f874d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519996&nome=222010_CIMUNIC-09mi18f874AM.pdf"
   },
   "R|2018|F880|224981_CIMUNIC-07rm18f880d.pdf": {
    "altri_allegati": "",
@@ -192687,7 +192687,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "19/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222764_CIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -192697,8 +192697,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519c57&nome=222764_CIMUNIC-12no18g134d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519c64&nome=222764_CIMUNIC-12no18g134AM.pdf"
   },
   "R|2018|G134|225601_CIMUNIC-12no18g134d.pdf": {
    "altri_allegati": "",
@@ -192707,7 +192707,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "30/01/2018",
    "data_pubblicazione": "23/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225601_CIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "2",
@@ -192717,8 +192717,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac93&nome=225601_CIMUNIC-12no18g134d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ad96&nome=225601_CIMUNIC-12no18g134AM.pdf"
   },
   "R|2018|G134|225602_CIMUNIC-12no18g134d.pdf": {
    "altri_allegati": "",
@@ -192727,7 +192727,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "19/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225602_CIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -192737,8 +192737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac97&nome=225602_CIMUNIC-12no18g134d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051adb6&nome=225602_CIMUNIC-12no18g134AM.pdf"
   },
   "R|2018|G134|225603_CIMUNIC-12no18g134d.pdf": {
    "altri_allegati": "",
@@ -192747,7 +192747,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "19/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225603_CIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -192757,8 +192757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac98&nome=225603_CIMUNIC-12no18g134d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051adb2&nome=225603_CIMUNIC-12no18g134AM.pdf"
   },
   "R|2018|G134|225604_CIMUNIC-12no18g134d.pdf": {
    "altri_allegati": "",
@@ -192767,7 +192767,7 @@
    "comune": "ORTA SAN GIULIO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "19/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225604_CIMUNIC-12no18g134d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -192777,8 +192777,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac94&nome=225604_CIMUNIC-12no18g134d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051adaa&nome=225604_CIMUNIC-12no18g134AM.pdf"
   },
   "R|2018|G146|222511_CIMUNIC-14nu18g146d.pdf": {
    "altri_allegati": "",
@@ -193227,7 +193227,7 @@
    "comune": "PARABITA",
    "data_atto": "18/01/2018",
    "data_pubblicazione": "16/02/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224213_CIMUNIC-13le18g325d.pdf",
    "note": "",
    "numero_atto": "1",
@@ -193237,8 +193237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a90b&nome=224213_CIMUNIC-13le18g325d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a905&nome=224213_CIMUNIC-13le18g325AM.pdf"
   },
   "R|2018|G325|224214_CIMUNIC-13le18g325d.pdf": {
    "altri_allegati": "",
@@ -193267,7 +193267,7 @@
    "comune": "PARABITA",
    "data_atto": "01/03/2018",
    "data_pubblicazione": "19/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224803_CIMUNIC-13le18g325d.pdf",
    "note": "",
    "numero_atto": "9",
@@ -193277,8 +193277,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051aa9d&nome=224803_CIMUNIC-13le18g325d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a780&nome=224803_CIMUNIC-13le18g325AM.pdf"
   },
   "R|2018|G337|222611_CIMUNIC-05pr18g337d.pdf": {
    "altri_allegati": "",
@@ -193367,7 +193367,7 @@
    "comune": "PAVIA",
    "data_atto": "27/02/2018",
    "data_pubblicazione": "18/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225659_CIMUNIC-09pv18g388d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -193377,8 +193377,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051acc0&nome=225659_CIMUNIC-09pv18g388d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051add9&nome=225659_CIMUNIC-09pv18g388AM.pdf"
   },
   "R|2018|G389|222452_CIMUNIC-06ud18g389d.pdf": {
    "altri_allegati": "",
@@ -193607,7 +193607,7 @@
    "comune": "SAN GIOVANNI IN PERSICETO",
    "data_atto": "22/02/2018",
    "data_pubblicazione": "11/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "222635_CIMUNIC-05bo18g467d.pdf",
    "note": "",
    "numero_atto": "5",
@@ -193617,8 +193617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519862&nome=222635_CIMUNIC-05bo18g467d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051983d&nome=222635_CIMUNIC-05bo18g467AM.pdf"
   },
   "R|2018|G467|225405_CIMUNIC-05bo18g467d.pdf": {
    "altri_allegati": "",
@@ -197907,7 +197907,7 @@
    "comune": "SAN CESARIO SUL PANARO",
    "data_atto": "06/03/2018",
    "data_pubblicazione": "25/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223095_CIMUNIC-05mo18h794d.pdf",
    "note": "TARIFFA CON NATURA CORRISPETTIVA AI SENSI DELL'ART. 1, COMMA 668, L. 147/2013",
    "numero_atto": "7",
@@ -197917,8 +197917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519e50&nome=223095_CIMUNIC-05mo18h794d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519e59&nome=223095_CIMUNIC-05mo18h794AM.pdf"
   },
   "R|2018|H794|224166_CIMUNIC-05mo18h794d.pdf": {
    "altri_allegati": "",
@@ -197927,7 +197927,7 @@
    "comune": "SAN CESARIO SUL PANARO",
    "data_atto": "28/12/2017",
    "data_pubblicazione": "14/02/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224166_CIMUNIC-05mo18h794d.pdf",
    "note": "",
    "numero_atto": "78",
@@ -197937,8 +197937,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a5c1&nome=224166_CIMUNIC-05mo18h794d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a5aa&nome=224166_CIMUNIC-05mo18h794AM.pdf"
   },
   "R|2018|H794|226152_CIMUNIC-05mo18h794d.pdf": {
    "altri_allegati": "",
@@ -197947,7 +197947,7 @@
    "comune": "SAN CESARIO SUL PANARO",
    "data_atto": "28/03/2018",
    "data_pubblicazione": "28/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226152_CIMUNIC-05mo18h794d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -197957,8 +197957,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b27c&nome=226152_CIMUNIC-05mo18h794d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051aed7&nome=226152_CIMUNIC-05mo18h794AM.pdf"
   },
   "R|2018|H794|226153_CIMUNIC-05mo18h794d.pdf": {
    "altri_allegati": "",
@@ -197967,7 +197967,7 @@
    "comune": "SAN CESARIO SUL PANARO",
    "data_atto": "28/03/2018",
    "data_pubblicazione": "04/06/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "226153_CIMUNIC-05mo18h794d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -197977,8 +197977,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b283&nome=226153_CIMUNIC-05mo18h794d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051aecb&nome=226153_CIMUNIC-05mo18h794AM.pdf"
   },
   "R|2018|H794|226154_CIMUNIC-05mo18h794d.pdf": {
    "altri_allegati": "",
@@ -198587,7 +198587,7 @@
    "comune": "SANLURI",
    "data_atto": "07/02/2018",
    "data_pubblicazione": "07/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224421_CIMUNIC-14su18h974d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -198597,8 +198597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a6a1&nome=224421_CIMUNIC-14su18h974d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a694&nome=224421_CIMUNIC-14su18h974AM.pdf"
   },
   "R|2018|H974|224422_CIMUNIC-14su18h974d.pdf": {
    "altri_allegati": "",
@@ -198607,7 +198607,7 @@
    "comune": "SANLURI",
    "data_atto": "31/01/2018",
    "data_pubblicazione": "07/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224422_CIMUNIC-14su18h974d.pdf",
    "note": "",
    "numero_atto": "6",
@@ -198617,8 +198617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a97a&nome=224422_CIMUNIC-14su18h974d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a689&nome=224422_CIMUNIC-14su18h974AM.pdf"
   },
   "R|2018|H974|225327_CIMUNIC-14su18h974d.pdf": {
    "altri_allegati": "",
@@ -198627,7 +198627,7 @@
    "comune": "SANLURI",
    "data_atto": "07/03/2018",
    "data_pubblicazione": "19/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225327_CIMUNIC-14su18h974d.pdf",
    "note": "",
    "numero_atto": "26",
@@ -198637,8 +198637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac01&nome=225327_CIMUNIC-14su18h974d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac0c&nome=225327_CIMUNIC-14su18h974AM.pdf"
   },
   "R|2018|H982|222526_CIMUNIC-15me18h982d.pdf": {
    "altri_allegati": "",
@@ -200927,7 +200927,7 @@
    "comune": "SIGNA",
    "data_atto": "20/12/2017",
    "data_pubblicazione": "18/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "221972_CIMUNIC-16fi18i728d.pdf",
    "note": "",
    "numero_atto": "66/2017",
@@ -200937,8 +200937,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080519982&nome=221972_CIMUNIC-16fi18i728d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805195bb&nome=221972_CIMUNIC-16fi18i728AM.pdf"
   },
   "R|2018|I728|223758_CIMUNIC-16fi18i728d.pdf": {
    "altri_allegati": "",
@@ -200947,7 +200947,7 @@
    "comune": "SIGNA",
    "data_atto": "20/12/2017",
    "data_pubblicazione": "18/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223758_CIMUNIC-16fi18i728d.pdf",
    "note": "",
    "numero_atto": "64/2017",
@@ -200957,8 +200957,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080542be3&nome=223758_CIMUNIC-16fi18i728d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080542bce&nome=223758_CIMUNIC-16fi18i728AM.pdf"
   },
   "R|2018|I728|224566_CIMUNIC-16fi18i728d.pdf": {
    "altri_allegati": "",
@@ -200967,7 +200967,7 @@
    "comune": "SIGNA",
    "data_atto": "19/02/2018",
    "data_pubblicazione": "09/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224566_CIMUNIC-16fi18i728d.pdf",
    "note": "",
    "numero_atto": "7",
@@ -200977,8 +200977,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a6ff&nome=224566_CIMUNIC-16fi18i728d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a9e7&nome=224566_CIMUNIC-16fi18i728AM.pdf"
   },
   "R|2018|I741|223976_CIMUNIC-01te18i741d.pdf": {
    "altri_allegati": "",
@@ -202707,7 +202707,7 @@
    "comune": "TRAVERSETOLO",
    "data_atto": "15/02/2018",
    "data_pubblicazione": "19/03/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "224778_CIMUNIC-05pr18l346d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -202717,8 +202717,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a76f&nome=224778_CIMUNIC-05pr18l346d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051aa92&nome=224778_CIMUNIC-05pr18l346AM.pdf"
   },
   "R|2018|L346|226251_CIMUNIC-05pr18l346d.pdf": {
    "altri_allegati": "",
@@ -203527,7 +203527,7 @@
    "comune": "VARALLO",
    "data_atto": "02/03/2018",
    "data_pubblicazione": "23/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225307_CIMUNIC-12vc18l669d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -203537,8 +203537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a8d3&nome=225307_CIMUNIC-12vc18l669d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051abed&nome=225307_CIMUNIC-12vc18l669AM.pdf"
   },
   "R|2018|L669|457155_CIMUNIC-12vc18l669d.pdf": {
    "altri_allegati": "",
@@ -203547,7 +203547,7 @@
    "comune": "VARALLO",
    "data_atto": "02/03/2018",
    "data_pubblicazione": "12/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "457155_CIMUNIC-12vc18l669d.pdf",
    "note": "",
    "numero_atto": "11",
@@ -203557,8 +203557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd417b&nome=457155_CIMUNIC-12vc18l669d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd3def&nome=457155_CIMUNIC-12vc18l669AM.pdf"
   },
   "R|2018|L669|457161_CIMUNIC-12vc18l669d.pdf": {
    "altri_allegati": "",
@@ -203567,7 +203567,7 @@
    "comune": "VARALLO",
    "data_atto": "17/12/2018",
    "data_pubblicazione": "12/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "457161_CIMUNIC-12vc18l669d.pdf",
    "note": "",
    "numero_atto": "68",
@@ -203577,8 +203577,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd4198&nome=457161_CIMUNIC-12vc18l669d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd418e&nome=457161_CIMUNIC-12vc18l669AM.pdf"
   },
   "R|2018|L670|226243_CIMUNIC-12no18l670d.pdf": {
    "altri_allegati": "",
@@ -205627,7 +205627,7 @@
    "comune": "COLLI AL METAURO",
    "data_atto": "19/03/2018",
    "data_pubblicazione": "19/04/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225569_CIMUNIC-10pu18m380d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -205637,8 +205637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ac87&nome=225569_CIMUNIC-10pu18m380d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ada2&nome=225569_CIMUNIC-10pu18m380AM.pdf"
   },
   "R|2018|M380|225577_CIMUNIC-10pu18m380d.pdf": {
    "altri_allegati": "",
