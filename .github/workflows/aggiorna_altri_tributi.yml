@@ -56,9 +56,9 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      # GitHub consente un numero limitato di job contemporanei per account, condiviso con l'IMU
-      # e con le altre repo: al massimo 7 anni alla volta, gli altri partono man mano
-      max-parallel: 7
+      # Pochi anni alla volta: il sito del MEF non regge molte connessioni contemporanee (con 14 anni
+      # per repo in parallelo le richieste andavano in timeout e nessun blocco arrivava a salvare)
+      max-parallel: 3
       matrix:
         anno: ${{ fromJSON(needs.anni.outputs.anni) }}
     env:
