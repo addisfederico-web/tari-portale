@@ -31,10 +31,14 @@ COLONNE_TARIFFE = [
     "quota_fissa", "quota_fissa_raw", "unita_quota_fissa", "quota_variabile", "quota_variabile_raw",
     "unita_quota_variabile", "tariffa_totale", "modalita_estrazione",
 ]
+# Versione del lettore delle tariffe (tariffe_tari.py + questo file). Va aumentata quando la lettura
+# migliora: le delibere lette con una versione precedente vengono rielaborate dai run successivi.
+VERSIONE_LETTORE = "2"
+
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
     "nome_file_principale", "url_delibera", "url_allegati", "stato_estrazione", "metodo", "tariffe_trovate",
-    "anno_tariffe_confermate",
+    "anno_tariffe_confermate", "versione_lettore",
 ]
 
 
@@ -112,9 +116,13 @@ def _tariffe_pdf(path: str) -> tuple[List[tuple[List[Dict[str, Any]], str]], str
     return letture, testo
 
 
+# La delibera conferma le tariffe stesse ("conferma tariffe TARI per l'anno 2027", "confermare, per l'anno
+# 2027, l'articolazione tariffaria dell'anno 2026", "le tariffe ... sono confermate"), non altro vicino
+# alla parola tariffe ("determinazione delle tariffe ... confermando la procedura di approvazione").
 _RE_CONFERMA = re.compile(
-    r"conferm\w*[^.;]{0,160}?(?:tariff|articolazione\s+tariffaria)|"
-    r"(?:tariff\w*|articolazione\s+tariffaria)[^.;]{0,80}?conferm",
+    r"conferm\w*\s*,?\s*(?:per\s+l['’]\s*anno\s+\d{4}\s*,?\s*)?(?:anche\s+)?(?:(?:le|gli|i|l['’])\s*)?"
+    r"(?:tariff\w*|articolazione\s+tariffaria)|"
+    r"(?:tariff\w*|articolazione\s+tariffaria)(?:\s+[\w'’/.-]+){0,6}?\s+(?:sono|vengono|restano|siano|vengano)\s+confermat",
     flags=re.IGNORECASE,
 )
 
@@ -232,8 +240,11 @@ def main() -> None:
         da_fare = [
             a for k, a in atti.items()
             if k.startswith(f"D|{anno}|") and a.get("tributo", "").strip().upper() == "TARI"
-            and a.get("link_completi") and a["nome_file_principale"] not in riepilogo
+            and a.get("link_completi")
+            and riepilogo.get(a["nome_file_principale"], {}).get("versione_lettore") != VERSIONE_LETTORE
         ]
+        # prima le delibere mai lette, poi quelle da rileggere con il lettore aggiornato
+        da_fare.sort(key=lambda a: a["nome_file_principale"] in riepilogo)
         if max_atti:
             da_fare = da_fare[:max_atti]
         print(f"[{anno}] delibere TARI da elaborare: {len(da_fare)} (già nel riepilogo: {len(riepilogo)})", flush=True)
@@ -246,6 +257,9 @@ def main() -> None:
                 if esito is None:
                     continue
                 a = esito["atto"]
+                if a["nome_file_principale"] in riepilogo:
+                    # rielaborazione: le righe della lettura precedente vengono sostituite
+                    tariffe = [r for r in tariffe if r.get("url_delibera") != a["url_documento"]]
                 base = {
                     "codice_catastale": a["codice_catastale"], "comune": a["comune"], "provincia": a["provincia"],
                     "regione": a["regione"], "anno": a["anno"], "numero_delibera": a["numero_atto"],
@@ -273,6 +287,7 @@ def main() -> None:
                     ),
                     "metodo": esito["metodo"], "tariffe_trovate": len(esito["tariffe"]),
                     "anno_tariffe_confermate": esito["anno_confermato"],
+                    "versione_lettore": VERSIONE_LETTORE,
                 }
                 fatti += 1
                 if fatti % 50 == 0:

@@ -108,7 +108,10 @@ def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
             info["tipo_utenza"] = "domestica_pertinenza"
         elif m and re.search(r"compostagg|\baire\b|riduz|agevol|esenz|ridott", testo, flags=re.IGNORECASE):
             info["tipo_utenza"] = "domestica_agevolata"
-        elif re.search(r"non\s+resident|a\s+disposizione", testo, flags=re.IGNORECASE):
+        elif re.search(r"non\s+resident", testo, flags=re.IGNORECASE) or (
+            not m and re.search(r"a\s+disposizione", testo, flags=re.IGNORECASE)
+        ):
+            # "1 componente compresi gli immobili a disposizione" resta la tariffa domestica di 1 componente
             info["tipo_utenza"] = "domestica_non_residenti"
         elif m:
             info["tipo_utenza"] = "domestica"
@@ -116,7 +119,7 @@ def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
         return info
     # codici a due livelli "2 .1 Musei" / "2.10 Negozi": classe 2 (non domestiche), categoria 1 / 10
     m_cat = re.match(r"^\s*\d\s*\.\s*(\d{1,2}[a-z]?)\b", etichetta) or re.match(
-        r"^\s*(?:T0?)?(\d{1,3}[a-z]?)\b[\s.\-)]*", etichetta, flags=re.IGNORECASE
+        r"^\s*(?:T0?)?(\d{1,3}(?:[a-z](?![a-zà-ÿ]))?)(?=[\s.\-)]|[A-ZÀ-Ý]|$)", etichetta
     )
     if m_cat or contesto == "non_domestica":
         info["tipo_utenza"] = "non_domestica"
@@ -242,9 +245,11 @@ def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
 # contiene l'etichetta dell'utenza seguita da esattamente due importi (quota fissa e quota variabile):
 #   "1 COMPONENTE 0,2726 81,5594", "a) una persona € 0,5006 a) una persona € 71,6287",
 #   "3 Stabilimenti balneari € 1,26 3 Stabilimenti balneari € 3,36"
-_RE_IMPORTO = re.compile(r"(?<![\d,.])(\d{1,4},\d{2,6})(?![\d,])")
+# importo con la virgola, non seguito da "%" (le percentuali delle tabelle di esempio non sono tariffe)
+_RE_IMPORTO = re.compile(r"(?<![\d,.])(\d{1,4},\d{2,6})(?![\d,]|\s*%)")
 _RE_IMPORTO_EURO = re.compile(r"€\s*(\d{1,4},\d{2,6})")
-_RE_CATEGORIA_TESTO = re.compile(r"^(?:T0?)?\d{1,3}[a-z]?[\s.\-)]+\s*[A-Za-zÀ-ÿ]")
+# codice di categoria seguito dalla descrizione, anche attaccato ("101MUSEI, BIBLIOTECHE")
+_RE_CATEGORIA_TESTO = re.compile(r"^(?:T0?)?\d{1,3}(?:[a-z](?![a-zà-ÿ]))?(?:[\s.\-)]+\s*[A-Za-zÀ-ÿ]|[A-ZÀ-Ý])")
 
 
 def pulisci_ocr(testo: str) -> str:
@@ -254,28 +259,44 @@ def pulisci_ocr(testo: str) -> str:
     return re.sub(r"[ \t]+", " ", testo)
 
 
+def _importi_riga(riga: str) -> tuple[List[str], Any]:
+    """(fissa e variabile come scritti, totale o "") se la riga ha due importi, o tre con il totale."""
+    for testo in (riga, re.sub(r"(?<=\s)(\d) (\d{1,3},\d)", r"\1\2", riga)):
+        # la seconda prova unisce cifre spezzate dall'estrazione ("1 0,2092" -> "10,2092"),
+        # accettata solo se poi il totale torna
+        importi = _RE_IMPORTO_EURO.findall(testo) or _RE_IMPORTO.findall(testo)
+        if len(importi) == 3:
+            a, b, c = (numero(x) for x in importi)
+            if None not in (a, b, c) and abs(a + b - c) <= 0.0002 * max(1.0, c) + 0.0002:
+                return importi[:2], c
+        elif len(importi) == 2 and testo is riga:
+            return importi, ""
+    return [], ""
+
+
 def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
     risultati: List[Dict[str, Any]] = []
     sezione = ""
     visti: set = set()
-    for riga in (re.sub(r"\s+", " ", r).strip() for r in testo.splitlines()):
+    righe = [re.sub(r"\s+", " ", r).strip() for r in testo.splitlines()]
+    for i, riga in enumerate(righe):
         if re.search(r"non[\s_]+domestic|attivit[aà]\s+produttiv|usi\s+non\s+domestic", riga, flags=re.IGNORECASE):
             sezione = "non_domestica"
         elif re.search(r"utenze[\s_]+domestiche|usi\s+domestici", riga, flags=re.IGNORECASE):
             sezione = "domestica"
-        importi = _RE_IMPORTO_EURO.findall(riga) or _RE_IMPORTO.findall(riga)
-        totale = ""
-        # tre importi: valido solo se il terzo è il totale di fissa + variabile (es. "0,7332 0,3449 1,0782")
-        if len(importi) == 3:
-            a, b, c = (numero(x) for x in importi)
-            if None not in (a, b, c) and abs(a + b - c) <= 0.0002 * max(1.0, c) + 0.0002:
-                totale = c
-                importi = importi[:2]
+        importi, totale = _importi_riga(riga)
         if len(importi) != 2:
             continue
         etichetta = re.split(r"€|\d{1,4},\d", riga)[0].strip(" :-")
         if not etichetta:
             continue
+        if not _RE_COMPONENTI.search(etichetta) and sezione == "domestica":
+            # etichetta spezzata su più righe ("... FINO A 1 COMPONENTE COMPRESI GLI" / "100" / "IMMOBILI ... 0,74 65,17"):
+            # si guarda indietro fino a due righe senza importi
+            for j in (i - 1, i - 2):
+                if j >= 0 and not _RE_IMPORTO.search(righe[j]) and _RE_COMPONENTI.search(righe[j]):
+                    etichetta = " ".join(righe[j:i] + [etichetta]).strip()
+                    break
         if _RE_COMPONENTI.search(etichetta):
             info = _classifica_riga(etichetta, "domestica")
         elif sezione == "non_domestica" and _RE_CATEGORIA_TESTO.match(etichetta):

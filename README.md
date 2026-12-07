@@ -13,7 +13,7 @@ Formato di tutti i CSV: UTF-8, separatore `;`.
   - `quota_fissa` in euro al m² (`unita_quota_fissa = euro_mq`); `quota_variabile` in euro l'anno per le utenze domestiche (`euro_anno`) e in euro al m² per le non domestiche (`euro_mq`).
   - I numeri usano il punto (`0.2726`); le colonne `_raw` hanno il valore come scritto nella delibera (`0,2726`).
   - `modalita_estrazione`: `tabella` (tabella del PDF), `testo` (righe di testo) o `ocr` (scansione), in ordine di affidabilità.
-- `riepilogo_tariffe_tari_<anno>.csv`: una riga per delibera TARI elaborata, con link, esito e numero di tariffe trovate. `stato_estrazione`: `ok` (tariffe lette), `conferma_anno_precedente` (la delibera conferma tariffe già approvate: sono quelle dell'anno in `anno_tariffe_confermate`), `nessuna_tariffa_riconosciuta`. Un comune può avere più delibere TARI nello stesso anno (tariffe, scadenze, agevolazioni): solo alcune contengono le tariffe.
+- `riepilogo_tariffe_tari_<anno>.csv`: una riga per delibera TARI elaborata, con link, esito e numero di tariffe trovate. `stato_estrazione`: `ok` (tariffe lette), `conferma_anno_precedente` (la delibera conferma tariffe già approvate: sono quelle dell'anno in `anno_tariffe_confermate`), `nessuna_tariffa_riconosciuta`. `versione_lettore`: versione del lettore che l'ha elaborata; quando il lettore migliora, le delibere lette con una versione precedente vengono rilette in automatico. Un comune può avere più delibere TARI nello stesso anno (tariffe, scadenze, agevolazioni): solo alcune contengono le tariffe.
 
 `indici_tari_csv/` contiene gli indici scaricati dal MEF; `manifest_tari/<anno>.json` tiene traccia degli atti già risolti (un file per anno).
 
