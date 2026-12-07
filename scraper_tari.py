@@ -29,7 +29,7 @@ RISULTATO_URL = BASE_DIR_URL + "risultato.htm"
 
 INDICI_DIR = "indici_tari_csv"
 EXPORT_DIR = "export_tari"
-MANIFEST_FILE = "manifest_tari.json"
+MANIFEST_DIR = "manifest_tari"
 DEFAULT_WORKERS = 6
 NUMERO_ALLEGATI_CSV = 3  # colonne url_allegato_at1..at3; gli eventuali successivi in "altri_allegati"
 
@@ -130,21 +130,31 @@ def risolvi_anni_target() -> list[str]:
     return [str(y) for y in range(anno_corrente + 1, 2013, -1)]
 
 
-def load_manifest() -> dict:
-    if os.path.exists(MANIFEST_FILE):
-        with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
-            data = json.load(f)
-    else:
-        data = {}
-    return {"atti": data.get("atti", {})}
+def _manifest_anno(anno: str) -> str:
+    return os.path.join(MANIFEST_DIR, f"{anno}.json")
+
+
+def load_manifest(anni: list[str]) -> dict:
+    """Un file per anno: i run dei diversi anni girano in parallelo senza toccare gli stessi file."""
+    atti = {}
+    for anno in anni:
+        if os.path.exists(_manifest_anno(anno)):
+            with open(_manifest_anno(anno), "r", encoding="utf-8") as f:
+                atti.update(json.load(f).get("atti", {}))
+    return {"atti": atti}
 
 
 def save_manifest(manifest: dict) -> None:
+    per_anno: dict[str, dict] = {}
+    for chiave, atto in manifest["atti"].items():
+        per_anno.setdefault(chiave.split("|")[1], {})[chiave] = atto
     with _LOCK:
-        tmp_path = f"{MANIFEST_FILE}.tmp"
-        with open(tmp_path, "w", encoding="utf-8") as f:
-            json.dump(manifest, f, indent=1, ensure_ascii=False, sort_keys=True)
-        os.replace(tmp_path, MANIFEST_FILE)
+        os.makedirs(MANIFEST_DIR, exist_ok=True)
+        for anno, atti in per_anno.items():
+            tmp_path = f"{_manifest_anno(anno)}.tmp"
+            with open(tmp_path, "w", encoding="utf-8") as f:
+                json.dump({"atti": atti}, f, indent=1, ensure_ascii=False, sort_keys=True)
+            os.replace(tmp_path, _manifest_anno(anno))
 
 
 def nomi_pdf_riga(row: dict) -> list[str]:
@@ -301,14 +311,14 @@ def salva_csv_anno(tipo_cod: str, anno: str, atti: dict) -> None:
 
 def main():
     global _SCADENZA
-    manifest = load_manifest()
+    anni = risolvi_anni_target()
+    manifest = load_manifest(anni)
     atti = manifest["atti"]
     workers = leggi_intero_env("SCRAPER_WORKERS", DEFAULT_WORKERS)
     max_minuti = leggi_intero_env("MAX_MINUTI_SCRAPER", 0)
     _SCADENZA = time.time() + max_minuti * 60 if max_minuti else 0.0
     completo = True
 
-    anni = risolvi_anni_target()
     print(f"Anni: {', '.join(anni)} | workers={workers}", flush=True)
 
     for anno in anni:

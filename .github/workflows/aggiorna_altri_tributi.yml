@@ -1,11 +1,14 @@
 name: Aggiorna TARI e altri tributi
 
-# Ogni giorno controlla gli indici MEF (nuova_at) di tutti gli anni, dal 2014 all'anno prossimo:
-# aggiunge ai CSV i link degli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate.
-# Atti e delibere già fatti non vengono rifatti; i PDF vengono eliminati subito dopo la lettura.
+# Controlla gli indici MEF (nuova_at) di tutti gli anni, dal 2014 all'anno prossimo: aggiunge ai CSV
+# i link degli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate.
+# Ogni anno gira in un job a parte, tutti in parallelo: ogni anno ha i suoi file (CSV e manifest),
+# quindi i job non si pestano i piedi. Atti e delibere già fatti non vengono rifatti.
+# Repo pubblica: un run ogni 6 ore finché lo storico non è completo (minuti illimitati).
+# Repo privata: un solo run al giorno (quello delle 3:43 UTC) per restare nei minuti del piano.
 on:
   schedule:
-    - cron: "43 3 * * *"
+    - cron: "43 3,9,15,21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,16 +20,47 @@ concurrency:
 
 env:
   ANNO_MINIMO: "2014"
-  # Repo pubblica: minuti di Actions illimitati. Repo privata: si resta nei minuti del piano.
   MINUTI_MASSIMI_PUBBLICA: "300"
   MINUTI_MASSIMI_PRIVATA: "50"
   # Delibere TARI per blocco: dopo ogni blocco i CSV vengono salvati
   DELIBERE_PER_BLOCCO: "150"
 
 jobs:
-  aggiorna-tari:
+  anni:
+    runs-on: ubuntu-latest
+    outputs:
+      anni: ${{ steps.anni.outputs.anni }}
+      minuti: ${{ steps.anni.outputs.minuti }}
+    steps:
+      - id: anni
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Se la verifica non riesce si usa il limite più prudente (repo privata)
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private 2>/dev/null)" = "false" ]; then
+            echo "minuti=$MINUTI_MASSIMI_PUBBLICA" >> "$GITHUB_OUTPUT"
+          else
+            echo "minuti=$MINUTI_MASSIMI_PRIVATA" >> "$GITHUB_OUTPUT"
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%H)" != "03" ]; then
+              echo "Repo privata: si lavora solo nel run delle 3:43 UTC."
+              echo "anni=[]" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "anni=$(seq $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+
+  anno:
+    needs: anni
+    if: needs.anni.outputs.anni != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        anno: ${{ fromJSON(needs.anni.outputs.anni) }}
+    env:
+      ANNO: ${{ matrix.anno }}
+      MINUTI_MASSIMI: ${{ needs.anni.outputs.minuti }}
 
     steps:
       - name: Checkout repository
@@ -44,64 +78,54 @@ jobs:
           sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
 
       - name: Installa dipendenze Python
-        run: |
-          pip install -r requirements.txt
+        run: pip install -r requirements.txt
 
       - name: Aggiorna link e tariffe
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          # Se la verifica non riesce si usa il limite più prudente (repo privata)
-          if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private 2>/dev/null)" = "false" ]; then
-            MINUTI_MASSIMI="$MINUTI_MASSIMI_PUBBLICA"
-          else
-            MINUTI_MASSIMI="$MINUTI_MASSIMI_PRIVATA"
-          fi
-          echo "Tempo massimo per questo run: $MINUTI_MASSIMI minuti"
-
+          echo "Anno $ANNO, tempo massimo $MINUTI_MASSIMI minuti"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          export ANNI_TARI="$(seq -s ' ' $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO")"
+          export ANNI_TARI="$ANNO"
           export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
+          export MAX_ATTI_PER_RUN="$DELIBERE_PER_BLOCCO"
           FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
 
-          export MAX_ATTI_PER_RUN="$DELIBERE_PER_BLOCCO"
           salva() {
-            git add -A export_tari indici_tari_csv manifest_tari.json
+            git add -A export_tari/"$ANNO" indici_tari_csv manifest_tari/"$ANNO".json
             if git diff --cached --quiet; then return 1; fi
             git commit -q -m "$1"
-            git pull -q --rebase origin main
-            git push -q origin main
+            # Gli altri anni salvano in parallelo: se il push viene rifiutato si riallinea e si riprova
+            for i in 1 2 3 4 5 6; do
+              git pull -q --rebase origin main && git push -q origin main && return 0
+              sleep $(( RANDOM % 20 + 5 ))
+            done
+            return 1
           }
 
-          # Un anno alla volta: prima i link, poi le tariffe TARI a blocchi
-          for ANNO in $ANNI_TARI; do
-            [ "$SECONDS" -ge "$FINE" ] && { echo "Tempo massimo raggiunto: si riprende al prossimo run."; break; }
-            export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
-            echo "::group::Anno $ANNO: link"
-            ANNI_TARI="$ANNO" python scraper_tari.py
-            echo "::endgroup::"
-            salva "Aggiorna link TARI e altri tributi $ANNO" || true
+          export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
+          python scraper_tari.py
+          salva "Aggiorna link TARI e altri tributi $ANNO" || true
 
-            BLOCCO=0
-            while [ "$SECONDS" -lt "$FINE" ]; do
-              BLOCCO=$(( BLOCCO + 1 ))
-              # L'OCR può sforare di poco: oltre, le delibere restano per il run successivo
-              export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
-              echo "::group::Anno $ANNO: tariffe, blocco $BLOCCO"
-              ANNI_TARI="$ANNO" python estrai_tariffe_tari.py
-              echo "::endgroup::"
-              salva "Aggiorna tariffe TARI $ANNO (blocco $BLOCCO)" || break
-            done
+          BLOCCO=0
+          while [ "$SECONDS" -lt "$FINE" ]; do
+            BLOCCO=$(( BLOCCO + 1 ))
+            # L'OCR può sforare di poco: oltre, le delibere restano per il run successivo
+            export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
+            echo "::group::Tariffe $ANNO, blocco $BLOCCO"
+            python estrai_tariffe_tari.py
+            echo "::endgroup::"
+            salva "Aggiorna tariffe TARI $ANNO (blocco $BLOCCO)" || break
           done
 
       - name: Salva i progressi anche se il run è stato interrotto
         if: cancelled() || failure()
         run: |
-          git add -A export_tari indici_tari_csv manifest_tari.json
+          git add -A export_tari/"$ANNO" indici_tari_csv manifest_tari/"$ANNO".json
           if ! git diff --cached --quiet; then
-            git commit -q -m "Aggiorna link TARI (salvataggio dopo interruzione)"
-            git pull -q --rebase origin main
-            git push -q origin main
+            git commit -q -m "Aggiorna TARI $ANNO (salvataggio dopo interruzione)"
+            for i in 1 2 3 4 5 6; do
+              git pull -q --rebase origin main && git push -q origin main && exit 0
+              sleep $(( RANDOM % 20 + 5 ))
+            done
           fi

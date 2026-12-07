@@ -1,6 +1,6 @@
 """Tariffe TARI per comune e anno, lette dalle delibere TARI (documento e allegati -atN).
 
-Usa i link risolti da scraper_tari.py (manifest_tari.json). Elabora solo le delibere TARI non ancora
+Usa i link risolti da scraper_tari.py (manifest_tari/<anno>.json). Elabora solo le delibere TARI non ancora
 presenti nel riepilogo; i PDF vengono scaricati in una cartella temporanea ed eliminati subito dopo.
 """
 
@@ -18,7 +18,7 @@ import requests
 
 import tariffe_tari as tt
 
-MANIFEST_FILE = "manifest_tari.json"
+MANIFEST_DIR = "manifest_tari"
 EXPORT_DIR = "export_tari"
 MAX_PAGINE_TABELLE = 60
 MAX_PAGINE_OCR = 15
@@ -218,10 +218,12 @@ def main() -> None:
     anni = [a for a in re.split(r"[\s,;]+", os.environ.get("ANNI_TARI", "")) if a]
     max_atti = int(os.environ.get("MAX_ATTI_PER_RUN") or 0)
     workers = int(os.environ.get("EXTRACT_WORKERS") or min(4, os.cpu_count() or 2))
-    with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
-        atti = json.load(f).get("atti", {})
-
     for anno in anni:
+        path_man = os.path.join(MANIFEST_DIR, f"{anno}.json")
+        if not os.path.exists(path_man):
+            continue
+        with open(path_man, "r", encoding="utf-8") as f:
+            atti = json.load(f).get("atti", {})
         path_tar = os.path.join(EXPORT_DIR, anno, f"tariffe_tari_{anno}.csv")
         path_riep = os.path.join(EXPORT_DIR, anno, f"riepilogo_tariffe_tari_{anno}.csv")
         riepilogo = {r["nome_file_principale"]: r for r in _leggi_csv(path_riep)}

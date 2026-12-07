@@ -15,7 +15,7 @@ Formato di tutti i CSV: UTF-8, separatore `;`.
   - `modalita_estrazione`: `tabella` (tabella del PDF), `testo` (righe di testo) o `ocr` (scansione), in ordine di affidabilità.
 - `riepilogo_tariffe_tari_<anno>.csv`: una riga per delibera TARI elaborata, con link, esito e numero di tariffe trovate. `stato_estrazione`: `ok` (tariffe lette), `conferma_anno_precedente` (la delibera conferma tariffe già approvate: sono quelle dell'anno in `anno_tariffe_confermate`), `nessuna_tariffa_riconosciuta`. Un comune può avere più delibere TARI nello stesso anno (tariffe, scadenze, agevolazioni): solo alcune contengono le tariffe.
 
-`indici_tari_csv/` contiene gli indici scaricati dal MEF; `manifest_tari.json` tiene traccia degli atti già risolti.
+`indici_tari_csv/` contiene gli indici scaricati dal MEF; `manifest_tari/<anno>.json` tiene traccia degli atti già risolti (un file per anno).
 
 ## Aggiornamento (automatico)
 
