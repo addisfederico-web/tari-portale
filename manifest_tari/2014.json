@@ -89247,7 +89247,7 @@
    "comune": "PENNADOMO",
    "data_atto": "03/10/2014",
    "data_pubblicazione": "27/10/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "126767_DIMUNIC-01ch14g434d.pdf",
    "note": "TARIFFE PUBBLICATE A PARTE-STESSI ESTREMI DELIBERA",
    "numero_atto": "27",
@@ -89257,7 +89257,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804f9da4&nome=126767_DIMUNIC-01ch14g434d.pdf",
    "url_variante_am": ""
   },
   "D|2014|G434|126768_DIMUNIC-01ch14g434d.pdf": {
@@ -89287,7 +89287,7 @@
    "comune": "PENNADOMO",
    "data_atto": "03/10/2014",
    "data_pubblicazione": "27/10/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "126770_DIMUNIC-01ch14g434d.pdf",
    "note": "TARIFFE PUBBLICATE A PARTE-STESSI ESTREMI DELIBERA",
    "numero_atto": "28",
@@ -89297,7 +89297,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804f9d9a&nome=126770_DIMUNIC-01ch14g434d.pdf",
    "url_variante_am": ""
   },
   "D|2014|G434|126771_DIMUNIC-01ch14g434d.pdf": {
@@ -89347,7 +89347,7 @@
    "comune": "PENNADOMO",
    "data_atto": "03/10/2014",
    "data_pubblicazione": "28/10/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "127290_DIMUNIC-01ch14g434d.pdf",
    "note": "ERRATA CORRIGE",
    "numero_atto": "28",
@@ -89357,7 +89357,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fa29f&nome=127290_DIMUNIC-01ch14g434d.pdf",
    "url_variante_am": ""
   },
   "D|2014|G435|122455_DIMUNIC-01ch14g435d.pdf": {
@@ -142167,7 +142167,7 @@
    "comune": "ACQUAPENDENTE",
    "data_atto": "29/09/2014",
    "data_pubblicazione": "20/10/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "136257_CIMUNIC-07vt14a040d.pdf",
    "note": "",
    "numero_atto": "53",
@@ -142177,8 +142177,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fec3e&nome=136257_CIMUNIC-07vt14a040d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fec36&nome=136257_CIMUNIC-07vt14a040AM.pdf"
   },
   "R|2014|A041|135739_CIMUNIC-03cs14a041d.pdf": {
    "altri_allegati": "",
@@ -145267,7 +145267,7 @@
    "comune": "BAGNARA DI ROMAGNA",
    "data_atto": "24/03/2014",
    "data_pubblicazione": "14/05/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "128990_CIMUNIC-05ra14a551d.pdf",
    "note": "",
    "numero_atto": "13",
@@ -145277,8 +145277,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fb14f&nome=128990_CIMUNIC-05ra14a551d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804faf54&nome=128990_CIMUNIC-05ra14a551AM.pdf"
   },
   "R|2014|A551|135427_CIMUNIC-05ra14a551d.pdf": {
    "altri_allegati": "",
@@ -158947,7 +158947,7 @@
    "comune": "COLLECCHIO",
    "data_atto": "30/09/2014",
    "data_pubblicazione": "23/10/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "136408_CIMUNIC-05pr14c852d.pdf",
    "note": "",
    "numero_atto": "65",
@@ -158957,8 +158957,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fed3b&nome=136408_CIMUNIC-05pr14c852d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fed3c&nome=136408_CIMUNIC-05pr14c852AM.pdf"
   },
   "R|2014|C852|137825_CIMUNIC-05pr14c852d.pdf": {
    "altri_allegati": "",
@@ -160587,7 +160587,7 @@
    "comune": "COTIGNOLA",
    "data_atto": "31/03/2014",
    "data_pubblicazione": "11/05/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "128865_CIMUNIC-05ra14d121d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -160597,8 +160597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fac8d&nome=128865_CIMUNIC-05ra14d121d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804faca7&nome=128865_CIMUNIC-05ra14d121AM.pdf"
   },
   "R|2014|D121|135432_CIMUNIC-05ra14d121d.pdf": {
    "altri_allegati": "",
@@ -162927,7 +162927,7 @@
    "comune": "FERRARA",
    "data_atto": "23/07/2014",
    "data_pubblicazione": "29/07/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "131033_CIMUNIC-05fe14d548d.pdf",
    "note": "",
    "numero_atto": "6-58697",
@@ -162937,8 +162937,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fbfb9&nome=131033_CIMUNIC-05fe14d548d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fbfa1&nome=131033_CIMUNIC-05fe14d548AM.pdf"
   },
   "R|2014|D554|130257_CIMUNIC-12at14d554d.pdf": {
    "altri_allegati": "",
@@ -163407,7 +163407,7 @@
    "comune": "FIORENZUOLA D'ARDA",
    "data_atto": "03/06/2014",
    "data_pubblicazione": "01/07/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "130508_CIMUNIC-05pc14d611d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -163417,8 +163417,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fbd96&nome=130508_CIMUNIC-05pc14d611d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fbda6&nome=130508_CIMUNIC-05pc14d611AM.pdf"
   },
   "R|2014|D611|138450_CIMUNIC-05pc14d611d.pdf": {
    "altri_allegati": "",
@@ -179987,7 +179987,7 @@
    "comune": "PENNADOMO",
    "data_atto": "03/10/2014",
    "data_pubblicazione": "27/10/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "136405_CIMUNIC-01ch14g434d.pdf",
    "note": "",
    "numero_atto": "26",
@@ -179997,8 +179997,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fecc3&nome=136405_CIMUNIC-01ch14g434d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fed3a&nome=136405_CIMUNIC-01ch14g434AM.pdf"
   },
   "R|2014|G441|137184_CIMUNIC-01ch14g441d.pdf": {
    "altri_allegati": "",
@@ -192787,7 +192787,7 @@
    "comune": "SILVI",
    "data_atto": "21/03/2014",
    "data_pubblicazione": "07/04/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "128196_CIMUNIC-01te14i741d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -192797,8 +192797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fa7d5&nome=128196_CIMUNIC-01te14i741d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fa7e8&nome=128196_CIMUNIC-01te14i741AM.pdf"
   },
   "R|2014|I741|129827_CIMUNIC-01te14i741d.pdf": {
    "altri_allegati": "",
@@ -200607,7 +200607,7 @@
    "comune": "FISCAGLIA",
    "data_atto": "10/04/2014",
    "data_pubblicazione": "27/05/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "128442_CIMUNIC-05fe14m323d.pdf",
    "note": "",
    "numero_atto": "46",
@@ -200617,8 +200617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fad15&nome=128442_CIMUNIC-05fe14m323d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fad3a&nome=128442_CIMUNIC-05fe14m323AM.pdf"
   },
   "R|2014|M323|137682_CIMUNIC-05fe14m323d.pdf": {
    "altri_allegati": "",
