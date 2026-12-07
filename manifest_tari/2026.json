@@ -270587,7 +270587,7 @@
    "comune": "MONOPOLI",
    "data_atto": "13/12/2024",
    "data_pubblicazione": "30/12/2025",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "393355_CIMUNIC-13ba26f376d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -270597,8 +270597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ad2866&nome=393355_CIMUNIC-13ba26f376d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080acb0d0&nome=393355_CIMUNIC-13ba26f376AM.pdf"
   },
   "R|2026|F376|395937_CIMUNIC-13ba26f376d.pdf": {
    "altri_allegati": "",
@@ -287227,7 +287227,7 @@
    "comune": "RIVOLI",
    "data_atto": "17/12/2025",
    "data_pubblicazione": "05/03/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "396801_CIMUNIC-12to26h355d.pdf",
    "note": "",
    "numero_atto": "189",
@@ -287237,7 +287237,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b1e549&nome=396801_CIMUNIC-12to26h355d.pdf",
    "url_variante_am": ""
   },
   "R|2026|H355|396804_CIMUNIC-12to26h355d.pdf": {
@@ -287247,7 +287247,7 @@
    "comune": "RIVOLI",
    "data_atto": "17/12/2025",
    "data_pubblicazione": "05/03/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "396804_CIMUNIC-12to26h355d.pdf",
    "note": "",
    "numero_atto": "188",
@@ -287257,7 +287257,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b1e56d&nome=396804_CIMUNIC-12to26h355d.pdf",
    "url_variante_am": ""
   },
   "R|2026|H355|405855_CIMUNIC-12to26h355d.pdf": {
@@ -287267,7 +287267,7 @@
    "comune": "RIVOLI",
    "data_atto": "22/07/2026",
    "data_pubblicazione": "31/07/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "405855_CIMUNIC-12to26h355d.pdf",
    "note": "",
    "numero_atto": "93",
@@ -287277,8 +287277,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c65be0&nome=405855_CIMUNIC-12to26h355d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c65c02&nome=405855_CIMUNIC-12to26h355AM.pdf"
   },
   "R|2026|H355|405861_CIMUNIC-12to26h355d.pdf": {
    "altri_allegati": "",
@@ -287287,7 +287287,7 @@
    "comune": "RIVOLI",
    "data_atto": "17/12/2025",
    "data_pubblicazione": "31/07/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "405861_CIMUNIC-12to26h355d.pdf",
    "note": "",
    "numero_atto": "190",
@@ -287297,8 +287297,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c65e03&nome=405861_CIMUNIC-12to26h355d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c65c2f&nome=405861_CIMUNIC-12to26h355AM.pdf"
   },
   "R|2026|H356|397052_CIMUNIC-20vr26h356d.pdf": {
    "altri_allegati": "",
@@ -296787,7 +296787,7 @@
    "comune": "SCHIO",
    "data_atto": "23/02/2026",
    "data_pubblicazione": "12/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "407879_CIMUNIC-20vi26i531d.pdf",
    "note": "",
    "numero_atto": "36",
@@ -296797,8 +296797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6b1cb&nome=407879_CIMUNIC-20vi26i531d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6af25&nome=407879_CIMUNIC-20vi26i531AM.pdf"
   },
   "R|2026|I533|404576_CIMUNIC-15ag26i533d.pdf": {
    "altri_allegati": "",
