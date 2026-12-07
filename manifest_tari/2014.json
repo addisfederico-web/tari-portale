@@ -189767,7 +189767,7 @@
    "comune": "SANT'AGOSTINO",
    "data_atto": "31/07/2014",
    "data_pubblicazione": "02/09/2014",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "132159_CIMUNIC-05fe14i209d.pdf",
    "note": "",
    "numero_atto": "28",
@@ -189777,8 +189777,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fcae5&nome=132159_CIMUNIC-05fe14i209d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230804fcae6&nome=132159_CIMUNIC-05fe14i209AM.pdf"
   },
   "R|2014|I209|137120_CIMUNIC-05fe14i209d.pdf": {
    "altri_allegati": "",
