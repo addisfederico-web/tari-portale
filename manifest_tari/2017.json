@@ -170907,7 +170907,7 @@
    "comune": "ASCEA",
    "data_atto": "26/08/2017",
    "data_pubblicazione": "25/09/2017",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "206014_CIMUNIC-04sa17a460d.pdf",
    "note": "",
    "numero_atto": "33",
@@ -170917,8 +170917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805151e9&nome=206014_CIMUNIC-04sa17a460d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805151cb&nome=206014_CIMUNIC-04sa17a460AM.pdf"
   },
   "R|2017|A465|205971_CIMUNIC-20vi17a465d.pdf": {
    "altri_allegati": "",
