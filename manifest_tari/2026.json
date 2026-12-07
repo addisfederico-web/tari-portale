@@ -24287,17 +24287,17 @@
    "comune": "BORORE",
    "data_atto": "25/06/2026",
    "data_pubblicazione": "01/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "430869_DIMUNIC-14nu26b056d.pdf",
    "note": "",
    "numero_atto": "25",
    "provincia": "NU",
    "regione": "Sardegna",
    "tributo": "TARI",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b272&nome=430869_DIMUNIC-14nu26b056d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b269&nome=430869_DIMUNIC-14nu26b056d.pdf",
    "url_variante_am": ""
   },
   "D|2026|B058|451416_DIMUNIC-12bi26b058d.pdf": {
@@ -237707,7 +237707,7 @@
    "comune": "BORORE",
    "data_atto": "25/06/2026",
    "data_pubblicazione": "01/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "431249_CIMUNIC-14nu26b056d.pdf",
    "note": "ADESIONE ALLA ROTTAMAZIONE-QUINQUIES EX ART. 10-QUINQUIES, D. L. N. 38/2026",
    "numero_atto": "26",
@@ -237717,7 +237717,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b68a&nome=431249_CIMUNIC-14nu26b056d.pdf",
    "url_variante_am": ""
   },
   "R|2026|B067|407924_CIMUNIC-08ge26b067d.pdf": {
