@@ -1140,6 +1140,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d52dc4&nome=476168_DIMUNIC-05bo27c185d.pdf",
    "url_variante_am": ""
   },
+  "D|2027|C195|476646_DIMUNIC-09mn27c195d.pdf": {
+   "altri_allegati": "",
+   "anno": "2027",
+   "codice_catastale": "C195",
+   "comune": "CASTELLUCCHIO",
+   "data_atto": "23/11/2026",
+   "data_pubblicazione": "07/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476646_DIMUNIC-09mn27c195d.pdf",
+   "note": "",
+   "numero_atto": "107",
+   "provincia": "MN",
+   "regione": "Lombardia",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d6fac1&nome=476646_DIMUNIC-09mn27c195d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d6fab6&nome=476646_DIMUNIC-09mn27c195d.pdf",
+   "url_variante_am": ""
+  },
   "D|2027|C204|476025_DIMUNIC-05bo27c204d.pdf": {
    "altri_allegati": "",
    "anno": "2027",
@@ -1258,6 +1278,26 @@
    "url_allegato_at2": "",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d51640&nome=476143_DIMUNIC-18pg27c309d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2027|C352|476647_DIMUNIC-03cz27c352d.pdf": {
+   "altri_allegati": "",
+   "anno": "2027",
+   "codice_catastale": "C352",
+   "comune": "CATANZARO",
+   "data_atto": "01/12/2026",
+   "data_pubblicazione": "07/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476647_DIMUNIC-03cz27c352d.pdf",
+   "note": "",
+   "numero_atto": "800",
+   "provincia": "CZ",
+   "regione": "Calabria",
+   "tributo": "IMP. SOGGIORNO - Imposta di soggiorno",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d70946&nome=476647_DIMUNIC-03cz27c352d.pdf",
    "url_variante_am": ""
   },
   "D|2027|C357|476204_DIMUNIC-05rn27c357d.pdf": {
