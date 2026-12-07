@@ -60,6 +60,8 @@ jobs:
         anno: ${{ fromJSON(needs.anni.outputs.anni) }}
     env:
       ANNO: ${{ matrix.anno }}
+      # Tesseract usa più thread per processo: con più PDF in parallelo si contendono i core
+      OMP_THREAD_LIMIT: "1"
       MINUTI_MASSIMI: ${{ needs.anni.outputs.minuti }}
 
     steps:

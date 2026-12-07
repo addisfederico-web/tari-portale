@@ -177,6 +177,7 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
     sess = requests.Session()
     sess.headers.update(HEADERS)
     try:
+        t0 = time.time()
         file_locali = []
         for i, url in enumerate(urls):
             dest = os.path.join(cartella, f"{i}.pdf")
@@ -184,6 +185,7 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                 return None  # download non riuscito: la delibera resta da fare al run successivo
             file_locali.append((url, dest))
 
+        t_download = time.time() - t0
         # Allegati prima del documento: di solito le tariffe sono negli allegati
         ordine = file_locali[1:] + file_locali[:1]
         tariffe: List[Dict[str, Any]] = []
@@ -220,6 +222,9 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                 metodi.append(metodo)
         metodo = "+".join(sorted(set(metodi))) or "+".join(sorted({m for _, _, m in letture}))
         anno_confermato = "" if tariffe else anno_tariffe_confermate("\n".join(testi), atto["anno"])
+        if time.time() - t0 > 60:
+            print(f"  lenta: {atto['comune']} {len(urls)} file, download {t_download:.0f}s, "
+                  f"lettura {time.time() - t0 - t_download:.0f}s", flush=True)
         return {"atto": atto, "tariffe": tariffe, "metodo": metodo, "anno_confermato": anno_confermato}
     finally:
         shutil.rmtree(cartella, ignore_errors=True)
@@ -311,7 +316,8 @@ def main() -> None:
                     ),
                     "metodo": esito["metodo"], "tariffe_trovate": len(esito["tariffe"]),
                     "anno_tariffe_confermate": esito["anno_confermato"],
-                    "versione_lettore": VERSIONE_LETTORE,
+                    # una delibera andata oltre il tempo massimo viene ripresa dopo quelle mai lette
+                    "versione_lettore": "" if esito["metodo"] == "tempo_scaduto" else VERSIONE_LETTORE,
                 }
                 fatti += 1
                 if fatti % 50 == 0:
