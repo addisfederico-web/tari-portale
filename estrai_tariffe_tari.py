@@ -10,6 +10,7 @@ import json
 import os
 import re
 import shutil
+import signal
 import tempfile
 import time
 from typing import Any, Dict, List
@@ -23,6 +24,8 @@ EXPORT_DIR = "export_tari"
 MAX_PAGINE_TABELLE = 60
 MAX_PAGINE_OCR = 15
 OCR_DPI = 300
+# Tempo massimo per una delibera (documento e allegati): una delibera anomala non deve bloccare il blocco
+TEMPO_MASSIMO_DELIBERA = 300
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
 
 COLONNE_TARIFFE = [
@@ -142,7 +145,28 @@ def anno_tariffe_confermate(testo: str, anno: str) -> str:
     return anni[-1] if anni else str(int(anno) - 1)
 
 
+class TempoScaduto(Exception):
+    pass
+
+
+def _tempo_scaduto(*_):
+    raise TempoScaduto()
+
+
 def elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
+    """Elabora una delibera entro TEMPO_MASSIMO_DELIBERA secondi; oltre, la registra come "tempo_scaduto"."""
+    signal.signal(signal.SIGALRM, _tempo_scaduto)
+    signal.alarm(TEMPO_MASSIMO_DELIBERA)
+    try:
+        return _elabora_delibera(atto)
+    except TempoScaduto:
+        print(f"Tempo scaduto ({TEMPO_MASSIMO_DELIBERA}s): {atto['comune']} {atto['nome_file_principale']}", flush=True)
+        return {"atto": atto, "tariffe": [], "metodo": "tempo_scaduto", "anno_confermato": ""}
+    finally:
+        signal.alarm(0)
+
+
+def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
     scadenza = float(os.environ.get("SCADENZA_ESTRAZIONE_EPOCH") or 0)
     if scadenza and time.time() > scadenza:
         return None
@@ -282,7 +306,7 @@ def main() -> None:
                 riepilogo[a["nome_file_principale"]] = {
                     **base, "nome_file_principale": a["nome_file_principale"], "url_delibera": a["url_documento"],
                     "url_allegati": " ".join(u for u in allegati if u),
-                    "stato_estrazione": "ok" if esito["tariffe"] else (
+                    "stato_estrazione": "ok" if esito["tariffe"] else "tempo_scaduto" if esito["metodo"] == "tempo_scaduto" else (
                         "conferma_anno_precedente" if esito["anno_confermato"] else "nessuna_tariffa_riconosciuta"
                     ),
                     "metodo": esito["metodo"], "tariffe_trovate": len(esito["tariffe"]),
