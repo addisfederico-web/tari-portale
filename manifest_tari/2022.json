@@ -52721,43 +52721,43 @@
    "url_variante_am": ""
   },
   "D|2022|C574|313253_DIMUNIC-05fc22c574d.pdf": {
-   "altri_allegati": "",
+   "altri_allegati": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056d50c&nome=313253_DIMUNIC-05fc22c574d-at4.pdf",
    "anno": "2022",
    "codice_catastale": "C574",
    "comune": "CESENATICO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "07/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "313253_DIMUNIC-05fc22c574d.pdf",
    "note": "",
    "numero_atto": "15",
    "provincia": "FC",
    "regione": "Emilia romagna",
    "tributo": "TARI",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
-   "url_allegato_at3": "",
-   "url_documento": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056d515&nome=313253_DIMUNIC-05fc22c574d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056d0f4&nome=313253_DIMUNIC-05fc22c574d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056d0e2&nome=313253_DIMUNIC-05fc22c574d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056d0f3&nome=313253_DIMUNIC-05fc22c574d.pdf",
    "url_variante_am": ""
   },
   "D|2022|C574|315348_DIMUNIC-05fc22c574d.pdf": {
-   "altri_allegati": "",
+   "altri_allegati": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f5a6&nome=315348_DIMUNIC-05fc22c574d-at4.pdf https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f593&nome=315348_DIMUNIC-05fc22c574d-at5.pdf",
    "anno": "2022",
    "codice_catastale": "C574",
    "comune": "CESENATICO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "27/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "315348_DIMUNIC-05fc22c574d.pdf",
    "note": "",
    "numero_atto": "15",
    "provincia": "FC",
    "regione": "Emilia romagna",
    "tributo": "TARI",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
-   "url_allegato_at3": "",
-   "url_documento": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f592&nome=315348_DIMUNIC-05fc22c574d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f57f&nome=315348_DIMUNIC-05fc22c574d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f3a2&nome=315348_DIMUNIC-05fc22c574d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f5ab&nome=315348_DIMUNIC-05fc22c574d.pdf",
    "url_variante_am": ""
   },
   "D|2022|C574|320560_DIMUNIC-05fc22c574d.pdf": {
@@ -52767,7 +52767,7 @@
    "comune": "CESENATICO",
    "data_atto": "15/12/2021",
    "data_pubblicazione": "03/01/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320560_DIMUNIC-05fc22c574d.pdf",
    "note": "",
    "numero_atto": "230",
@@ -52777,7 +52777,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544b9e&nome=320560_DIMUNIC-05fc22c574d.pdf",
    "url_variante_am": ""
   },
   "D|2022|C574|408476_DIMUNIC-05fc22c574d.pdf": {
@@ -52787,17 +52787,17 @@
    "comune": "CESENATICO",
    "data_atto": "13/04/2022",
    "data_pubblicazione": "07/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "408476_DIMUNIC-05fc22c574d.pdf",
    "note": "",
    "numero_atto": "69",
    "provincia": "FC",
    "regione": "Emilia romagna",
    "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6c60d&nome=408476_DIMUNIC-05fc22c574d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6c61f&nome=408476_DIMUNIC-05fc22c574d.pdf",
    "url_variante_am": ""
   },
   "D|2022|C576|317050_DIMUNIC-04av22c576d.pdf": {
@@ -173027,7 +173027,7 @@
    "comune": "SASSUOLO",
    "data_atto": "28/03/2022",
    "data_pubblicazione": "21/04/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "311763_DIMUNIC-05mo22i462d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -173037,7 +173037,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056b8c9&nome=311763_DIMUNIC-05mo22i462d.pdf",
    "url_variante_am": ""
   },
   "D|2022|I462|315261_DIMUNIC-05mo22i462d.pdf": {
@@ -173047,17 +173047,17 @@
    "comune": "SASSUOLO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "26/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "315261_DIMUNIC-05mo22i462d.pdf",
    "note": "",
    "numero_atto": "24",
    "provincia": "MO",
    "regione": "Emilia romagna",
    "tributo": "TARI",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
-   "url_allegato_at3": "",
-   "url_documento": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f305&nome=315261_DIMUNIC-05mo22i462d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f30e&nome=315261_DIMUNIC-05mo22i462d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f0e0&nome=315261_DIMUNIC-05mo22i462d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056f30d&nome=315261_DIMUNIC-05mo22i462d.pdf",
    "url_variante_am": ""
   },
   "D|2022|I462|436938_DIMUNIC-05mo22i462d.pdf": {
@@ -186047,37 +186047,37 @@
    "comune": "TAVERNOLA BERGAMASCA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "20/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "314162_DIMUNIC-09bg22l073d.pdf",
    "note": "",
    "numero_atto": "15",
    "provincia": "BG",
    "regione": "Lombardia",
    "tributo": "TARI",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056e242&nome=314162_DIMUNIC-09bg22l073d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056e261&nome=314162_DIMUNIC-09bg22l073d-at2.pdf",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308056e251&nome=314162_DIMUNIC-09bg22l073d.pdf",
    "url_variante_am": ""
   },
   "D|2022|L073|431921_DIMUNIC-09bg22l073d.pdf": {
-   "altri_allegati": "",
+   "altri_allegati": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b4f2&nome=431921_DIMUNIC-09bg22l073d-at4.pdf",
    "anno": "2022",
    "codice_catastale": "L073",
    "comune": "TAVERNOLA BERGAMASCA",
    "data_atto": "04/05/2022",
    "data_pubblicazione": "03/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "431921_DIMUNIC-09bg22l073d.pdf",
    "note": "",
    "numero_atto": "36",
    "provincia": "BG",
    "regione": "Lombardia",
    "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
-   "url_allegato_at1": "",
-   "url_allegato_at2": "",
-   "url_allegato_at3": "",
-   "url_documento": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b829&nome=431921_DIMUNIC-09bg22l073d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b81a&nome=431921_DIMUNIC-09bg22l073d-at2.pdf",
+   "url_allegato_at3": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b7f6&nome=431921_DIMUNIC-09bg22l073d-at3.pdf",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b81b&nome=431921_DIMUNIC-09bg22l073d.pdf",
    "url_variante_am": ""
   },
   "D|2022|L075|318727_DIMUNIC-12bi22l075d.pdf": {
@@ -186207,17 +186207,17 @@
    "comune": "TEGLIO",
    "data_atto": "20/12/2021",
    "data_pubblicazione": "16/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "435238_DIMUNIC-09so22l084d.pdf",
    "note": "",
    "numero_atto": "160",
    "provincia": "SO",
    "regione": "Lombardia",
    "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c817d0&nome=435238_DIMUNIC-09so22l084d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c817df&nome=435238_DIMUNIC-09so22l084d.pdf",
    "url_variante_am": ""
   },
   "D|2022|L085|316030_DIMUNIC-20ve22l085d.pdf": {
@@ -213287,7 +213287,7 @@
    "comune": "AFRAGOLA",
    "data_atto": "26/07/2022",
    "data_pubblicazione": "22/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321389_CIMUNIC-04na22a064d.pdf",
    "note": "",
    "numero_atto": "67",
@@ -213297,8 +213297,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054567f&nome=321389_CIMUNIC-04na22a064d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054566c&nome=321389_CIMUNIC-04na22a064AM.pdf"
   },
   "R|2022|A064|446311_CIMUNIC-04na22a064d.pdf": {
    "altri_allegati": "",
@@ -213507,7 +213507,7 @@
    "comune": "ALASSIO",
    "data_atto": "26/05/2022",
    "data_pubblicazione": "14/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319997_CIMUNIC-08sv22a122d.pdf",
    "note": "",
    "numero_atto": "23",
@@ -213517,8 +213517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054456e&nome=319997_CIMUNIC-08sv22a122d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544568&nome=319997_CIMUNIC-08sv22a122AM.pdf"
   },
   "R|2022|A122|321413_CIMUNIC-08sv22a122d.pdf": {
    "altri_allegati": "",
@@ -213527,7 +213527,7 @@
    "comune": "ALASSIO",
    "data_atto": "28/07/2022",
    "data_pubblicazione": "29/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321413_CIMUNIC-08sv22a122d.pdf",
    "note": "",
    "numero_atto": "30",
@@ -213537,8 +213537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545955&nome=321413_CIMUNIC-08sv22a122d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805456a8&nome=321413_CIMUNIC-08sv22a122AM.pdf"
   },
   "R|2022|A122|438824_CIMUNIC-08sv22a122d.pdf": {
    "altri_allegati": "",
@@ -214087,7 +214087,7 @@
    "comune": "ALFONSINE",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "16/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320016_CIMUNIC-05ra22a191d.pdf",
    "note": "",
    "numero_atto": "37",
@@ -214097,8 +214097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544351&nome=320016_CIMUNIC-05ra22a191d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054435d&nome=320016_CIMUNIC-05ra22a191AM.pdf"
   },
   "R|2022|A191|439724_CIMUNIC-05ra22a191d.pdf": {
    "altri_allegati": "",
@@ -215547,7 +215547,7 @@
    "comune": "ARGENTA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "462662_CIMUNIC-05fe22a393d.pdf",
    "note": "",
    "numero_atto": "22",
@@ -215557,8 +215557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce295b&nome=462662_CIMUNIC-05fe22a393d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ce25ea&nome=462662_CIMUNIC-05fe22a393AM.pdf"
   },
   "R|2022|A394|448655_CIMUNIC-12cn22a394d.pdf": {
    "altri_allegati": "",
@@ -216387,7 +216387,7 @@
    "comune": "BACOLI",
    "data_atto": "07/07/2022",
    "data_pubblicazione": "21/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320045_CIMUNIC-04na22a535d.pdf",
    "note": "",
    "numero_atto": "59",
@@ -216397,8 +216397,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805445b9&nome=320045_CIMUNIC-04na22a535d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805445a8&nome=320045_CIMUNIC-04na22a535AM.pdf"
   },
   "R|2022|A536|319877_CIMUNIC-08im22a536d.pdf": {
    "altri_allegati": "",
@@ -216527,7 +216527,7 @@
    "comune": "BAGNACAVALLO",
    "data_atto": "29/03/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "439879_CIMUNIC-05ra22a547d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -216537,8 +216537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c94018&nome=439879_CIMUNIC-05ra22a547d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c93ffc&nome=439879_CIMUNIC-05ra22a547AM.pdf"
   },
   "R|2022|A550|319242_CIMUNIC-09pv22a550d.pdf": {
    "altri_allegati": "",
@@ -218067,7 +218067,7 @@
    "comune": "BETTOLA",
    "data_atto": "14/04/2022",
    "data_pubblicazione": "06/05/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "318991_CIMUNIC-05pc22a831d.pdf",
    "note": "",
    "numero_atto": "9",
@@ -218077,8 +218077,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805435a6&nome=318991_CIMUNIC-05pc22a831d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054331b&nome=318991_CIMUNIC-05pc22a831AM.pdf"
   },
   "R|2022|A831|320954_CIMUNIC-05pc22a831d.pdf": {
    "altri_allegati": "",
@@ -218087,7 +218087,7 @@
    "comune": "BETTOLA",
    "data_atto": "14/04/2022",
    "data_pubblicazione": "06/05/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320954_CIMUNIC-05pc22a831d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -218097,8 +218097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544f23&nome=320954_CIMUNIC-05pc22a831d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545261&nome=320954_CIMUNIC-05pc22a831AM.pdf"
   },
   "R|2022|A831|423853_CIMUNIC-05pc22a831d.pdf": {
    "altri_allegati": "",
@@ -218107,7 +218107,7 @@
    "comune": "BETTOLA",
    "data_atto": "14/04/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "423853_CIMUNIC-05pc22a831d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -218117,8 +218117,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c77a91&nome=423853_CIMUNIC-05pc22a831d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c77ec7&nome=423853_CIMUNIC-05pc22a831AM.pdf"
   },
   "R|2022|A831|424926_CIMUNIC-05pc22a831d.pdf": {
    "altri_allegati": "",
@@ -218127,7 +218127,7 @@
    "comune": "BETTOLA",
    "data_atto": "14/04/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "424926_CIMUNIC-05pc22a831d.pdf",
    "note": "",
    "numero_atto": "7",
@@ -218137,8 +218137,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c78650&nome=424926_CIMUNIC-05pc22a831d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c782ff&nome=424926_CIMUNIC-05pc22a831AM.pdf"
   },
   "R|2022|A832|320252_CIMUNIC-18pg22a832d.pdf": {
    "altri_allegati": "",
@@ -218387,7 +218387,7 @@
    "comune": "BOBBIO",
    "data_atto": "26/06/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "455524_CIMUNIC-05pc22a909d.pdf",
    "note": "",
    "numero_atto": "32",
@@ -218397,8 +218397,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd0f24&nome=455524_CIMUNIC-05pc22a909d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd0f23&nome=455524_CIMUNIC-05pc22a909AM.pdf"
   },
   "R|2022|A911|319732_CIMUNIC-12no22a911d.pdf": {
    "altri_allegati": "",
@@ -218927,7 +218927,7 @@
    "comune": "BORGHI",
    "data_atto": "27/03/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "423508_CIMUNIC-05fc22b001d.pdf",
    "note": "",
    "numero_atto": "3",
@@ -218937,8 +218937,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7787e&nome=423508_CIMUNIC-05fc22b001d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c774d4&nome=423508_CIMUNIC-05fc22b001AM.pdf"
   },
   "R|2022|B006|401730_CIMUNIC-17tn22b006d.pdf": {
    "altri_allegati": "",
@@ -220647,7 +220647,7 @@
    "comune": "CADELBOSCO DI SOPRA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "433783_CIMUNIC-05re22b328d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -220657,8 +220657,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7ed4a&nome=433783_CIMUNIC-05re22b328d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7ed49&nome=433783_CIMUNIC-05re22b328AM.pdf"
   },
   "R|2022|B350|411987_CIMUNIC-12to22b350d.pdf": {
    "altri_allegati": "",
@@ -221747,7 +221747,7 @@
    "comune": "CAMPOFORMIDO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "15/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319654_CIMUNIC-06ud22b536d.pdf",
    "note": "",
    "numero_atto": "13",
@@ -221757,8 +221757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543eb3&nome=319654_CIMUNIC-06ud22b536d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c8a&nome=319654_CIMUNIC-06ud22b536AM.pdf"
   },
   "R|2022|B536|437108_CIMUNIC-06ud22b536d.pdf": {
    "altri_allegati": "",
@@ -221967,7 +221967,7 @@
    "comune": "CAMPOSANTO",
    "data_atto": "31/03/2022",
    "data_pubblicazione": "09/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "416374_CIMUNIC-05mo22b566d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -221977,8 +221977,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c74846&nome=416374_CIMUNIC-05mo22b566d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c74843&nome=416374_CIMUNIC-05mo22b566AM.pdf"
   },
   "R|2022|B572|319337_CIMUNIC-05bo22b572d.pdf": {
    "altri_allegati": "",
@@ -221987,7 +221987,7 @@
    "comune": "CAMUGNANO",
    "data_atto": "30/04/2022",
    "data_pubblicazione": "27/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319337_CIMUNIC-05bo22b572d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -221997,8 +221997,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543a30&nome=319337_CIMUNIC-05bo22b572d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543a48&nome=319337_CIMUNIC-05bo22b572AM.pdf"
   },
   "R|2022|B572|319710_CIMUNIC-05bo22b572d.pdf": {
    "altri_allegati": "",
@@ -222007,7 +222007,7 @@
    "comune": "CAMUGNANO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "26/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319710_CIMUNIC-05bo22b572d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -222017,8 +222017,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543cc6&nome=319710_CIMUNIC-05bo22b572d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543cea&nome=319710_CIMUNIC-05bo22b572AM.pdf"
   },
   "R|2022|B572|451304_CIMUNIC-05bo22b572d.pdf": {
    "altri_allegati": "",
@@ -222027,7 +222027,7 @@
    "comune": "CAMUGNANO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "02/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "451304_CIMUNIC-05bo22b572d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -222037,8 +222037,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc6027&nome=451304_CIMUNIC-05bo22b572d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc61be&nome=451304_CIMUNIC-05bo22b572AM.pdf"
   },
   "R|2022|B572|452343_CIMUNIC-05bo22b572d.pdf": {
    "altri_allegati": "",
@@ -222047,7 +222047,7 @@
    "comune": "CAMUGNANO",
    "data_atto": "27/11/2021",
    "data_pubblicazione": "02/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "452343_CIMUNIC-05bo22b572d.pdf",
    "note": "",
    "numero_atto": "37",
@@ -222057,8 +222057,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc9092&nome=452343_CIMUNIC-05bo22b572d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc9357&nome=452343_CIMUNIC-05bo22b572AM.pdf"
   },
   "R|2022|B576|455030_CIMUNIC-07rm22b576d.pdf": {
    "altri_allegati": "",
@@ -222747,7 +222747,7 @@
    "comune": "CAPRIVA DEL FRIULI",
    "data_atto": "29/11/2021",
    "data_pubblicazione": "11/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320220_CIMUNIC-06go22b712d.pdf",
    "note": "",
    "numero_atto": "42",
@@ -222757,8 +222757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805444fd&nome=320220_CIMUNIC-06go22b712d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805444fe&nome=320220_CIMUNIC-06go22b712AM.pdf"
   },
   "R|2022|B731|319010_CIMUNIC-09bg22b731d.pdf": {
    "altri_allegati": "",
@@ -224807,7 +224807,7 @@
    "comune": "CASTELFIDARDO",
    "data_atto": "28/04/2022",
    "data_pubblicazione": "23/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320042_CIMUNIC-10an22c100d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -224817,8 +224817,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805445a2&nome=320042_CIMUNIC-10an22c100d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805443b9&nome=320042_CIMUNIC-10an22c100AM.pdf"
   },
   "R|2022|C100|437089_CIMUNIC-10an22c100d.pdf": {
    "altri_allegati": "",
@@ -224827,7 +224827,7 @@
    "comune": "CASTELFIDARDO",
    "data_atto": "17/05/2022",
    "data_pubblicazione": "16/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "437089_CIMUNIC-10an22c100d.pdf",
    "note": "",
    "numero_atto": "41",
@@ -224837,8 +224837,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c85352&nome=437089_CIMUNIC-10an22c100d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c85351&nome=437089_CIMUNIC-10an22c100AM.pdf"
   },
   "R|2022|C101|319614_CIMUNIC-16fi22c101d.pdf": {
    "altri_allegati": "",
@@ -225627,7 +225627,7 @@
    "comune": "CASTELNUOVO RANGONE",
    "data_atto": "22/11/2021",
    "data_pubblicazione": "28/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "445937_CIMUNIC-05mo22c242d.pdf",
    "note": "",
    "numero_atto": "98",
@@ -225637,8 +225637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cb2ad2&nome=445937_CIMUNIC-05mo22c242d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cb2828&nome=445937_CIMUNIC-05mo22c242AM.pdf"
   },
   "R|2022|C243|432194_CIMUNIC-12al22c243d.pdf": {
    "altri_allegati": "",
@@ -225747,7 +225747,7 @@
    "comune": "CASTEL SAN PIETRO TERME",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "01/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319562_CIMUNIC-05bo22c265d.pdf",
    "note": "",
    "numero_atto": "52",
@@ -225757,8 +225757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c00&nome=319562_CIMUNIC-05bo22c265d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543df5&nome=319562_CIMUNIC-05bo22c265AM.pdf"
   },
   "R|2022|C265|398893_CIMUNIC-05bo22c265d.pdf": {
    "altri_allegati": "",
@@ -225767,7 +225767,7 @@
    "comune": "CASTEL SAN PIETRO TERME",
    "data_atto": "28/06/2022",
    "data_pubblicazione": "28/05/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "398893_CIMUNIC-05bo22c265d.pdf",
    "note": "",
    "numero_atto": "64",
@@ -225777,8 +225777,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b8aecd&nome=398893_CIMUNIC-05bo22c265d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b8aece&nome=398893_CIMUNIC-05bo22c265AM.pdf"
   },
   "R|2022|C265|432296_CIMUNIC-05bo22c265d.pdf": {
    "altri_allegati": "",
@@ -225787,7 +225787,7 @@
    "comune": "CASTEL SAN PIETRO TERME",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "18/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432296_CIMUNIC-05bo22c265d.pdf",
    "note": "",
    "numero_atto": "51",
@@ -225797,8 +225797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7bcfa&nome=432296_CIMUNIC-05bo22c265d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7bcce&nome=432296_CIMUNIC-05bo22c265AM.pdf"
   },
   "R|2022|C267|319190_CIMUNIC-10mc22c267d.pdf": {
    "altri_allegati": "",
@@ -225887,7 +225887,7 @@
    "comune": "CASTELVETRO DI MODENA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "04/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321172_CIMUNIC-05mo22c287d.pdf",
    "note": "",
    "numero_atto": "57",
@@ -225897,8 +225897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805453f6&nome=321172_CIMUNIC-05mo22c287d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054506e&nome=321172_CIMUNIC-05mo22c287AM.pdf"
   },
   "R|2022|C287|447380_CIMUNIC-05mo22c287d.pdf": {
    "altri_allegati": "",
@@ -226027,7 +226027,7 @@
    "comune": "CASTIGLIONE DEI PEPOLI",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "14/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319965_CIMUNIC-05bo22c296d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -226037,8 +226037,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544534&nome=319965_CIMUNIC-05bo22c296d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054453e&nome=319965_CIMUNIC-05bo22c296AM.pdf"
   },
   "R|2022|C296|455359_CIMUNIC-05bo22c296d.pdf": {
    "altri_allegati": "",
@@ -226047,7 +226047,7 @@
    "comune": "CASTIGLIONE DEI PEPOLI",
    "data_atto": "29/11/2021",
    "data_pubblicazione": "06/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "455359_CIMUNIC-05bo22c296d.pdf",
    "note": "",
    "numero_atto": "43",
@@ -226057,8 +226057,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd0cfb&nome=455359_CIMUNIC-05bo22c296d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd0ce5&nome=455359_CIMUNIC-05bo22c296AM.pdf"
   },
   "R|2022|C296|455364_CIMUNIC-05bo22c296d.pdf": {
    "altri_allegati": "",
@@ -226067,7 +226067,7 @@
    "comune": "CASTIGLIONE DEI PEPOLI",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "06/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "455364_CIMUNIC-05bo22c296d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -226077,8 +226077,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd1118&nome=455364_CIMUNIC-05bo22c296d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd111d&nome=455364_CIMUNIC-05bo22c296AM.pdf"
   },
   "R|2022|C300|319115_CIMUNIC-09va22c300d.pdf": {
    "altri_allegati": "",
@@ -226747,7 +226747,7 @@
    "comune": "CAVRIAGO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "01/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321255_CIMUNIC-05re22c405d.pdf",
    "note": "",
    "numero_atto": "41",
@@ -226757,8 +226757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545485&nome=321255_CIMUNIC-05re22c405d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545490&nome=321255_CIMUNIC-05re22c405AM.pdf"
   },
   "R|2022|C407|320109_CIMUNIC-16ar22c407d.pdf": {
    "altri_allegati": "",
@@ -226887,7 +226887,7 @@
    "comune": "CELANO",
    "data_atto": "14/02/2022",
    "data_pubblicazione": "28/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319707_CIMUNIC-01aq22c426d.pdf",
    "note": "",
    "numero_atto": "08",
@@ -226897,8 +226897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543ccf&nome=319707_CIMUNIC-01aq22c426d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543cd0&nome=319707_CIMUNIC-01aq22c426AM.pdf"
   },
   "R|2022|C443|459626_CIMUNIC-08sv22c443d.pdf": {
    "altri_allegati": "",
@@ -227667,7 +227667,7 @@
    "comune": "CESENATICO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "22/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319698_CIMUNIC-05fc22c574d.pdf",
    "note": "",
    "numero_atto": "16",
@@ -227677,8 +227677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543cc9&nome=319698_CIMUNIC-05fc22c574d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543cbb&nome=319698_CIMUNIC-05fc22c574AM.pdf"
   },
   "R|2022|C574|321231_CIMUNIC-05fc22c574d.pdf": {
    "altri_allegati": "",
@@ -227687,7 +227687,7 @@
    "comune": "CESENATICO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "22/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321231_CIMUNIC-05fc22c574d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -227697,8 +227697,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805450fa&nome=321231_CIMUNIC-05fc22c574d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805450fb&nome=321231_CIMUNIC-05fc22c574AM.pdf"
   },
   "R|2022|C589|475186_CIMUNIC-12cn22c589d.pdf": {
    "altri_allegati": "",
@@ -229727,7 +229727,7 @@
    "comune": "COMACCHIO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "13/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319643_CIMUNIC-05fe22c912d.pdf",
    "note": "",
    "numero_atto": "51",
@@ -229737,8 +229737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543ea1&nome=319643_CIMUNIC-05fe22c912d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c73&nome=319643_CIMUNIC-05fe22c912AM.pdf"
   },
   "R|2022|C912|436604_CIMUNIC-05fe22c912d.pdf": {
    "altri_allegati": "",
@@ -229747,7 +229747,7 @@
    "comune": "COMACCHIO",
    "data_atto": "29/04/2022",
    "data_pubblicazione": "09/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "436604_CIMUNIC-05fe22c912d.pdf",
    "note": "",
    "numero_atto": "32",
@@ -229757,8 +229757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c84222&nome=436604_CIMUNIC-05fe22c912d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c84213&nome=436604_CIMUNIC-05fe22c912AM.pdf"
   },
   "R|2022|C918|319617_CIMUNIC-06ud22c918d.pdf": {
    "altri_allegati": "",
@@ -229907,7 +229907,7 @@
    "comune": "CONCORDIA SULLA SECCHIA",
    "data_atto": "26/04/2022",
    "data_pubblicazione": "21/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320047_CIMUNIC-05mo22c951d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -229917,8 +229917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805445a4&nome=320047_CIMUNIC-05mo22c951d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805443bd&nome=320047_CIMUNIC-05mo22c951AM.pdf"
   },
   "R|2022|C951|451283_CIMUNIC-05mo22c951d.pdf": {
    "altri_allegati": "",
@@ -230027,7 +230027,7 @@
    "comune": "CONSELICE",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "13/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319988_CIMUNIC-05ra22c963d.pdf",
    "note": "",
    "numero_atto": "34",
@@ -230037,8 +230037,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544560&nome=319988_CIMUNIC-05ra22c963d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054431b&nome=319988_CIMUNIC-05ra22c963AM.pdf"
   },
   "R|2022|C963|439964_CIMUNIC-05ra22c963d.pdf": {
    "altri_allegati": "",
@@ -230047,7 +230047,7 @@
    "comune": "CONSELICE",
    "data_atto": "17/03/2022",
    "data_pubblicazione": "16/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "439964_CIMUNIC-05ra22c963d.pdf",
    "note": "",
    "numero_atto": "16",
@@ -230057,8 +230057,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c94582&nome=439964_CIMUNIC-05ra22c963d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c94581&nome=439964_CIMUNIC-05ra22c963AM.pdf"
   },
   "R|2022|C975|320164_CIMUNIC-13ba22c975d.pdf": {
    "altri_allegati": "",
@@ -230667,7 +230667,7 @@
    "comune": "CORREGGIO",
    "data_atto": "21/12/2021",
    "data_pubblicazione": "06/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "434874_CIMUNIC-05re22d037d.pdf",
    "note": "TARIFFE APPROVATE CON IL REGOLAMENTO",
    "numero_atto": "136",
@@ -230677,8 +230677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c80eb2&nome=434874_CIMUNIC-05re22d037d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c80eab&nome=434874_CIMUNIC-05re22d037AM.pdf"
   },
   "R|2022|D057|402137_CIMUNIC-09cr22d057d.pdf": {
    "altri_allegati": "",
@@ -230987,7 +230987,7 @@
    "comune": "COTIGNOLA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "13/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319989_CIMUNIC-05ra22d121d.pdf",
    "note": "",
    "numero_atto": "28",
@@ -230997,8 +230997,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054431c&nome=319989_CIMUNIC-05ra22d121d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054456a&nome=319989_CIMUNIC-05ra22d121AM.pdf"
   },
   "R|2022|D121|439987_CIMUNIC-05ra22d121d.pdf": {
    "altri_allegati": "",
@@ -231007,7 +231007,7 @@
    "comune": "COTIGNOLA",
    "data_atto": "23/03/2022",
    "data_pubblicazione": "16/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "439987_CIMUNIC-05ra22d121d.pdf",
    "note": "",
    "numero_atto": "14",
@@ -231017,8 +231017,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c9440e&nome=439987_CIMUNIC-05ra22d121d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c94414&nome=439987_CIMUNIC-05ra22d121AM.pdf"
   },
   "R|2022|D122|319907_CIMUNIC-03kr22d122d.pdf": {
    "altri_allegati": "",
@@ -231027,7 +231027,7 @@
    "comune": "CROTONE",
    "data_atto": "29/06/2022",
    "data_pubblicazione": "31/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319907_CIMUNIC-03kr22d122d.pdf",
    "note": "",
    "numero_atto": "59",
@@ -231037,8 +231037,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544281&nome=319907_CIMUNIC-03kr22d122d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805440ca&nome=319907_CIMUNIC-03kr22d122AM.pdf"
   },
   "R|2022|D136|319561_CIMUNIC-20vi22d136d.pdf": {
    "altri_allegati": "",
@@ -232727,7 +232727,7 @@
    "comune": "FALCONARA MARITTIMA",
    "data_atto": "13/12/2021",
    "data_pubblicazione": "09/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432897_CIMUNIC-10an22d472d.pdf",
    "note": "",
    "numero_atto": "120",
@@ -232737,8 +232737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7d3d9&nome=432897_CIMUNIC-10an22d472d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7d704&nome=432897_CIMUNIC-10an22d472AM.pdf"
   },
   "R|2022|D484|462871_CIMUNIC-17bz22d484d.pdf": {
    "altri_allegati": "",
@@ -233227,7 +233227,7 @@
    "comune": "FIANO ROMANO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "10/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320201_CIMUNIC-07rm22d561d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -233237,8 +233237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805444ea&nome=320201_CIMUNIC-07rm22d561d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805446f1&nome=320201_CIMUNIC-07rm22d561AM.pdf"
   },
   "R|2022|D561|320202_CIMUNIC-07rm22d561d.pdf": {
    "altri_allegati": "",
@@ -233267,7 +233267,7 @@
    "comune": "FIANO ROMANO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "10/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321469_CIMUNIC-07rm22d561d.pdf",
    "note": "",
    "numero_atto": "29",
@@ -233277,8 +233277,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054599a&nome=321469_CIMUNIC-07rm22d561d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054599b&nome=321469_CIMUNIC-07rm22d561AM.pdf"
   },
   "R|2022|D564|319613_CIMUNIC-10mc22d564d.pdf": {
    "altri_allegati": "",
@@ -233507,7 +233507,7 @@
    "comune": "FINALE LIGURE",
    "data_atto": "27/07/2022",
    "data_pubblicazione": "03/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320117_CIMUNIC-08sv22d600d.pdf",
    "note": "",
    "numero_atto": "50",
@@ -233517,8 +233517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544439&nome=320117_CIMUNIC-08sv22d600d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054462c&nome=320117_CIMUNIC-08sv22d600AM.pdf"
   },
   "R|2022|D600|461217_CIMUNIC-08sv22d600d.pdf": {
    "altri_allegati": "",
@@ -233527,7 +233527,7 @@
    "comune": "FINALE LIGURE",
    "data_atto": "23/12/2021",
    "data_pubblicazione": "14/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "461217_CIMUNIC-08sv22d600d.pdf",
    "note": "",
    "numero_atto": "123",
@@ -233537,8 +233537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cddf39&nome=461217_CIMUNIC-08sv22d600d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cddf25&nome=461217_CIMUNIC-08sv22d600AM.pdf"
   },
   "R|2022|D600|461250_CIMUNIC-08sv22d600d.pdf": {
    "altri_allegati": "",
@@ -233547,7 +233547,7 @@
    "comune": "FINALE LIGURE",
    "data_atto": "23/12/2021",
    "data_pubblicazione": "14/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "461250_CIMUNIC-08sv22d600d.pdf",
    "note": "",
    "numero_atto": "122",
@@ -233557,8 +233557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde05a&nome=461250_CIMUNIC-08sv22d600d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde05b&nome=461250_CIMUNIC-08sv22d600AM.pdf"
   },
   "R|2022|D600|461253_CIMUNIC-08sv22d600d.pdf": {
    "altri_allegati": "",
@@ -233567,7 +233567,7 @@
    "comune": "FINALE LIGURE",
    "data_atto": "11/04/2022",
    "data_pubblicazione": "14/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "461253_CIMUNIC-08sv22d600d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -233577,8 +233577,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde40c&nome=461253_CIMUNIC-08sv22d600d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde40d&nome=461253_CIMUNIC-08sv22d600AM.pdf"
   },
   "R|2022|D600|461254_CIMUNIC-08sv22d600d.pdf": {
    "altri_allegati": "",
@@ -233587,7 +233587,7 @@
    "comune": "FINALE LIGURE",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "14/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "461254_CIMUNIC-08sv22d600d.pdf",
    "note": "",
    "numero_atto": "36",
@@ -233597,8 +233597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde404&nome=461254_CIMUNIC-08sv22d600d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde075&nome=461254_CIMUNIC-08sv22d600AM.pdf"
   },
   "R|2022|D600|461256_CIMUNIC-08sv22d600d.pdf": {
    "altri_allegati": "",
@@ -233607,7 +233607,7 @@
    "comune": "FINALE LIGURE",
    "data_atto": "27/07/2022",
    "data_pubblicazione": "14/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "461256_CIMUNIC-08sv22d600d.pdf",
    "note": "",
    "numero_atto": "51",
@@ -233617,8 +233617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde054&nome=461256_CIMUNIC-08sv22d600d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cde438&nome=461256_CIMUNIC-08sv22d600AM.pdf"
   },
   "R|2022|D605|433397_CIMUNIC-09co22d605d.pdf": {
    "altri_allegati": "",
@@ -234147,7 +234147,7 @@
    "comune": "SAN GIOVANNI TEATINO",
    "data_atto": "27/04/2022",
    "data_pubblicazione": "12/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320248_CIMUNIC-01ch22d690d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -234157,8 +234157,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544957&nome=320248_CIMUNIC-01ch22d690d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054494b&nome=320248_CIMUNIC-01ch22d690AM.pdf"
   },
   "R|2022|D690|321501_CIMUNIC-01ch22d690d.pdf": {
    "altri_allegati": "",
@@ -234447,7 +234447,7 @@
    "comune": "FORNOVO DI TARO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "22/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319827_CIMUNIC-05pr22d728d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -234457,8 +234457,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054401c&nome=319827_CIMUNIC-05pr22d728d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544024&nome=319827_CIMUNIC-05pr22d728AM.pdf"
   },
   "R|2022|D728|452465_CIMUNIC-05pr22d728d.pdf": {
    "altri_allegati": "",
@@ -234467,7 +234467,7 @@
    "comune": "FORNOVO DI TARO",
    "data_atto": "30/06/2021",
    "data_pubblicazione": "02/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "452465_CIMUNIC-05pr22d728d.pdf",
    "note": "",
    "numero_atto": "40",
@@ -234477,8 +234477,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc4b4a&nome=452465_CIMUNIC-05pr22d728d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc4b3a&nome=452465_CIMUNIC-05pr22d728AM.pdf"
   },
   "R|2022|D728|452471_CIMUNIC-05pr22d728d.pdf": {
    "altri_allegati": "",
@@ -235567,7 +235567,7 @@
    "comune": "GAMBETTOLA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "12/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319620_CIMUNIC-05fc22d899d.pdf",
    "note": "",
    "numero_atto": "31",
@@ -235577,8 +235577,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543e70&nome=319620_CIMUNIC-05fc22d899d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c59&nome=319620_CIMUNIC-05fc22d899AM.pdf"
   },
   "R|2022|D899|321196_CIMUNIC-05fc22d899d.pdf": {
    "altri_allegati": "",
@@ -235587,7 +235587,7 @@
    "comune": "GAMBETTOLA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "08/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321196_CIMUNIC-05fc22d899d.pdf",
    "note": "",
    "numero_atto": "28",
@@ -235597,8 +235597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054543c&nome=321196_CIMUNIC-05fc22d899d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545098&nome=321196_CIMUNIC-05fc22d899AM.pdf"
   },
   "R|2022|D899|469451_CIMUNIC-05fc22d899d.pdf": {
    "altri_allegati": "",
@@ -235607,7 +235607,7 @@
    "comune": "GAMBETTOLA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "02/11/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "469451_CIMUNIC-05fc22d899d.pdf",
    "note": "",
    "numero_atto": "29",
@@ -235617,8 +235617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cf4e62&nome=469451_CIMUNIC-05fc22d899d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cf51f3&nome=469451_CIMUNIC-05fc22d899AM.pdf"
   },
   "R|2022|D899|469628_CIMUNIC-05fc22d899d.pdf": {
    "altri_allegati": "",
@@ -235627,7 +235627,7 @@
    "comune": "GAMBETTOLA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "27/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "469628_CIMUNIC-05fc22d899d.pdf",
    "note": "",
    "numero_atto": "30",
@@ -235637,8 +235637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cf5201&nome=469628_CIMUNIC-05fc22d899d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cf4e8f&nome=469628_CIMUNIC-05fc22d899AM.pdf"
   },
   "R|2022|D905|318748_CIMUNIC-09bg22d905d.pdf": {
    "altri_allegati": "",
@@ -236727,7 +236727,7 @@
    "comune": "GORGA",
    "data_atto": "22/07/2022",
    "data_pubblicazione": "08/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "459194_CIMUNIC-07rm22e091d.pdf",
    "note": "",
    "numero_atto": "31",
@@ -236737,8 +236737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd8bec&nome=459194_CIMUNIC-07rm22e091d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd8c0c&nome=459194_CIMUNIC-07rm22e091AM.pdf"
   },
   "R|2022|E104|319345_CIMUNIC-09va22e104d.pdf": {
    "altri_allegati": "",
@@ -236867,7 +236867,7 @@
    "comune": "GRANAROLO DELL'EMILIA",
    "data_atto": "27/04/2022",
    "data_pubblicazione": "06/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319575_CIMUNIC-05bo22e136d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -236877,8 +236877,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c1d&nome=319575_CIMUNIC-05bo22e136d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c0e&nome=319575_CIMUNIC-05bo22e136AM.pdf"
   },
   "R|2022|E148|318803_CIMUNIC-09bg22e148d.pdf": {
    "altri_allegati": "",
@@ -239447,7 +239447,7 @@
    "comune": "LIGNANO SABBIADORO",
    "data_atto": "29/11/2021",
    "data_pubblicazione": "12/05/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "318766_CIMUNIC-06ud22e584d.pdf",
    "note": "",
    "numero_atto": "116",
@@ -239457,8 +239457,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080542fc7&nome=318766_CIMUNIC-06ud22e584d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080542fcf&nome=318766_CIMUNIC-06ud22e584AM.pdf"
   },
   "R|2022|E584|320526_CIMUNIC-06ud22e584d.pdf": {
    "altri_allegati": "",
@@ -239467,7 +239467,7 @@
    "comune": "LIGNANO SABBIADORO",
    "data_atto": "14/06/2021",
    "data_pubblicazione": "10/12/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320526_CIMUNIC-06ud22e584d.pdf",
    "note": "",
    "numero_atto": "41",
@@ -239477,8 +239477,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544b92&nome=320526_CIMUNIC-06ud22e584d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544d14&nome=320526_CIMUNIC-06ud22e584AM.pdf"
   },
   "R|2022|E584|434290_CIMUNIC-06ud22e584d.pdf": {
    "altri_allegati": "",
@@ -239487,7 +239487,7 @@
    "comune": "LIGNANO SABBIADORO",
    "data_atto": "21/07/2022",
    "data_pubblicazione": "22/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "434290_CIMUNIC-06ud22e584d.pdf",
    "note": "",
    "numero_atto": "76",
@@ -239497,8 +239497,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7f82e&nome=434290_CIMUNIC-06ud22e584d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7f499&nome=434290_CIMUNIC-06ud22e584AM.pdf"
   },
   "R|2022|E584|434299_CIMUNIC-06ud22e584d.pdf": {
    "altri_allegati": "",
@@ -239507,7 +239507,7 @@
    "comune": "LIGNANO SABBIADORO",
    "data_atto": "22/12/2022",
    "data_pubblicazione": "22/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "434299_CIMUNIC-06ud22e584d.pdf",
    "note": "",
    "numero_atto": "129",
@@ -239517,7 +239517,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7f82d&nome=434299_CIMUNIC-06ud22e584d.pdf",
    "url_variante_am": ""
   },
   "R|2022|E587|320321_CIMUNIC-19ao22e587d.pdf": {
@@ -240507,7 +240507,7 @@
    "comune": "LUGO",
    "data_atto": "24/03/2022",
    "data_pubblicazione": "16/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "440081_CIMUNIC-05ra22e730d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -240517,8 +240517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c949d5&nome=440081_CIMUNIC-05ra22e730d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c949d6&nome=440081_CIMUNIC-05ra22e730AM.pdf"
   },
   "R|2022|E731|441705_CIMUNIC-20vi22e731d.pdf": {
    "altri_allegati": "",
@@ -241487,7 +241487,7 @@
    "comune": "MARANELLO",
    "data_atto": "28/07/2022",
    "data_pubblicazione": "22/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321308_CIMUNIC-05mo22e904d.pdf",
    "note": "",
    "numero_atto": "56",
@@ -241497,8 +241497,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054559d&nome=321308_CIMUNIC-05mo22e904d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054558b&nome=321308_CIMUNIC-05mo22e904AM.pdf"
   },
   "R|2022|E904|449892_CIMUNIC-05mo22e904d.pdf": {
    "altri_allegati": "",
@@ -241507,7 +241507,7 @@
    "comune": "MARANELLO",
    "data_atto": "29/09/2022",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "449892_CIMUNIC-05mo22e904d.pdf",
    "note": "",
    "numero_atto": "64",
@@ -241517,8 +241517,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc299e&nome=449892_CIMUNIC-05mo22e904d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc2d3f&nome=449892_CIMUNIC-05mo22e904AM.pdf"
   },
   "R|2022|E905|319655_CIMUNIC-05mo22e905d.pdf": {
    "altri_allegati": "",
@@ -242327,7 +242327,7 @@
    "comune": "MASSA LOMBARDA",
    "data_atto": "15/03/2022",
    "data_pubblicazione": "16/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "440121_CIMUNIC-05ra22f029d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -242337,8 +242337,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c94b1b&nome=440121_CIMUNIC-05ra22f029d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c94dc2&nome=440121_CIMUNIC-05ra22f029AM.pdf"
   },
   "R|2022|F032|319360_CIMUNIC-16gr22f032d.pdf": {
    "altri_allegati": "",
@@ -242587,7 +242587,7 @@
    "comune": "MEDESANO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "04/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319552_CIMUNIC-05pr22f082d.pdf",
    "note": "",
    "numero_atto": "31",
@@ -242597,8 +242597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543bde&nome=319552_CIMUNIC-05pr22f082d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543def&nome=319552_CIMUNIC-05pr22f082AM.pdf"
   },
   "R|2022|F082|443666_CIMUNIC-05pr22f082d.pdf": {
    "altri_allegati": "",
@@ -242607,7 +242607,7 @@
    "comune": "MEDESANO",
    "data_atto": "17/02/2022",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "443666_CIMUNIC-05pr22f082d.pdf",
    "note": "",
    "numero_atto": "7",
@@ -242617,8 +242617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca8339&nome=443666_CIMUNIC-05pr22f082d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca8330&nome=443666_CIMUNIC-05pr22f082AM.pdf"
   },
   "R|2022|F082|443675_CIMUNIC-05pr22f082d.pdf": {
    "altri_allegati": "",
@@ -242627,7 +242627,7 @@
    "comune": "MEDESANO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "443675_CIMUNIC-05pr22f082d.pdf",
    "note": "",
    "numero_atto": "33",
@@ -242637,8 +242637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca804d&nome=443675_CIMUNIC-05pr22f082d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca838b&nome=443675_CIMUNIC-05pr22f082AM.pdf"
   },
   "R|2022|F083|319867_CIMUNIC-05bo22f083d.pdf": {
    "altri_allegati": "",
@@ -243127,7 +243127,7 @@
    "comune": "MENTANA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "04/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321145_CIMUNIC-07rm22f127d.pdf",
    "note": "",
    "numero_atto": "16",
@@ -243137,8 +243137,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805453e2&nome=321145_CIMUNIC-07rm22f127d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805453d9&nome=321145_CIMUNIC-07rm22f127AM.pdf"
   },
   "R|2022|F132|445834_CIMUNIC-17bz22f132d.pdf": {
    "altri_allegati": "",
@@ -243367,7 +243367,7 @@
    "comune": "META",
    "data_atto": "24/03/2021",
    "data_pubblicazione": "28/04/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320866_CIMUNIC-04na22f162d.pdf",
    "note": "",
    "numero_atto": "4",
@@ -243377,8 +243377,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544e81&nome=320866_CIMUNIC-04na22f162d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805451bf&nome=320866_CIMUNIC-04na22f162AM.pdf"
   },
   "R|2022|F165|319128_CIMUNIC-09mb22f165d.pdf": {
    "altri_allegati": "",
@@ -243847,7 +243847,7 @@
    "comune": "MIRANDOLA",
    "data_atto": "27/04/2022",
    "data_pubblicazione": "21/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319645_CIMUNIC-05mo22f240d.pdf",
    "note": "",
    "numero_atto": "50",
@@ -243857,8 +243857,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543ec2&nome=319645_CIMUNIC-05mo22f240d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543eac&nome=319645_CIMUNIC-05mo22f240AM.pdf"
   },
   "R|2022|F240|432493_CIMUNIC-05mo22f240d.pdf": {
    "altri_allegati": "",
@@ -243887,7 +243887,7 @@
    "comune": "MIRANDOLA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "02/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432494_CIMUNIC-05mo22f240d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -243897,8 +243897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7c8e6&nome=432494_CIMUNIC-05mo22f240d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7cd0a&nome=432494_CIMUNIC-05mo22f240AM.pdf"
   },
   "R|2022|F240|432496_CIMUNIC-05mo22f240d.pdf": {
    "altri_allegati": "",
@@ -243907,7 +243907,7 @@
    "comune": "MIRANDOLA",
    "data_atto": "28/07/2022",
    "data_pubblicazione": "02/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432496_CIMUNIC-05mo22f240d.pdf",
    "note": "",
    "numero_atto": "87",
@@ -243917,8 +243917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7ca89&nome=432496_CIMUNIC-05mo22f240d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7ca8a&nome=432496_CIMUNIC-05mo22f240AM.pdf"
   },
   "R|2022|F244|400373_CIMUNIC-05rn22f244d.pdf": {
    "altri_allegati": "",
@@ -244087,7 +244087,7 @@
    "comune": "MODENA",
    "data_atto": "03/03/2022",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "444079_CIMUNIC-05mo22f257d.pdf",
    "note": "",
    "numero_atto": "5",
@@ -244097,8 +244097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9fa0&nome=444079_CIMUNIC-05mo22f257d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9f87&nome=444079_CIMUNIC-05mo22f257AM.pdf"
   },
   "R|2022|F258|319555_CIMUNIC-15rg22f258d.pdf": {
    "altri_allegati": "",
@@ -245747,7 +245747,7 @@
    "comune": "VIBO VALENTIA",
    "data_atto": "30/06/2022",
    "data_pubblicazione": "20/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319691_CIMUNIC-03vv22f537d.pdf",
    "note": "",
    "numero_atto": "66",
@@ -245757,8 +245757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543f19&nome=319691_CIMUNIC-03vv22f537d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543f04&nome=319691_CIMUNIC-03vv22f537AM.pdf"
   },
   "R|2022|F537|432708_CIMUNIC-03vv22f537d.pdf": {
    "altri_allegati": "",
@@ -245767,7 +245767,7 @@
    "comune": "VIBO VALENTIA",
    "data_atto": "02/05/2022",
    "data_pubblicazione": "03/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "432708_CIMUNIC-03vv22f537d.pdf",
    "note": "",
    "numero_atto": "36",
@@ -245777,7 +245777,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7cf97&nome=432708_CIMUNIC-03vv22f537d.pdf",
    "url_variante_am": ""
   },
   "R|2022|F542|319894_CIMUNIC-14ss22f542d.pdf": {
@@ -247367,7 +247367,7 @@
    "comune": "MURAVERA",
    "data_atto": "18/05/2022",
    "data_pubblicazione": "14/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319296_CIMUNIC-14su22f808d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -247377,8 +247377,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437cf&nome=319296_CIMUNIC-14su22f808d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437c4&nome=319296_CIMUNIC-14su22f808AM.pdf"
   },
   "R|2022|F808|320665_CIMUNIC-14su22f808d.pdf": {
    "altri_allegati": "",
@@ -250667,7 +250667,7 @@
    "comune": "PASIAN DI PRATO",
    "data_atto": "20/04/2022",
    "data_pubblicazione": "23/05/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "318925_CIMUNIC-06ud22g352d.pdf",
    "note": "",
    "numero_atto": "23",
@@ -250677,8 +250677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805432a0&nome=318925_CIMUNIC-06ud22g352d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805432ad&nome=318925_CIMUNIC-06ud22g352AM.pdf"
   },
   "R|2022|G352|320901_CIMUNIC-06ud22g352d.pdf": {
    "altri_allegati": "",
@@ -250707,7 +250707,7 @@
    "comune": "PASIAN DI PRATO",
    "data_atto": "20/04/2022",
    "data_pubblicazione": "16/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "431959_CIMUNIC-06ud22g352d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -250717,8 +250717,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b93a&nome=431959_CIMUNIC-06ud22g352d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7b86a&nome=431959_CIMUNIC-06ud22g352AM.pdf"
   },
   "R|2022|G353|319263_CIMUNIC-06pn22g353d.pdf": {
    "altri_allegati": "",
@@ -250947,7 +250947,7 @@
    "comune": "PAVULLO NEL FRIGNANO",
    "data_atto": "30/04/2022",
    "data_pubblicazione": "06/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319240_CIMUNIC-05mo22g393d.pdf",
    "note": "",
    "numero_atto": "28",
@@ -250957,8 +250957,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054376a&nome=319240_CIMUNIC-05mo22g393d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543946&nome=319240_CIMUNIC-05mo22g393AM.pdf"
   },
   "R|2022|G393|319241_CIMUNIC-05mo22g393d.pdf": {
    "altri_allegati": "",
@@ -251647,7 +251647,7 @@
    "comune": "PESARO",
    "data_atto": "20/12/2021",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "443775_CIMUNIC-10pu22g479d.pdf",
    "note": "",
    "numero_atto": "146",
@@ -251657,8 +251657,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca955c&nome=443775_CIMUNIC-10pu22g479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9539&nome=443775_CIMUNIC-10pu22g479AM.pdf"
   },
   "R|2022|G479|443776_CIMUNIC-10pu22g479d.pdf": {
    "altri_allegati": "",
@@ -251667,7 +251667,7 @@
    "comune": "PESARO",
    "data_atto": "11/04/2022",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "443776_CIMUNIC-10pu22g479d.pdf",
    "note": "",
    "numero_atto": "29",
@@ -251677,8 +251677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca8f5c&nome=443776_CIMUNIC-10pu22g479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9553&nome=443776_CIMUNIC-10pu22g479AM.pdf"
   },
   "R|2022|G479|443777_CIMUNIC-10pu22g479d.pdf": {
    "altri_allegati": "",
@@ -251687,7 +251687,7 @@
    "comune": "PESARO",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "443777_CIMUNIC-10pu22g479d.pdf",
    "note": "",
    "numero_atto": "54",
@@ -251697,8 +251697,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca8f4c&nome=443777_CIMUNIC-10pu22g479d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca8f4d&nome=443777_CIMUNIC-10pu22g479AM.pdf"
   },
   "R|2022|G482|320025_CIMUNIC-01pe22g482d.pdf": {
    "altri_allegati": "",
@@ -252787,7 +252787,7 @@
    "comune": "PIOMBINO",
    "data_atto": "17/12/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "439303_CIMUNIC-16li22g687d.pdf",
    "note": "",
    "numero_atto": "136",
@@ -252797,8 +252797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c9135a&nome=439303_CIMUNIC-16li22g687d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c91365&nome=439303_CIMUNIC-16li22g687AM.pdf"
   },
   "R|2022|G687|439319_CIMUNIC-16li22g687d.pdf": {
    "altri_allegati": "",
@@ -253667,7 +253667,7 @@
    "comune": "PONTE DELL'OLIO",
    "data_atto": "26/04/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "447979_CIMUNIC-05pc22g842d.pdf",
    "note": "",
    "numero_atto": "17",
@@ -253677,8 +253677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc753&nome=447979_CIMUNIC-05pc22g842d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc754&nome=447979_CIMUNIC-05pc22g842AM.pdf"
   },
   "R|2022|G842|447981_CIMUNIC-05pc22g842d.pdf": {
    "altri_allegati": "",
@@ -253687,7 +253687,7 @@
    "comune": "PONTE DELL'OLIO",
    "data_atto": "26/04/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "447981_CIMUNIC-05pc22g842d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -253697,8 +253697,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc3ea&nome=447981_CIMUNIC-05pc22g842d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc3d2&nome=447981_CIMUNIC-05pc22g842AM.pdf"
   },
   "R|2022|G842|447992_CIMUNIC-05pc22g842d.pdf": {
    "altri_allegati": "",
@@ -253727,7 +253727,7 @@
    "comune": "PONTE DELL'OLIO",
    "data_atto": "28/12/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "448007_CIMUNIC-05pc22g842d.pdf",
    "note": "",
    "numero_atto": "59",
@@ -253737,8 +253737,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc838&nome=448007_CIMUNIC-05pc22g842d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc49c&nome=448007_CIMUNIC-05pc22g842AM.pdf"
   },
   "R|2022|G843|319906_CIMUNIC-16pi22g843d.pdf": {
    "altri_allegati": "",
@@ -254407,7 +254407,7 @@
    "comune": "POTENZA",
    "data_atto": "29/04/2022",
    "data_pubblicazione": "10/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320183_CIMUNIC-02pz22g942d.pdf",
    "note": "TARIFFA CON NATURA CORRISPETTIVA AI SENSI DELL'ART. 1, COMMA 668, L. 147/2013",
    "numero_atto": "40",
@@ -254417,8 +254417,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805444d0&nome=320183_CIMUNIC-02pz22g942d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805446d2&nome=320183_CIMUNIC-02pz22g942AM.pdf"
   },
   "R|2022|G942|321000_CIMUNIC-02pz22g942d.pdf": {
    "altri_allegati": "",
@@ -254447,7 +254447,7 @@
    "comune": "POTENZA",
    "data_atto": "28/05/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "456339_CIMUNIC-02pz22g942d.pdf",
    "note": "",
    "numero_atto": "49",
@@ -254457,8 +254457,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd2017&nome=456339_CIMUNIC-02pz22g942d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd2479&nome=456339_CIMUNIC-02pz22g942AM.pdf"
   },
   "R|2022|G945|443332_CIMUNIC-20vr22g945d.pdf": {
    "altri_allegati": "",
@@ -256187,7 +256187,7 @@
    "comune": "RHO",
    "data_atto": "27/04/2022",
    "data_pubblicazione": "03/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319218_CIMUNIC-09mi22h264d.pdf",
    "note": "",
    "numero_atto": "25",
@@ -256197,8 +256197,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543727&nome=319218_CIMUNIC-09mi22h264d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054392e&nome=319218_CIMUNIC-09mi22h264AM.pdf"
   },
   "R|2022|H264|321036_CIMUNIC-09mi22h264d.pdf": {
    "altri_allegati": "",
@@ -256207,7 +256207,7 @@
    "comune": "RHO",
    "data_atto": "25/05/2022",
    "data_pubblicazione": "03/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321036_CIMUNIC-09mi22h264d.pdf",
    "note": "",
    "numero_atto": "37",
@@ -256217,8 +256217,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545343&nome=321036_CIMUNIC-09mi22h264d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545338&nome=321036_CIMUNIC-09mi22h264AM.pdf"
   },
   "R|2022|H264|471724_CIMUNIC-09mi22h264d.pdf": {
    "altri_allegati": "",
@@ -256227,7 +256227,7 @@
    "comune": "RHO",
    "data_atto": "25/05/2022",
    "data_pubblicazione": "02/11/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "471724_CIMUNIC-09mi22h264d.pdf",
    "note": "",
    "numero_atto": "38",
@@ -256237,8 +256237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d06993&nome=471724_CIMUNIC-09mi22h264d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d06992&nome=471724_CIMUNIC-09mi22h264AM.pdf"
   },
   "R|2022|H264|471726_CIMUNIC-09mi22h264d.pdf": {
    "altri_allegati": "",
@@ -256247,7 +256247,7 @@
    "comune": "RHO",
    "data_atto": "22/06/2022",
    "data_pubblicazione": "02/11/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "471726_CIMUNIC-09mi22h264d.pdf",
    "note": "",
    "numero_atto": "45",
@@ -256257,8 +256257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d066cd&nome=471726_CIMUNIC-09mi22h264d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d066cc&nome=471726_CIMUNIC-09mi22h264AM.pdf"
   },
   "R|2022|H269|319541_CIMUNIC-15ag22h269d.pdf": {
    "altri_allegati": "",
@@ -257667,7 +257667,7 @@
    "comune": "ROSIGNANO MARITTIMO",
    "data_atto": "24/03/2022",
    "data_pubblicazione": "06/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321046_CIMUNIC-16li22h570d.pdf",
    "note": "",
    "numero_atto": "39",
@@ -257677,8 +257677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544f72&nome=321046_CIMUNIC-16li22h570d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054534e&nome=321046_CIMUNIC-16li22h570AM.pdf"
   },
   "R|2022|H570|321052_CIMUNIC-16li22h570d.pdf": {
    "altri_allegati": "",
@@ -257687,7 +257687,7 @@
    "comune": "ROSIGNANO MARITTIMO",
    "data_atto": "28/01/2021",
    "data_pubblicazione": "06/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321052_CIMUNIC-16li22h570d.pdf",
    "note": "",
    "numero_atto": "9",
@@ -257697,8 +257697,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544f87&nome=321052_CIMUNIC-16li22h570d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545366&nome=321052_CIMUNIC-16li22h570AM.pdf"
   },
   "R|2022|H570|321545_CIMUNIC-16li22h570d.pdf": {
    "altri_allegati": "",
@@ -260107,7 +260107,7 @@
    "comune": "SAN LAZZARO DI SAVENA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "15/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321099_CIMUNIC-05bo22h945d.pdf",
    "note": "",
    "numero_atto": "26",
@@ -260117,8 +260117,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544fe3&nome=321099_CIMUNIC-05bo22h945d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544ffe&nome=321099_CIMUNIC-05bo22h945AM.pdf"
   },
   "R|2022|H945|321101_CIMUNIC-05bo22h945d.pdf": {
    "altri_allegati": "",
@@ -260327,7 +260327,7 @@
    "comune": "SAN MARTINO IN RIO",
    "data_atto": "07/04/2022",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "435176_CIMUNIC-05re22i011d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -260337,8 +260337,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c816db&nome=435176_CIMUNIC-05re22i011d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c816dc&nome=435176_CIMUNIC-05re22i011AM.pdf"
   },
   "R|2022|I012|319799_CIMUNIC-09lo22i012d.pdf": {
    "altri_allegati": "",
@@ -261547,7 +261547,7 @@
    "comune": "SANTA CROCE SULL'ARNO",
    "data_atto": "24/05/2022",
    "data_pubblicazione": "01/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319891_CIMUNIC-16pi22i177d.pdf",
    "note": "",
    "numero_atto": "29",
@@ -261557,8 +261557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544092&nome=319891_CIMUNIC-16pi22i177d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054425f&nome=319891_CIMUNIC-16pi22i177AM.pdf"
   },
   "R|2022|I177|321530_CIMUNIC-16pi22i177d.pdf": {
    "altri_allegati": "",
@@ -261587,7 +261587,7 @@
    "comune": "SANTA CROCE SULL'ARNO",
    "data_atto": "22/03/2022",
    "data_pubblicazione": "14/10/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321531_CIMUNIC-16pi22i177d.pdf",
    "note": "",
    "numero_atto": "12",
@@ -261597,8 +261597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054579e&nome=321531_CIMUNIC-16pi22i177d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054579f&nome=321531_CIMUNIC-16pi22i177AM.pdf"
   },
   "R|2022|I177|454155_CIMUNIC-16pi22i177d.pdf": {
    "altri_allegati": "",
@@ -261807,7 +261807,7 @@
    "comune": "SANTA MARGHERITA LIGURE",
    "data_atto": "28/12/2021",
    "data_pubblicazione": "21/01/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320617_CIMUNIC-08ge22i225d.pdf",
    "note": "",
    "numero_atto": "45",
@@ -261817,8 +261817,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544d3b&nome=320617_CIMUNIC-08ge22i225d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544d32&nome=320617_CIMUNIC-08ge22i225AM.pdf"
   },
   "R|2022|I225|446205_CIMUNIC-08ge22i225d.pdf": {
    "altri_allegati": "",
@@ -261827,7 +261827,7 @@
    "comune": "SANTA MARGHERITA LIGURE",
    "data_atto": "28/12/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "446205_CIMUNIC-08ge22i225d.pdf",
    "note": "",
    "numero_atto": "44",
@@ -261837,8 +261837,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cb39fa&nome=446205_CIMUNIC-08ge22i225d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cb39fb&nome=446205_CIMUNIC-08ge22i225AM.pdf"
   },
   "R|2022|I230|320297_CIMUNIC-09pv22i230d.pdf": {
    "altri_allegati": "",
@@ -261887,7 +261887,7 @@
    "comune": "TRAVACO' SICCOMARIO",
    "data_atto": "21/04/2022",
    "data_pubblicazione": "11/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319814_CIMUNIC-09pv22i236d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -261897,8 +261897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054400d&nome=319814_CIMUNIC-09pv22i236d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805441b8&nome=319814_CIMUNIC-09pv22i236AM.pdf"
   },
   "R|2022|I236|455830_CIMUNIC-09pv22i236d.pdf": {
    "altri_allegati": "",
@@ -261907,7 +261907,7 @@
    "comune": "TRAVACO' SICCOMARIO",
    "data_atto": "19/05/2022",
    "data_pubblicazione": "07/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "455830_CIMUNIC-09pv22i236d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -261917,8 +261917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd1607&nome=455830_CIMUNIC-09pv22i236d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd1a84&nome=455830_CIMUNIC-09pv22i236AM.pdf"
   },
   "R|2022|I248|415801_CIMUNIC-06ud22i248d.pdf": {
    "altri_allegati": "",
@@ -262207,7 +262207,7 @@
    "comune": "SANTARCANGELO DI ROMAGNA",
    "data_atto": "28/04/2022",
    "data_pubblicazione": "30/05/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319052_CIMUNIC-05rn22i304d.pdf",
    "note": "",
    "numero_atto": "29",
@@ -262217,8 +262217,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805435f9&nome=319052_CIMUNIC-05rn22i304d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805433bb&nome=319052_CIMUNIC-05rn22i304AM.pdf"
   },
   "R|2022|I304|320980_CIMUNIC-05rn22i304d.pdf": {
    "altri_allegati": "",
@@ -262247,7 +262247,7 @@
    "comune": "SANTARCANGELO DI ROMAGNA",
    "data_atto": "28/01/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "428350_CIMUNIC-05rn22i304d.pdf",
    "note": "",
    "numero_atto": "3",
@@ -262257,8 +262257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7a706&nome=428350_CIMUNIC-05rn22i304d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7a36b&nome=428350_CIMUNIC-05rn22i304AM.pdf"
   },
   "R|2022|I312|320948_CIMUNIC-14ss22i312d.pdf": {
    "altri_allegati": "",
@@ -262607,7 +262607,7 @@
    "comune": "SAN VINCENZO",
    "data_atto": "28/12/2021",
    "data_pubblicazione": "25/02/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320718_CIMUNIC-16li22i390d.pdf",
    "note": "",
    "numero_atto": "30",
@@ -262617,8 +262617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544dba&nome=320718_CIMUNIC-16li22i390d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544ca8&nome=320718_CIMUNIC-16li22i390AM.pdf"
   },
   "R|2022|I390|321325_CIMUNIC-16li22i390d.pdf": {
    "altri_allegati": "",
@@ -262627,7 +262627,7 @@
    "comune": "SAN VINCENZO",
    "data_atto": "26/07/2022",
    "data_pubblicazione": "29/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321325_CIMUNIC-16li22i390d.pdf",
    "note": "",
    "numero_atto": "59",
@@ -262637,8 +262637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805454f3&nome=321325_CIMUNIC-16li22i390d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805455be&nome=321325_CIMUNIC-16li22i390AM.pdf"
   },
   "R|2022|I396|319038_CIMUNIC-13br22i396d.pdf": {
    "altri_allegati": "",
@@ -264187,7 +264187,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "29/04/2022",
    "data_pubblicazione": "07/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319267_CIMUNIC-10an22i608d.pdf",
    "note": "",
    "numero_atto": "40",
@@ -264197,8 +264197,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437a4&nome=319267_CIMUNIC-10an22i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543996&nome=319267_CIMUNIC-10an22i608AM.pdf"
   },
   "R|2022|I608|320732_CIMUNIC-10an22i608d.pdf": {
    "altri_allegati": "",
@@ -264207,7 +264207,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "26/01/2022",
    "data_pubblicazione": "04/03/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320732_CIMUNIC-10an22i608d.pdf",
    "note": "",
    "numero_atto": "9",
@@ -264217,8 +264217,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544caf&nome=320732_CIMUNIC-10an22i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544dcc&nome=320732_CIMUNIC-10an22i608AM.pdf"
   },
   "R|2022|I608|448528_CIMUNIC-10an22i608d.pdf": {
    "altri_allegati": "",
@@ -264227,7 +264227,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "26/01/2022",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "448528_CIMUNIC-10an22i608d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -264237,8 +264237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbe16a&nome=448528_CIMUNIC-10an22i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbe00f&nome=448528_CIMUNIC-10an22i608AM.pdf"
   },
   "R|2022|I608|448530_CIMUNIC-10an22i608d.pdf": {
    "altri_allegati": "",
@@ -265627,7 +265627,7 @@
    "comune": "SULMONA",
    "data_atto": "07/06/2022",
    "data_pubblicazione": "28/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319725_CIMUNIC-01aq22i804d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -265637,7 +265637,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543f4c&nome=319725_CIMUNIC-01aq22i804d.pdf",
    "url_variante_am": ""
   },
   "R|2022|I804|321313_CIMUNIC-01aq22i804d.pdf": {
@@ -265647,7 +265647,7 @@
    "comune": "SULMONA",
    "data_atto": "25/07/2022",
    "data_pubblicazione": "29/08/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321313_CIMUNIC-01aq22i804d.pdf",
    "note": "",
    "numero_atto": "36",
@@ -265657,8 +265657,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805454ec&nome=321313_CIMUNIC-01aq22i804d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805454f7&nome=321313_CIMUNIC-01aq22i804AM.pdf"
   },
   "R|2022|I808|318817_CIMUNIC-12al22i808d.pdf": {
    "altri_allegati": "",
@@ -266627,7 +266627,7 @@
    "comune": "STIGLIANO",
    "data_atto": "11/10/2021",
    "data_pubblicazione": "23/02/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "318750_CIMUNIC-02mt22i954d.pdf",
    "note": "",
    "numero_atto": "39",
@@ -266637,8 +266637,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080542c99&nome=318750_CIMUNIC-02mt22i954d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080542cbc&nome=318750_CIMUNIC-02mt22i954AM.pdf"
   },
   "R|2022|I976|319779_CIMUNIC-12vb22i976d.pdf": {
    "altri_allegati": "",
@@ -268087,7 +268087,7 @@
    "comune": "TITO",
    "data_atto": "21/03/2022",
    "data_pubblicazione": "14/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319319_CIMUNIC-02pz22l181d.pdf",
    "note": "",
    "numero_atto": "8",
@@ -268097,8 +268097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437fe&nome=319319_CIMUNIC-02pz22l181d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437ff&nome=319319_CIMUNIC-02pz22l181AM.pdf"
   },
   "R|2022|L181|321075_CIMUNIC-02pz22l181d.pdf": {
    "altri_allegati": "",
@@ -268567,7 +268567,7 @@
    "comune": "TORRE DE' PASSERI",
    "data_atto": "09/03/2022",
    "data_pubblicazione": "16/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319248_CIMUNIC-01pe22l263d.pdf",
    "note": "",
    "numero_atto": "3",
@@ -268577,8 +268577,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054394a&nome=319248_CIMUNIC-01pe22l263d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054377c&nome=319248_CIMUNIC-01pe22l263AM.pdf"
   },
   "R|2022|L263|319671_CIMUNIC-01pe22l263d.pdf": {
    "altri_allegati": "",
@@ -268587,7 +268587,7 @@
    "comune": "TORRE DE' PASSERI",
    "data_atto": "29/06/2022",
    "data_pubblicazione": "26/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319671_CIMUNIC-01pe22l263d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -268597,8 +268597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543ef5&nome=319671_CIMUNIC-01pe22l263d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543c9e&nome=319671_CIMUNIC-01pe22l263AM.pdf"
   },
   "R|2022|L263|447916_CIMUNIC-01pe22l263d.pdf": {
    "altri_allegati": "",
@@ -268607,7 +268607,7 @@
    "comune": "TORRE DE' PASSERI",
    "data_atto": "29/06/2022",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "447916_CIMUNIC-01pe22l263d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -268617,8 +268617,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc143&nome=447916_CIMUNIC-01pe22l263d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbc134&nome=447916_CIMUNIC-01pe22l263AM.pdf"
   },
   "R|2022|L265|318946_CIMUNIC-09bg22l265d.pdf": {
    "altri_allegati": "",
@@ -268847,7 +268847,7 @@
    "comune": "TORRILE",
    "data_atto": "20/12/2021",
    "data_pubblicazione": "25/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "416524_CIMUNIC-05pr22l299d.pdf",
    "note": "",
    "numero_atto": "61",
@@ -268857,8 +268857,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c74d55&nome=416524_CIMUNIC-05pr22l299d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c74d28&nome=416524_CIMUNIC-05pr22l299AM.pdf"
   },
   "R|2022|L299|416565_CIMUNIC-05pr22l299d.pdf": {
    "altri_allegati": "",
@@ -268867,7 +268867,7 @@
    "comune": "TORRILE",
    "data_atto": "03/11/2022",
    "data_pubblicazione": "25/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "416565_CIMUNIC-05pr22l299d.pdf",
    "note": "",
    "numero_atto": "39",
@@ -268877,8 +268877,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c74db5&nome=416565_CIMUNIC-05pr22l299d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c74dbc&nome=416565_CIMUNIC-05pr22l299AM.pdf"
   },
   "R|2022|L305|320514_CIMUNIC-03cs22l305d.pdf": {
    "altri_allegati": "",
@@ -269867,7 +269867,7 @@
    "comune": "UDINE",
    "data_atto": "20/12/2021",
    "data_pubblicazione": "28/09/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "320087_CIMUNIC-06ud22l483d.pdf",
    "note": "",
    "numero_atto": "95",
@@ -269877,8 +269877,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308054460a&nome=320087_CIMUNIC-06ud22l483d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080544615&nome=320087_CIMUNIC-06ud22l483AM.pdf"
   },
   "R|2022|L483|462990_CIMUNIC-06ud22l483d.pdf": {
    "altri_allegati": "",
@@ -272567,7 +272567,7 @@
    "comune": "VIGNOLA",
    "data_atto": "27/04/2022",
    "data_pubblicazione": "16/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "439952_CIMUNIC-05mo22l885d.pdf",
    "note": "",
    "numero_atto": "34",
@@ -272577,8 +272577,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c88670&nome=439952_CIMUNIC-05mo22l885d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c88314&nome=439952_CIMUNIC-05mo22l885AM.pdf"
   },
   "R|2022|L894|319476_CIMUNIC-09bg22l894d.pdf": {
    "altri_allegati": "",
@@ -273767,7 +273767,7 @@
    "comune": "VOGHIERA",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "16/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319407_CIMUNIC-05fe22m110d.pdf",
    "note": "TARIFFA CON NATURA CORRISPETTIVA AI SENSI DELL'ART. 1, COMMA 668, L. 147/2013",
    "numero_atto": "17",
@@ -273777,8 +273777,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543ab6&nome=319407_CIMUNIC-05fe22m110d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805438b2&nome=319407_CIMUNIC-05fe22m110AM.pdf"
   },
   "R|2022|M110|458491_CIMUNIC-05fe22m110d.pdf": {
    "altri_allegati": "",
@@ -273787,7 +273787,7 @@
    "comune": "VOGHIERA",
    "data_atto": "30/03/2022",
    "data_pubblicazione": "09/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "458491_CIMUNIC-05fe22m110d.pdf",
    "note": "",
    "numero_atto": "10",
@@ -273797,8 +273797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd73dc&nome=458491_CIMUNIC-05fe22m110d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cd7025&nome=458491_CIMUNIC-05fe22m110AM.pdf"
   },
   "R|2022|M111|460489_CIMUNIC-12vb22m111d.pdf": {
    "altri_allegati": "",
@@ -274227,7 +274227,7 @@
    "comune": "LADISPOLI",
    "data_atto": "24/02/2022",
    "data_pubblicazione": "02/03/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "318816_CIMUNIC-07rm22m212d.pdf",
    "note": "",
    "numero_atto": "1",
@@ -274237,8 +274237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543178&nome=318816_CIMUNIC-07rm22m212d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543170&nome=318816_CIMUNIC-07rm22m212AM.pdf"
   },
   "R|2022|M214|321477_CIMUNIC-14ss22m214d.pdf": {
    "altri_allegati": "",
@@ -274787,7 +274787,7 @@
    "comune": "VALSAMOGGIA",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "22/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319469_CIMUNIC-05bo22m320d.pdf",
    "note": "",
    "numero_atto": "81",
@@ -274797,8 +274797,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543b28&nome=319469_CIMUNIC-05bo22m320d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543b0e&nome=319469_CIMUNIC-05bo22m320AM.pdf"
   },
   "R|2022|M320|451057_CIMUNIC-05bo22m320d.pdf": {
    "altri_allegati": "",
