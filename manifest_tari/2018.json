@@ -180967,7 +180967,7 @@
    "comune": "CLAVIERE",
    "data_atto": "14/12/2017",
    "data_pubblicazione": "17/01/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "223618_CIMUNIC-12to18c793d.pdf",
    "note": "",
    "numero_atto": "25",
@@ -180977,8 +180977,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a040&nome=223618_CIMUNIC-12to18c793d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051a041&nome=223618_CIMUNIC-12to18c793AM.pdf"
   },
   "R|2018|C793|223796_CIMUNIC-12to18c793d.pdf": {
    "altri_allegati": "",
@@ -198527,7 +198527,7 @@
    "comune": "SAN LEO",
    "data_atto": "29/03/2018",
    "data_pubblicazione": "03/05/2018",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "225974_CIMUNIC-05rn18h949d.pdf",
    "note": "",
    "numero_atto": "7",
@@ -198537,8 +198537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051b1ce&nome=225974_CIMUNIC-05rn18h949d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308051ae8d&nome=225974_CIMUNIC-05rn18h949AM.pdf"
   },
   "R|2018|H949|226656_CIMUNIC-05rn18h949d.pdf": {
    "altri_allegati": "",
