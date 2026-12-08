@@ -125300,6 +125300,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc6945&nome=463399_DIMUNIC-09lo25g166d.pdf",
    "url_variante_am": ""
   },
+  "D|2025|G166|476665_DIMUNIC-09lo25g166d.pdf": {
+   "altri_allegati": "",
+   "anno": "2025",
+   "codice_catastale": "G166",
+   "comune": "OSPEDALETTO LODIGIANO",
+   "data_atto": "27/11/2024",
+   "data_pubblicazione": "07/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476665_DIMUNIC-09lo25g166d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "67",
+   "provincia": "LO",
+   "regione": "Lombardia",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d72579&nome=476665_DIMUNIC-09lo25g166d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d724f9&nome=476665_DIMUNIC-09lo25g166d.pdf",
+   "url_variante_am": ""
+  },
   "D|2025|G167|376926_DIMUNIC-20pd25g167d.pdf": {
    "altri_allegati": "",
    "anno": "2025",
@@ -237187,7 +237207,7 @@
    "comune": "MONTANARO",
    "data_atto": "18/12/2024",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "444123_CIMUNIC-12to25f422d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -237197,8 +237217,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9983&nome=444123_CIMUNIC-12to25f422d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9744&nome=444123_CIMUNIC-12to25f422AM.pdf"
   },
   "R|2025|F422|444132_CIMUNIC-12to25f422d.pdf": {
    "altri_allegati": "",
@@ -237207,7 +237227,7 @@
    "comune": "MONTANARO",
    "data_atto": "18/12/2024",
    "data_pubblicazione": "23/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "444132_CIMUNIC-12to25f422d.pdf",
    "note": "",
    "numero_atto": "57",
@@ -237217,8 +237237,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca973e&nome=444132_CIMUNIC-12to25f422d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ca9979&nome=444132_CIMUNIC-12to25f422AM.pdf"
   },
   "R|2025|F422|449811_CIMUNIC-12to25f422d.pdf": {
    "altri_allegati": "",
@@ -237227,7 +237247,7 @@
    "comune": "MONTANARO",
    "data_atto": "18/12/2024",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "449811_CIMUNIC-12to25f422d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -237237,8 +237257,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc220e&nome=449811_CIMUNIC-12to25f422d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc21f4&nome=449811_CIMUNIC-12to25f422AM.pdf"
   },
   "R|2025|F422|449812_CIMUNIC-12to25f422d.pdf": {
    "altri_allegati": "",
@@ -237247,7 +237267,7 @@
    "comune": "MONTANARO",
    "data_atto": "18/12/2024",
    "data_pubblicazione": "30/09/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "449812_CIMUNIC-12to25f422d.pdf",
    "note": "",
    "numero_atto": "57",
@@ -237257,8 +237277,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc21e0&nome=449812_CIMUNIC-12to25f422d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc21f8&nome=449812_CIMUNIC-12to25f422AM.pdf"
   },
   "R|2025|F422|468367_CIMUNIC-12to25f422d.pdf": {
    "altri_allegati": "",
@@ -237267,7 +237287,7 @@
    "comune": "MONTANARO",
    "data_atto": "18/12/2024",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "468367_CIMUNIC-12to25f422d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -237277,8 +237297,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cee90e&nome=468367_CIMUNIC-12to25f422d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cee4e0&nome=468367_CIMUNIC-12to25f422AM.pdf"
   },
   "R|2025|F422|468369_CIMUNIC-12to25f422d.pdf": {
    "altri_allegati": "",
@@ -237287,7 +237307,7 @@
    "comune": "MONTANARO",
    "data_atto": "18/12/2024",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "468369_CIMUNIC-12to25f422d.pdf",
    "note": "",
    "numero_atto": "57",
@@ -237297,8 +237317,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cee70a&nome=468369_CIMUNIC-12to25f422d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cee4f0&nome=468369_CIMUNIC-12to25f422AM.pdf"
   },
   "R|2025|F423|376828_CIMUNIC-09lo25f423d.pdf": {
    "altri_allegati": "",
