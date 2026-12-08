@@ -220567,7 +220567,7 @@
    "comune": "CABRAS",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "29/07/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319465_CIMUNIC-14or22b314d.pdf",
    "note": "",
    "numero_atto": "21",
@@ -220577,7 +220577,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080543b1e&nome=319465_CIMUNIC-14or22b314d.pdf",
    "url_variante_am": ""
   },
   "R|2022|B314|321139_CIMUNIC-14or22b314d.pdf": {
@@ -252707,7 +252707,7 @@
    "comune": "PIOMBINO",
    "data_atto": "31/05/2022",
    "data_pubblicazione": "09/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "319301_CIMUNIC-16li22g687d.pdf",
    "note": "",
    "numero_atto": "42",
@@ -252717,8 +252717,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437d4&nome=319301_CIMUNIC-16li22g687d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805437c6&nome=319301_CIMUNIC-16li22g687AM.pdf"
   },
   "R|2022|G687|319754_CIMUNIC-16li22g687d.pdf": {
    "altri_allegati": "",
