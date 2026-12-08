@@ -242347,7 +242347,7 @@
    "comune": "CAPOTERRA",
    "data_atto": "17/03/2026",
    "data_pubblicazione": "24/03/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "397443_CIMUNIC-14ca26b675d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -242357,8 +242357,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b37180&nome=397443_CIMUNIC-14ca26b675d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b37199&nome=397443_CIMUNIC-14ca26b675AM.pdf"
   },
   "R|2026|B675|397449_CIMUNIC-14ca26b675d.pdf": {
    "altri_allegati": "",
@@ -242407,7 +242407,7 @@
    "comune": "CAPOTERRA",
    "data_atto": "03/07/2026",
    "data_pubblicazione": "02/11/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "470050_CIMUNIC-14ca26b675d.pdf",
    "note": "",
    "numero_atto": "37",
@@ -242417,8 +242417,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cfb57a&nome=470050_CIMUNIC-14ca26b675d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cfb54e&nome=470050_CIMUNIC-14ca26b675AM.pdf"
   },
   "R|2026|B676|400268_CIMUNIC-09bs26b676d.pdf": {
    "altri_allegati": "",
@@ -296767,7 +296767,7 @@
    "comune": "SCHIO",
    "data_atto": "23/02/2026",
    "data_pubblicazione": "12/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "407878_CIMUNIC-20vi26i531d.pdf",
    "note": "",
    "numero_atto": "37",
@@ -296777,8 +296777,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6af24&nome=407878_CIMUNIC-20vi26i531d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c6b1e6&nome=407878_CIMUNIC-20vi26i531AM.pdf"
   },
   "R|2026|I531|407879_CIMUNIC-20vi26i531d.pdf": {
    "altri_allegati": "",
