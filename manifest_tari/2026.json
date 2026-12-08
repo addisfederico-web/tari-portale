@@ -296747,7 +296747,7 @@
    "comune": "SCHIO",
    "data_atto": "17/12/2025",
    "data_pubblicazione": "07/04/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "397654_CIMUNIC-20vi26i531d.pdf",
    "note": "",
    "numero_atto": "140",
@@ -296757,8 +296757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b41a97&nome=397654_CIMUNIC-20vi26i531d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080b41a65&nome=397654_CIMUNIC-20vi26i531AM.pdf"
   },
   "R|2026|I531|407878_CIMUNIC-20vi26i531d.pdf": {
    "altri_allegati": "",
