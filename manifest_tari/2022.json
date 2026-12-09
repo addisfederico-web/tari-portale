@@ -220587,7 +220587,7 @@
    "comune": "CABRAS",
    "data_atto": "30/05/2022",
    "data_pubblicazione": "22/06/2022",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "321139_CIMUNIC-14or22b314d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -220597,8 +220597,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080545033&nome=321139_CIMUNIC-14or22b314d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805453d5&nome=321139_CIMUNIC-14or22b314AM.pdf"
   },
   "R|2022|B314|433019_CIMUNIC-14or22b314d.pdf": {
    "altri_allegati": "",
