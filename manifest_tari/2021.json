@@ -486867,7 +486867,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "30/07/2021",
    "data_pubblicazione": "30/08/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "302872_CIMUNIC-10an21i608d.pdf",
    "note": "",
    "numero_atto": "83",
@@ -486877,8 +486877,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805356dd&nome=302872_CIMUNIC-10an21i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308053540c&nome=302872_CIMUNIC-10an21i608AM.pdf"
   },
   "R|2021|I608|441362_CIMUNIC-10an21i608d.pdf": {
    "altri_allegati": "",
@@ -491579,6 +491579,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d187cf&nome=474253_CIMUNIC-12al21i798d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d187ce&nome=474253_CIMUNIC-12al21i798AM.pdf"
+  },
+  "R|2021|I798|476707_CIMUNIC-12al21i798d.pdf": {
+   "altri_allegati": "",
+   "anno": "2021",
+   "codice_catastale": "I798",
+   "comune": "SOLERO",
+   "data_atto": "31/03/2021",
+   "data_pubblicazione": "26/11/2026",
+   "link_completi": true,
+   "nome_file_principale": "476707_CIMUNIC-12al21i798d.pdf",
+   "note": "",
+   "numero_atto": "7",
+   "provincia": "AL",
+   "regione": "Piemonte",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d187cf&nome=476707_CIMUNIC-12al21i798d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d78051&nome=476707_CIMUNIC-12al21i798AM.pdf"
   },
   "R|2021|I799|476150_CIMUNIC-20pd21i799d.pdf": {
    "altri_allegati": "",
