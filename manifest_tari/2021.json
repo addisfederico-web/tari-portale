@@ -399907,7 +399907,7 @@
    "comune": "LUCERA",
    "data_atto": "27/07/2021",
    "data_pubblicazione": "09/09/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "299789_CIMUNIC-13fg21e716d.pdf",
    "note": "",
    "numero_atto": "43",
@@ -399917,8 +399917,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080533464&nome=299789_CIMUNIC-13fg21e716d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080533687&nome=299789_CIMUNIC-13fg21e716AM.pdf"
   },
   "R|2021|E716|302673_CIMUNIC-13fg21e716d.pdf": {
    "altri_allegati": "",
@@ -399927,7 +399927,7 @@
    "comune": "LUCERA",
    "data_atto": "20/05/2021",
    "data_pubblicazione": "01/07/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "302673_CIMUNIC-13fg21e716d.pdf",
    "note": "",
    "numero_atto": "30",
@@ -399937,8 +399937,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805355e3&nome=302673_CIMUNIC-13fg21e716d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308053538b&nome=302673_CIMUNIC-13fg21e716AM.pdf"
   },
   "R|2021|E716|423777_CIMUNIC-13fg21e716d.pdf": {
    "altri_allegati": "",
@@ -400007,7 +400007,7 @@
    "comune": "LUCERA",
    "data_atto": "29/04/2021",
    "data_pubblicazione": "27/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "423794_CIMUNIC-13fg21e716d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -400017,8 +400017,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c77e42&nome=423794_CIMUNIC-13fg21e716d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c77a5a&nome=423794_CIMUNIC-13fg21e716AM.pdf"
   },
   "R|2021|E718|299519_CIMUNIC-16ar21e718d.pdf": {
    "altri_allegati": "",
@@ -402087,7 +402087,7 @@
    "comune": "MAGIONE",
    "data_atto": "18/03/2021",
    "data_pubblicazione": "01/09/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "299410_CIMUNIC-18pg21e805d.pdf",
    "note": "",
    "numero_atto": "18",
@@ -402097,8 +402097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308053351e&nome=299410_CIMUNIC-18pg21e805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805332d4&nome=299410_CIMUNIC-18pg21e805AM.pdf"
   },
   "R|2021|E805|299411_CIMUNIC-18pg21e805d.pdf": {
    "altri_allegati": "",
@@ -402107,7 +402107,7 @@
    "comune": "MAGIONE",
    "data_atto": "30/06/2021",
    "data_pubblicazione": "01/09/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "299411_CIMUNIC-18pg21e805d.pdf",
    "note": "",
    "numero_atto": "58",
@@ -402117,8 +402117,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805332d5&nome=299411_CIMUNIC-18pg21e805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080533500&nome=299411_CIMUNIC-18pg21e805AM.pdf"
   },
   "R|2021|E805|454016_CIMUNIC-18pg21e805d.pdf": {
    "altri_allegati": "",
@@ -402127,7 +402127,7 @@
    "comune": "MAGIONE",
    "data_atto": "18/03/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "454016_CIMUNIC-18pg21e805d.pdf",
    "note": "",
    "numero_atto": "19",
@@ -402137,8 +402137,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ccdb8b&nome=454016_CIMUNIC-18pg21e805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ccdba3&nome=454016_CIMUNIC-18pg21e805AM.pdf"
   },
   "R|2021|E805|454021_CIMUNIC-18pg21e805d.pdf": {
    "altri_allegati": "",
@@ -402147,7 +402147,7 @@
    "comune": "MAGIONE",
    "data_atto": "18/03/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "454021_CIMUNIC-18pg21e805d.pdf",
    "note": "",
    "numero_atto": "20",
@@ -402157,8 +402157,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ccd786&nome=454021_CIMUNIC-18pg21e805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ccdb6c&nome=454021_CIMUNIC-18pg21e805AM.pdf"
   },
   "R|2021|E805|454024_CIMUNIC-18pg21e805d.pdf": {
    "altri_allegati": "",
@@ -402207,7 +402207,7 @@
    "comune": "MAGIONE",
    "data_atto": "02/12/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "454037_CIMUNIC-18pg21e805d.pdf",
    "note": "",
    "numero_atto": "93",
@@ -402217,8 +402217,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ccdc59&nome=454037_CIMUNIC-18pg21e805d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080ccd860&nome=454037_CIMUNIC-18pg21e805AM.pdf"
   },
   "R|2021|E806|300373_CIMUNIC-03cz21e806d.pdf": {
    "altri_allegati": "",
@@ -486747,7 +486747,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "18/03/2021",
    "data_pubblicazione": "19/04/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "296735_CIMUNIC-10an21i608d.pdf",
    "note": "",
    "numero_atto": "25",
@@ -486757,8 +486757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080531eb9&nome=296735_CIMUNIC-10an21i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080531c0a&nome=296735_CIMUNIC-10an21i608AM.pdf"
   },
   "R|2021|I608|299314_CIMUNIC-10an21i608d.pdf": {
    "altri_allegati": "",
@@ -486847,7 +486847,7 @@
    "comune": "SENIGALLIA",
    "data_atto": "18/03/2021",
    "data_pubblicazione": "01/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "448524_CIMUNIC-10an21i608d.pdf",
    "note": "",
    "numero_atto": "24",
@@ -486857,8 +486857,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbdff4&nome=448524_CIMUNIC-10an21i608d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cbe001&nome=448524_CIMUNIC-10an21i608AM.pdf"
   },
   "R|2021|I608|449442_CIMUNIC-10an21i608d.pdf": {
    "altri_allegati": "",
