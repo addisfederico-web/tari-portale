@@ -225960,6 +225960,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806b2f03&nome=355194_CIMUNIC-20vi24d496d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230806b3170&nome=355194_CIMUNIC-20vi24d496AM.pdf"
   },
+  "R|2024|D496|476384_CIMUNIC-20vi24d496d.pdf": {
+   "altri_allegati": "",
+   "anno": "2024",
+   "codice_catastale": "D496",
+   "comune": "FARA VICENTINO",
+   "data_atto": "21/12/2023",
+   "data_pubblicazione": "10/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476384_CIMUNIC-20vi24d496d.pdf",
+   "note": "",
+   "numero_atto": "31",
+   "provincia": "VI",
+   "regione": "Veneto",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d5a9d7&nome=476384_CIMUNIC-20vi24d496d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d5a9c5&nome=476384_CIMUNIC-20vi24d496AM.pdf"
+  },
   "R|2024|D514|469168_CIMUNIC-15ag24d514d.pdf": {
    "altri_allegati": "",
    "anno": "2024",
@@ -257159,6 +257179,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d12416&nome=473356_CIMUNIC-14ss24m274d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d1242c&nome=473356_CIMUNIC-14ss24m274AM.pdf"
+  },
+  "R|2024|M274|476822_CIMUNIC-14ss24m274d.pdf": {
+   "altri_allegati": "",
+   "anno": "2024",
+   "codice_catastale": "M274",
+   "comune": "GOLFO ARANCI",
+   "data_atto": "17/04/2024",
+   "data_pubblicazione": "18/11/2026",
+   "link_completi": true,
+   "nome_file_principale": "476822_CIMUNIC-14ss24m274d.pdf",
+   "note": "",
+   "numero_atto": "20",
+   "provincia": "SS",
+   "regione": "Sardegna",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d12416&nome=476822_CIMUNIC-14ss24m274d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7b605&nome=476822_CIMUNIC-14ss24m274AM.pdf"
   },
   "R|2024|M275|350713_CIMUNIC-14ss24m275d.pdf": {
    "altri_allegati": "",
