@@ -226180,6 +226180,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cec426&nome=467523_DIMUNIC-15tp26m281d.pdf",
    "url_variante_am": ""
   },
+  "D|2026|M282|476120_DIMUNIC-14ss26m282d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "M282",
+   "comune": "TERGU",
+   "data_atto": "31/07/2026",
+   "data_pubblicazione": "10/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476120_DIMUNIC-14ss26m282d.pdf",
+   "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
+   "numero_atto": "28",
+   "provincia": "SS",
+   "regione": "Sardegna",
+   "tributo": "TARI",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d50aac&nome=476120_DIMUNIC-14ss26m282d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d508bf&nome=476120_DIMUNIC-14ss26m282d.pdf",
+   "url_variante_am": ""
+  },
   "D|2026|M284|446037_DIMUNIC-14ss26m284d.pdf": {
    "altri_allegati": "",
    "anno": "2026",
@@ -310479,6 +310499,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d09d2e&nome=472142_CIMUNIC-14ss26m274d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d09c2b&nome=472142_CIMUNIC-14ss26m274AM.pdf"
+  },
+  "R|2026|M274|476826_CIMUNIC-14ss26m274d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "M274",
+   "comune": "GOLFO ARANCI",
+   "data_atto": "27/04/2026",
+   "data_pubblicazione": "26/10/2026",
+   "link_completi": true,
+   "nome_file_principale": "476826_CIMUNIC-14ss26m274d.pdf",
+   "note": "",
+   "numero_atto": "7",
+   "provincia": "SS",
+   "regione": "Sardegna",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d09d2e&nome=476826_CIMUNIC-14ss26m274d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7b9a3&nome=476826_CIMUNIC-14ss26m274AM.pdf"
   },
   "R|2026|M275|393330_CIMUNIC-14ss26m275d.pdf": {
    "altri_allegati": "",
