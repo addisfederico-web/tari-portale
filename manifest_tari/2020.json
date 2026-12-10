@@ -276647,7 +276647,7 @@
    "comune": "FRANCAVILLA FONTANA",
    "data_atto": "29/07/2020",
    "data_pubblicazione": "12/08/2020",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "275269_CIMUNIC-13br20d761d.pdf",
    "note": "",
    "numero_atto": "69",
@@ -276657,7 +276657,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308052ba61&nome=275269_CIMUNIC-13br20d761d.pdf",
    "url_variante_am": ""
   },
   "R|2020|D761|275277_CIMUNIC-13br20d761d.pdf": {
