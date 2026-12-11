@@ -338587,7 +338587,7 @@
    "comune": "VENEZIA",
    "data_atto": "30/01/2023",
    "data_pubblicazione": "21/04/2023",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "341774_CIMUNIC-20ve23l736d.pdf",
    "note": "",
    "numero_atto": "1",
@@ -338597,7 +338597,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055ab2a&nome=341774_CIMUNIC-20ve23l736d.pdf",
    "url_variante_am": ""
   },
   "R|2023|L736|342199_CIMUNIC-20ve23l736d.pdf": {
