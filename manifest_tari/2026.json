@@ -50007,7 +50007,7 @@
    "comune": "CASTELRAIMONDO",
    "data_atto": "08/04/2026",
    "data_pubblicazione": "11/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "476895_DIMUNIC-10mc26c251d.pdf",
    "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
    "numero_atto": "69",
@@ -50017,7 +50017,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7cc5c&nome=476895_DIMUNIC-10mc26c251d.pdf",
    "url_variante_am": ""
   },
   "D|2026|C252|425888_DIMUNIC-18pg26c252d.pdf": {
@@ -111867,7 +111867,7 @@
    "comune": "MATELICA",
    "data_atto": "28/02/2026",
    "data_pubblicazione": "11/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "476430_DIMUNIC-10mc26f051d.pdf",
    "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
    "numero_atto": "20",
@@ -111877,7 +111877,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d5fe88&nome=476430_DIMUNIC-10mc26f051d.pdf",
    "url_variante_am": ""
   },
   "D|2026|F052|408520_DIMUNIC-02mt26f052d.pdf": {
@@ -133427,7 +133427,7 @@
    "comune": "OFFIDA",
    "data_atto": "29/01/2026",
    "data_pubblicazione": "11/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "476121_DIMUNIC-10ap26g005d.pdf",
    "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
    "numero_atto": "9",
@@ -133437,7 +133437,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d50b04&nome=476121_DIMUNIC-10ap26g005d.pdf",
    "url_variante_am": ""
   },
   "D|2026|G006|406574_DIMUNIC-09bs26g006d.pdf": {
@@ -175287,17 +175287,17 @@
    "comune": "SAN GINESIO",
    "data_atto": "27/07/2026",
    "data_pubblicazione": "11/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "476569_DIMUNIC-10mc26h876d.pdf",
    "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
    "numero_atto": "13",
    "provincia": "MC",
    "regione": "Marche",
    "tributo": "TARI",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d6b1d9&nome=476569_DIMUNIC-10mc26h876d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d6b1ed&nome=476569_DIMUNIC-10mc26h876d.pdf",
    "url_variante_am": ""
   },
   "D|2026|H877|398162_DIMUNIC-03cs26h877d.pdf": {
@@ -257559,6 +257559,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c3e7d3&nome=403307_CIMUNIC-13br26d761d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c3e7e7&nome=403307_CIMUNIC-13br26d761AM.pdf"
+  },
+  "R|2026|D761|476882_CIMUNIC-13br26d761d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "D761",
+   "comune": "FRANCAVILLA FONTANA",
+   "data_atto": "30/11/2026",
+   "data_pubblicazione": "11/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476882_CIMUNIC-13br26d761d.pdf",
+   "note": "",
+   "numero_atto": "117",
+   "provincia": "BR",
+   "regione": "Puglia",
+   "tributo": "Generale Entrate",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7ca9a&nome=476882_CIMUNIC-13br26d761d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7c753&nome=476882_CIMUNIC-13br26d761AM.pdf"
   },
   "R|2026|D764|462214_CIMUNIC-03cs26d764d.pdf": {
    "altri_allegati": "",
