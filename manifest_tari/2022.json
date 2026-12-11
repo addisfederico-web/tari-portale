@@ -32360,6 +32360,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080570fbd&nome=317201_DIMUNIC-06pn22b598d.pdf",
    "url_variante_am": ""
   },
+  "D|2022|B598|476830_DIMUNIC-06pn22b598d.pdf": {
+   "altri_allegati": "",
+   "anno": "2022",
+   "codice_catastale": "B598",
+   "comune": "CANEVA",
+   "data_atto": "22/03/2022",
+   "data_pubblicazione": "11/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476830_DIMUNIC-06pn22b598d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "27",
+   "provincia": "PN",
+   "regione": "Friuli venezia giulia",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7ba7e&nome=476830_DIMUNIC-06pn22b598d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d7b6a0&nome=476830_DIMUNIC-06pn22b598d.pdf",
+   "url_variante_am": ""
+  },
   "D|2022|B602|456714_DIMUNIC-15ag22b602d.pdf": {
    "altri_allegati": "",
    "anno": "2022",
@@ -157118,6 +157138,26 @@
    "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080570f9a&nome=317175_DIMUNIC-19ao22h674d-at2.pdf",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080570f99&nome=317175_DIMUNIC-19ao22h674d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2022|H674|475110_DIMUNIC-19ao22h674d.pdf": {
+   "altri_allegati": "",
+   "anno": "2022",
+   "codice_catastale": "H674",
+   "comune": "SAINT-PIERRE",
+   "data_atto": "13/12/2021",
+   "data_pubblicazione": "11/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "475110_DIMUNIC-19ao22h674d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "96",
+   "provincia": "AO",
+   "regione": "Valle d'aosta",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d2ea2e&nome=475110_DIMUNIC-19ao22h674d-at1.pdf",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d2ea18&nome=475110_DIMUNIC-19ao22h674d.pdf",
    "url_variante_am": ""
   },
   "D|2022|H675|311632_DIMUNIC-19ao22h675d.pdf": {
