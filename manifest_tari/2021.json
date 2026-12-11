@@ -3247,7 +3247,7 @@
    "comune": "ALBA",
    "data_atto": "16/06/2021",
    "data_pubblicazione": "16/09/2021",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "290987_DIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "35",
@@ -3257,7 +3257,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805300d2&nome=290987_DIMUNIC-12cn21a124d.pdf",
    "url_variante_am": ""
   },
   "D|2021|A124|453227_DIMUNIC-12cn21a124d.pdf": {
@@ -3267,7 +3267,7 @@
    "comune": "ALBA",
    "data_atto": "26/02/2021",
    "data_pubblicazione": "05/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "453227_DIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "39",
@@ -3277,7 +3277,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc94fe&nome=453227_DIMUNIC-12cn21a124d.pdf",
    "url_variante_am": ""
   },
   "D|2021|A124|460564_DIMUNIC-12cn21a124d.pdf": {
@@ -3287,17 +3287,17 @@
    "comune": "ALBA",
    "data_atto": "26/02/2021",
    "data_pubblicazione": "09/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "460564_DIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "38",
    "provincia": "CN",
    "regione": "Piemonte",
    "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cdcaae&nome=460564_DIMUNIC-12cn21a124d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc9015&nome=460564_DIMUNIC-12cn21a124d.pdf",
    "url_variante_am": ""
   },
   "D|2021|A124|460572_DIMUNIC-12cn21a124d.pdf": {
@@ -3307,17 +3307,17 @@
    "comune": "ALBA",
    "data_atto": "26/02/2021",
    "data_pubblicazione": "09/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "460572_DIMUNIC-12cn21a124d.pdf",
    "note": "",
    "numero_atto": "39",
    "provincia": "CN",
    "regione": "Piemonte",
    "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
-   "url_allegato_at1": "",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cdcb72&nome=460572_DIMUNIC-12cn21a124d-at1.pdf",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cc92cd&nome=460572_DIMUNIC-12cn21a124d.pdf",
    "url_variante_am": ""
   },
   "D|2021|A125|292306_DIMUNIC-01te21a125d.pdf": {
@@ -371887,7 +371887,7 @@
    "comune": "FARA VICENTINO",
    "data_atto": "28/12/2020",
    "data_pubblicazione": "10/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "476442_CIMUNIC-20vi21d496d.pdf",
    "note": "",
    "numero_atto": "45",
@@ -371897,8 +371897,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d61e59&nome=476442_CIMUNIC-20vi21d496d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d61e4f&nome=476442_CIMUNIC-20vi21d496AM.pdf"
   },
   "R|2021|D497|298582_CIMUNIC-02pz21d497d.pdf": {
    "altri_allegati": "",
@@ -400147,7 +400147,7 @@
    "comune": "LUCERA",
    "data_atto": "19/01/2021",
    "data_pubblicazione": "27/08/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "423777_CIMUNIC-13fg21e716d.pdf",
    "note": "",
    "numero_atto": "5",
@@ -400157,8 +400157,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c77de4&nome=423777_CIMUNIC-13fg21e716d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c77dee&nome=423777_CIMUNIC-13fg21e716AM.pdf"
   },
   "R|2021|E716|423785_CIMUNIC-13fg21e716d.pdf": {
    "altri_allegati": "",
