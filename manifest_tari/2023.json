@@ -204427,7 +204427,7 @@
    "comune": "ADRIA",
    "data_atto": "28/04/2023",
    "data_pubblicazione": "28/06/2023",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "338374_CIMUNIC-20ro23a059d.pdf",
    "note": "",
    "numero_atto": "30",
@@ -204437,8 +204437,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080556b6c&nome=338374_CIMUNIC-20ro23a059d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080556d9c&nome=338374_CIMUNIC-20ro23a059AM.pdf"
   },
   "R|2023|A059|341666_CIMUNIC-20ro23a059d.pdf": {
    "altri_allegati": "",
@@ -204467,7 +204467,7 @@
    "comune": "ADRIA",
    "data_atto": "30/01/2023",
    "data_pubblicazione": "17/04/2023",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "341667_CIMUNIC-20ro23a059d.pdf",
    "note": "",
    "numero_atto": "3",
@@ -204477,8 +204477,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055a899&nome=341667_CIMUNIC-20ro23a059d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055a88b&nome=341667_CIMUNIC-20ro23a059AM.pdf"
   },
   "R|2023|A059|342673_CIMUNIC-20ro23a059d.pdf": {
    "altri_allegati": "",
@@ -241320,6 +241320,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055b46c&nome=342422_CIMUNIC-03cs23c717d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308055b47b&nome=342422_CIMUNIC-03cs23c717AM.pdf"
   },
+  "R|2023|C717|476913_CIMUNIC-03cs23c717d.pdf": {
+   "altri_allegati": "",
+   "anno": "2023",
+   "codice_catastale": "C717",
+   "comune": "SANTA MARIA DEL CEDRO",
+   "data_atto": "29/12/2022",
+   "data_pubblicazione": "11/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "476913_CIMUNIC-03cs23c717d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "35",
+   "provincia": "CS",
+   "regione": "Calabria",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d40aff&nome=476913_CIMUNIC-03cs23c717d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d40afe&nome=476913_CIMUNIC-03cs23c717AM.pdf"
+  },
   "R|2023|C718|336154_CIMUNIC-08im23c718d.pdf": {
    "altri_allegati": "",
    "anno": "2023",
@@ -254727,7 +254747,7 @@
    "comune": "FORTE DEI MARMI",
    "data_atto": "16/05/2023",
    "data_pubblicazione": "26/07/2023",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "338777_CIMUNIC-16lu23d730d.pdf",
    "note": "",
    "numero_atto": "22",
@@ -254737,8 +254757,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080557adf&nome=338777_CIMUNIC-16lu23d730d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805578d6&nome=338777_CIMUNIC-16lu23d730AM.pdf"
   },
   "R|2023|D730|341455_CIMUNIC-16lu23d730d.pdf": {
    "altri_allegati": "",
