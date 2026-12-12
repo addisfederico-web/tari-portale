@@ -365527,7 +365527,7 @@
    "comune": "BARBERINO TAVARNELLE",
    "data_atto": "28/09/2020",
    "data_pubblicazione": "20/10/2020",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "270414_CIMUNIC-16fi20m408d.pdf",
    "note": "",
    "numero_atto": "52",
@@ -365537,8 +365537,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805299e4&nome=270414_CIMUNIC-16fi20m408d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805299dc&nome=270414_CIMUNIC-16fi20m408AM.pdf"
   },
   "R|2020|M408|270416_CIMUNIC-16fi20m408d.pdf": {
    "altri_allegati": "",
@@ -365547,7 +365547,7 @@
    "comune": "BARBERINO TAVARNELLE",
    "data_atto": "28/09/2020",
    "data_pubblicazione": "20/10/2020",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "270416_CIMUNIC-16fi20m408d.pdf",
    "note": "",
    "numero_atto": "53",
@@ -365557,8 +365557,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805299dd&nome=270416_CIMUNIC-16fi20m408d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f230805296b6&nome=270416_CIMUNIC-16fi20m408AM.pdf"
   },
   "R|2020|M408|271756_CIMUNIC-16fi20m408d.pdf": {
    "altri_allegati": "",
@@ -365567,7 +365567,7 @@
    "comune": "BARBERINO TAVARNELLE",
    "data_atto": "29/10/2020",
    "data_pubblicazione": "10/12/2020",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "271756_CIMUNIC-16fi20m408d.pdf",
    "note": "",
    "numero_atto": "59",
@@ -365577,8 +365577,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308052a3a2&nome=271756_CIMUNIC-16fi20m408d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080529fe7&nome=271756_CIMUNIC-16fi20m408AM.pdf"
   },
   "R|2020|M408|272580_CIMUNIC-16fi20m408d.pdf": {
    "altri_allegati": "",
@@ -365667,7 +365667,7 @@
    "comune": "BARBERINO TAVARNELLE",
    "data_atto": "22/06/2020",
    "data_pubblicazione": "08/07/2020",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "274557_CIMUNIC-16fi20m408d.pdf",
    "note": "",
    "numero_atto": "27",
@@ -365677,8 +365677,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308052b3f0&nome=274557_CIMUNIC-16fi20m408d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308052b05c&nome=274557_CIMUNIC-16fi20m408AM.pdf"
   },
   "R|2020|M408|277290_CIMUNIC-16fi20m408d.pdf": {
    "altri_allegati": "",
