@@ -502947,7 +502947,7 @@
    "comune": "TORREBELVICINO",
    "data_atto": "29/04/2021",
    "data_pubblicazione": "26/10/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "466407_CIMUNIC-20vi21l248d.pdf",
    "note": "",
    "numero_atto": "22",
@@ -502957,8 +502957,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cea3b2&nome=466407_CIMUNIC-20vi21l248d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cea3b1&nome=466407_CIMUNIC-20vi21l248AM.pdf"
   },
   "R|2021|L248|466417_CIMUNIC-20vi21l248d.pdf": {
    "altri_allegati": "",
@@ -525087,7 +525087,7 @@
    "comune": "ACQUEDOLCI",
    "data_atto": "22/07/2021",
    "data_pubblicazione": "11/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "475907_CIMUNIC-15me21m211d.pdf",
    "note": "",
    "numero_atto": "30",
@@ -525097,8 +525097,8 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
-   "url_variante_am": ""
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d438b8&nome=475907_CIMUNIC-15me21m211d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d438c0&nome=475907_CIMUNIC-15me21m211AM.pdf"
   },
   "R|2021|M212|298834_CIMUNIC-07rm21m212d.pdf": {
    "altri_allegati": "",
