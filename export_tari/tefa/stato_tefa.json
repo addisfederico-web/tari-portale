@@ -1059,5 +1059,9 @@
  "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080a8e440-PR2025104.pdf": {
   "misura_percento": "",
   "modalita_estrazione": "testo"
+ },
+ "https://www.finanze.gov.it/export/sites/finanze/.galleries/Documenti/tributi/0900f23080d7197d-cmna.DELIBERAZIONISINDACALI.2026.0000382.pdf": {
+  "misura_percento": "5",
+  "modalita_estrazione": "testo"
  }
 }
