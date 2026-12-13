@@ -133,15 +133,81 @@ def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
 
 
 def plausibile(r: Dict[str, Any]) -> bool:
-    """Scarta valori fuori scala, segno che la tabella non era di tariffe (es. percentuali, totali)."""
+    """Scarta valori fuori scala, segno che la tabella non era di tariffe (es. percentuali, totali, coefficienti).
+
+    Utenze domestiche: quota fissa tra 0,03 e 3,5 euro/m², quota variabile tra 5 e 1.500 euro l'anno.
+    Una quota fissa uguale al numero di componenti (1, 2, 3...) è la colonna dei componenti letta per errore.
+    """
     fissa, variabile = r.get("quota_fissa"), r.get("quota_variabile")
     fissa = fissa if isinstance(fissa, (int, float)) else None
     variabile = variabile if isinstance(variabile, (int, float)) else None
     if fissa is None and variabile is None:
         return False
     if r["tipo_utenza"].startswith("domestica"):
-        return (fissa is None or 0 < fissa <= 10) and (variabile is None or 0 <= variabile <= 2000)
+        comp = str(r.get("componenti") or "")
+        if fissa is not None and comp.isdigit() and abs(fissa - int(comp)) < 1e-9:
+            return False
+        return (fissa is None or 0.03 <= fissa <= 3.5) and (variabile is None or 5 <= variabile <= 1500)
     return (fissa is None or 0 < fissa <= 50) and (variabile is None or 0 <= variabile <= 50)
+
+
+def coerenti(righe: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Controllo sull'insieme delle tariffe domestiche lette da uno stesso file.
+
+    Per ogni numero di componenti sceglie la lettura che continua la serie crescente (le quote non
+    scendono con più componenti) e la marca con serie_principale = "si": è quella da usare per grafici e
+    confronti. Le altre letture restano con serie_principale = "no" (tariffe ridotte, non residenti, zone).
+    Le righe domestiche di un file vengono scartate solo se non possono essere tariffe: quota fissa fatta
+    di interi in sequenza (1, 2, 3...) oppure quota fissa e variabile che calano entrambe al crescere
+    dei componenti.
+    """
+    per_file: Dict[Any, List[Dict[str, Any]]] = {}
+    for r in righe:
+        r.setdefault("serie_principale", "")
+        if r.get("tipo_utenza") == "domestica" and str(r.get("componenti") or "").isdigit():
+            r["serie_principale"] = "no"
+            per_file.setdefault((r.get("file_fonte"), r.get("modalita_estrazione")), []).append(r)
+    scartate = set()
+
+    def val(r, campo):
+        v = r.get(campo)
+        return v if isinstance(v, (int, float)) else None
+
+    for gruppo in per_file.values():
+        per_comp: Dict[int, List[Dict[str, Any]]] = {}
+        for r in gruppo:
+            per_comp.setdefault(int(r["componenti"]), []).append(r)
+        scelte: List[Dict[str, Any]] = []
+        prec_v, prec_f = None, None
+        for comp in sorted(per_comp):
+            def costo(r):
+                v, f = val(r, "quota_variabile"), val(r, "quota_fissa")
+                pen = 0
+                if v is None:
+                    pen += 1
+                if prec_v is not None and v is not None and v < prec_v * 0.97:
+                    pen += 2
+                if prec_f is not None and f is not None and f < prec_f * 0.97:
+                    pen += 1
+                salto = (v - prec_v) / prec_v if prec_v and v is not None else 0
+                return (pen, abs(salto))
+            scelta = sorted(per_comp[comp], key=costo)[0]
+            scelta["serie_principale"] = "si"
+            scelte.append(scelta)
+            if val(scelta, "quota_variabile") is not None:
+                prec_v = val(scelta, "quota_variabile")
+            if val(scelta, "quota_fissa") is not None:
+                prec_f = val(scelta, "quota_fissa")
+        cali = {}
+        for campo in ("quota_fissa", "quota_variabile"):
+            valori = [val(r, campo) for r in scelte if val(r, campo) is not None]
+            cali[campo] = sum(1 for v1, v2 in zip(valori, valori[1:]) if v2 < v1 * 0.97) if len(valori) >= 3 else 0
+            if len(valori) >= 3 and all(float(v).is_integer() for v in valori) and (
+                    campo == "quota_fissa" or max(valori) < 20):
+                cali[campo] = 99
+        if 99 in cali.values() or (cali["quota_fissa"] >= 2 and cali["quota_variabile"] >= 2):
+            scartate.update(id(r) for r in gruppo)
+    return [r for r in righe if id(r) not in scartate]
 
 
 def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:

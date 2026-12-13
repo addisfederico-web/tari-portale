@@ -13,13 +13,29 @@ Formato di tutti i CSV: UTF-8, separatore `;`.
   - `quota_fissa` in euro al m² (`unita_quota_fissa = euro_mq`); `quota_variabile` in euro l'anno per le utenze domestiche (`euro_anno`) e in euro al m² per le non domestiche (`euro_mq`).
   - I numeri usano il punto (`0.2726`); le colonne `_raw` hanno il valore come scritto nella delibera (`0,2726`).
   - `modalita_estrazione`: `tabella` (tabella del PDF), `testo` (righe di testo) o `ocr` (scansione), in ordine di affidabilità.
-- `riepilogo_tariffe_tari_<anno>.csv`: una riga per delibera TARI elaborata, con link, esito e numero di tariffe trovate. `stato_estrazione`: `ok` (tariffe lette), `conferma_anno_precedente` (la delibera conferma tariffe già approvate: sono quelle dell'anno in `anno_tariffe_confermate`), `nessuna_tariffa_riconosciuta`. `versione_lettore`: versione del lettore che l'ha elaborata; quando il lettore migliora, le delibere lette con una versione precedente vengono rilette in automatico. Un comune può avere più delibere TARI nello stesso anno (tariffe, scadenze, agevolazioni): solo alcune contengono le tariffe.
+  - Vengono scartati i valori fuori scala (domestiche: quota fissa 0,03-3,5 €/m², quota variabile 5-1500 €/anno) e le serie lette da colonne sbagliate (numeri progressivi, numero di componenti, valori tutti interi). `serie_principale` = `si` indica, per ogni numero di componenti, la tariffa che continua la serie crescente 1→6 componenti: è quella da usare; le altre (`no`) sono letture alternative o tariffe di casi particolari.
+- `riepilogo_tariffe_tari_<anno>.csv`: una riga per delibera TARI elaborata, con link, esito e numero di tariffe trovate. `stato_estrazione`:
+  - `ok`: tariffe lette;
+  - `conferma_anno_precedente`: la delibera conferma tariffe già approvate (sono quelle dell'anno in `anno_tariffe_confermate`);
+  - `tariffe_inapplicabili`: il MEF segnala che la delibera è arrivata oltre il termine; valgono le tariffe dell'anno precedente (`anno_tariffe_confermate`);
+  - `tariffa_corrispettiva`: TARI puntuale applicata e riscossa dal gestore, le tariffe non sono nella delibera comunale;
+  - `nessuna_tariffa_riconosciuta`: il lettore non ha trovato tariffe.
+
+  `nota_mef`: la nota che il MEF associa all'atto (es. "TARIFFE INAPPLICABILI PER L'ANNO 2026", "TARIFFA CORRISPETTIVA"). `versione_lettore`: versione del lettore che l'ha elaborata; quando il lettore migliora, le delibere lette con una versione precedente vengono rilette in automatico. Un comune può avere più delibere TARI nello stesso anno (tariffe, scadenze, agevolazioni): solo alcune contengono le tariffe.
+
+## Serie storica (`export_tari/serie/tari_domestiche_comuni.csv`)
+
+Per i grafici: una riga per comune, anno e numero di componenti (1-6) con le tariffe domestiche valide in quell'anno (`quota_fissa`, `quota_variabile`, `spesa_annua_80mq` = quota fissa × 80 m² + quota variabile, senza TEFA e riduzioni) e la loro `origine`: `delibera`, `conferma`, `inapplicabili` (vale l'anno prima), `ultimo_anno_disponibile` (nessuna delibera utile: ultime tariffe note, al massimo di 3 anni prima) o `corrispettiva` (tariffe del gestore, assenti). `anno_tariffe` è l'anno da cui vengono le tariffe. Si rigenera a ogni aggiornamento (`serie_tari.py`).
+
+## Diagnosi
+
+`diagnosi_tari.py` (workflow `Diagnosi delibere TARI senza tariffe`, a mano) scarica un campione di delibere senza tariffe lette e registra in `diagnosi/` il motivo probabile: pagine oltre i limiti del lettore, scansioni, tabelle o testo in un formato non riconosciuto.
 
 `indici_tari_csv/` contiene gli indici scaricati dal MEF; `manifest_tari/<anno>.json` tiene traccia degli atti già risolti (un file per anno).
 
 ## Aggiornamento (automatico)
 
-Il workflow `Aggiorna TARI e altri tributi` gira ogni giorno da solo, controlla gli indici di tutti gli anni dal 2014 all'anno prossimo, aggiunge solo gli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate. I PDF vengono scaricati, letti e subito eliminati: nella repo restano solo i CSV. Al massimo 300 minuti al giorno se la repo è pubblica, 50 se è privata (lo rileva da solo).
+Il workflow `Aggiorna TARI e altri tributi` gira ogni giorno da solo. Lo storico dal 2014 è già scaricato, quindi controlla gli indici solo dell'anno in corso e del prossimo (nel 2026: 2026 e 2027; dal 2027: 2027 e 2028), aggiunge gli atti nuovi e ne legge le tariffe. Gli anni passati vengono ripresi solo per rileggere le delibere elaborate con una versione precedente del lettore, così anche lo storico usato per i grafici resta allineato. Per ricontrollare gli indici di tutti gli anni: Run workflow con "storico completo". I PDF vengono scaricati, letti e subito eliminati: nella repo restano solo i CSV. Al massimo 300 minuti al giorno se la repo è pubblica, 50 se è privata (lo rileva da solo).
 
 ## TEFA (addizionale provinciale sulla TARI)
 

@@ -1,7 +1,10 @@
 name: Aggiorna TARI e altri tributi
 
-# Controlla gli indici MEF (nuova_at) di tutti gli anni, dal 2014 all'anno prossimo: aggiunge ai CSV
-# i link degli atti nuovi e legge le tariffe delle delibere TARI non ancora elaborate.
+# Lo storico (dal 2014) è completo: ogni giorno si controllano gli indici MEF (nuova_at) solo dell'anno in
+# corso e del prossimo (nel 2026: 2026 e 2027), aggiungendo i link degli atti nuovi e leggendo le tariffe.
+# Gli anni passati entrano in automatico solo se hanno delibere lette con una versione precedente del
+# lettore (VERSIONE_LETTORE in estrai_tariffe_tari.py): vengono rilette, senza ricontrollare gli indici.
+# Per ricontrollare anche gli indici di tutti gli anni: Run workflow con "storico completo".
 # Ogni anno gira in un job a parte, tutti in parallelo: ogni anno ha i suoi file (CSV e manifest),
 # quindi i job non si pestano i piedi. Atti e delibere già fatti non vengono rifatti.
 # Repo pubblica: un run ogni 6 ore finché lo storico non è completo (minuti illimitati).
@@ -10,6 +13,11 @@ on:
   schedule:
     - cron: "43 3,9,15,21 * * *"
   workflow_dispatch:
+    inputs:
+      storico:
+        description: "Ricontrolla gli indici MEF di tutti gli anni dal 2014"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +40,9 @@ jobs:
       anni: ${{ steps.anni.outputs.anni }}
       minuti: ${{ steps.anni.outputs.minuti }}
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
       - id: anni
         env:
           GH_TOKEN: ${{ github.token }}
@@ -47,7 +58,22 @@ jobs:
               exit 0
             fi
           fi
-          echo "anni=$(seq $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+          ANNO_ORA=$(date +%Y)
+          if [ "${{ github.event.inputs.storico }}" = "true" ]; then
+            ANNI="$(seq $(( ANNO_ORA + 1 )) -1 "$ANNO_MINIMO")"
+          else
+            # anno in corso e prossimo, più gli anni con delibere da rileggere con il lettore aggiornato
+            VERSIONE=$(grep -oP 'VERSIONE_LETTORE = "\K[^"]+' estrai_tariffe_tari.py)
+            DA_RILEGGERE=$(for f in export_tari/2*/riepilogo_tariffe_tari_*.csv; do
+              [ -f "$f" ] || continue
+              if awk -F';' -v v="$VERSIONE" '{sub(/\r$/,"")} NR==1{for(i=1;i<=NF;i++) if($i=="versione_lettore") c=i; next} c && $c!=v {found=1; exit} END{exit !found}' "$f"; then
+                basename "$(dirname "$f")"
+              fi
+            done)
+            ANNI="$(printf '%s\n%s\n%s\n' "$(( ANNO_ORA + 1 ))" "$ANNO_ORA" "$DA_RILEGGERE" | sort -ru)"
+          fi
+          echo "Anni: $(echo $ANNI)"
+          echo "anni=$(echo "$ANNI" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
 
   anno:
     needs: anni
@@ -108,9 +134,12 @@ jobs:
             return 1
           }
 
-          export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
-          python scraper_tari.py
-          salva "Aggiorna link TARI e altri tributi $ANNO" || true
+          # Indici MEF solo per l'anno in corso e il prossimo (o per tutti, se richiesto lo storico completo)
+          if [ "$ANNO" -ge "$(date +%Y)" ] || [ "${{ github.event.inputs.storico }}" = "true" ]; then
+            export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
+            python scraper_tari.py
+            salva "Aggiorna link TARI e altri tributi $ANNO" || true
+          fi
 
           BLOCCO=0
           while [ "$SECONDS" -lt "$FINE" ]; do
@@ -134,3 +163,34 @@ jobs:
               sleep $(( RANDOM % 20 + 5 ))
             done
           fi
+
+  serie:
+    # Serie storica per comune e anno (grafici), rigenerata dopo ogni aggiornamento delle tariffe
+    needs: anno
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Genera la serie TARI
+        run: |
+          git pull -q origin main
+          python serie_tari.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add export_tari/serie
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Aggiorna serie storica TARI"
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase -X theirs origin main && git push -q origin main && exit 0
+            sleep $(( RANDOM % 20 + 5 ))
+          done
+          exit 1

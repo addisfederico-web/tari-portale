@@ -33,16 +33,16 @@ COLONNE_TARIFFE = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
     "url_delibera", "file_fonte", "tipo_utenza", "componenti", "categoria_codice", "descrizione",
     "quota_fissa", "quota_fissa_raw", "unita_quota_fissa", "quota_variabile", "quota_variabile_raw",
-    "unita_quota_variabile", "tariffa_totale", "modalita_estrazione",
+    "unita_quota_variabile", "tariffa_totale", "modalita_estrazione", "serie_principale",
 ]
 # Versione del lettore delle tariffe (tariffe_tari.py + questo file). Va aumentata quando la lettura
 # migliora: le delibere lette con una versione precedente vengono rielaborate dai run successivi.
-VERSIONE_LETTORE = "2"
+VERSIONE_LETTORE = "3"
 
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
     "nome_file_principale", "url_delibera", "url_allegati", "stato_estrazione", "metodo", "tariffe_trovate",
-    "anno_tariffe_confermate", "versione_lettore",
+    "anno_tariffe_confermate", "nota_mef", "versione_lettore",
 ]
 
 
@@ -221,6 +221,8 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
                     voci_da_tabella.add((r["tipo_utenza"], voce))
                 tariffe.append({**r, "file_fonte": url, "modalita_estrazione": metodo})
                 metodi.append(metodo)
+        tariffe = tt.coerenti(tariffe)
+        metodi = [t["modalita_estrazione"] for t in tariffe]
         metodo = "+".join(sorted(set(metodi))) or "+".join(sorted({m for _, _, m in letture}))
         anno_confermato = "" if tariffe else anno_tariffe_confermate("\n".join(testi), atto["anno"])
         if time.time() - t0 > 60:
@@ -229,6 +231,31 @@ def _elabora_delibera(atto: Dict[str, Any]) -> Dict[str, Any] | None:
         return {"atto": atto, "tariffe": tariffe, "metodo": metodo, "anno_confermato": anno_confermato}
     finally:
         shutil.rmtree(cartella, ignore_errors=True)
+
+
+def stato_delibera(atto: Dict[str, Any], esito: Dict[str, Any]) -> tuple[str, str]:
+    """Stato della delibera e anno delle tariffe valide, tenendo conto della nota del MEF.
+
+    - tariffa_corrispettiva: TARI puntuale fissata e riscossa dal gestore, le tariffe non sono nella delibera
+    - tariffe_inapplicabili: delibera approvata oltre il termine di legge, valgono le tariffe dell'anno prima
+      (se le tariffe sono state lette restano nel file, ma lo stato dice che non valgono per l'anno)
+    - conferma_anno_precedente: la delibera conferma tariffe già approvate (anno in anno_tariffe_confermate)
+    """
+    nota = (atto.get("note") or "").upper()
+    anno_prec = str(int(atto["anno"]) - 1)
+    if esito["metodo"] == "tempo_scaduto":
+        return "tempo_scaduto", ""
+    if "INAPPLICABIL" in nota:
+        return "tariffe_inapplicabili", anno_prec
+    if esito["tariffe"]:
+        return "ok", ""
+    if "CORRISPETTIVA" in nota:
+        return "tariffa_corrispettiva", ""
+    if esito["anno_confermato"]:
+        return "conferma_anno_precedente", esito["anno_confermato"]
+    if nota.startswith("CONFERMA"):
+        return "conferma_anno_precedente", anno_prec
+    return "nessuna_tariffa_riconosciuta", ""
 
 
 def _leggi_csv(path: str) -> List[Dict[str, str]]:
@@ -307,16 +334,17 @@ def main() -> None:
                         "unita_quota_variabile": "euro_anno" if domestica else "euro_mq",
                         "tariffa_totale": _numero_csv(r["tariffa_totale"]),
                         "modalita_estrazione": r["modalita_estrazione"],
+                        "serie_principale": r.get("serie_principale", ""),
                     })
                 allegati = [a.get(f"url_allegato_at{i}", "") for i in range(1, 4)] + (a.get("altri_allegati") or "").split()
+                stato, anno_conf = stato_delibera(a, esito)
                 riepilogo[a["nome_file_principale"]] = {
                     **base, "nome_file_principale": a["nome_file_principale"], "url_delibera": a["url_documento"],
                     "url_allegati": " ".join(u for u in allegati if u),
-                    "stato_estrazione": "ok" if esito["tariffe"] else "tempo_scaduto" if esito["metodo"] == "tempo_scaduto" else (
-                        "conferma_anno_precedente" if esito["anno_confermato"] else "nessuna_tariffa_riconosciuta"
-                    ),
+                    "stato_estrazione": stato,
                     "metodo": esito["metodo"], "tariffe_trovate": len(esito["tariffe"]),
-                    "anno_tariffe_confermate": esito["anno_confermato"],
+                    "anno_tariffe_confermate": anno_conf,
+                    "nota_mef": (a.get("note") or "").strip(),
                     # una delibera andata oltre il tempo massimo viene ripresa dopo quelle mai lette
                     "versione_lettore": "" if esito["metodo"] == "tempo_scaduto" else VERSIONE_LETTORE,
                 }

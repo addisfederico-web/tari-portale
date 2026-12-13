@@ -1,0 +1,55 @@
+name: Diagnosi delibere TARI senza tariffe
+
+# Scarica un campione di delibere in cui il lettore non trova tariffe e registra perché (pagine, scansioni,
+# limiti del lettore, tabelle). Parte quando cambia lo script, oppure a mano scegliendo anno e campione.
+on:
+  push:
+    branches: [main]
+    paths:
+      - diagnosi_tari.py
+      - .github/workflows/diagnosi_tari.yml
+  workflow_dispatch:
+    inputs:
+      anno:
+        description: "Anno (vuoto = anno in corso)"
+        required: false
+      campione:
+        description: "Numero di delibere"
+        required: false
+        default: "80"
+
+permissions:
+  contents: write
+
+jobs:
+  diagnosi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ANNO: ${{ github.event.inputs.anno }}
+      CAMPIONE: ${{ github.event.inputs.campione || '80' }}
+      OMP_THREAD_LIMIT: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Dipendenze
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
+          pip install -r requirements.txt
+      - name: Diagnosi
+        run: python diagnosi_tari.py
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add diagnosi
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Diagnosi TARI"
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase -X theirs origin main && git push -q origin main && exit 0
+            sleep $(( RANDOM % 20 + 5 ))
+          done
+          exit 1
