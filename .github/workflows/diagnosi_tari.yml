@@ -1,12 +1,15 @@
 name: Diagnosi delibere TARI senza tariffe
 
 # Scarica un campione di delibere in cui il lettore non trova tariffe e registra perché (pagine, scansioni,
-# limiti del lettore, tabelle). Parte quando cambia lo script, oppure a mano scegliendo anno e campione.
+# limiti del lettore, tabelle), poi rilegge un campione di delibere già lette per verificare che il lettore
+# aggiornato non peggiori. Parte quando cambiano gli script o il lettore, oppure a mano.
 on:
   push:
     branches: [main]
     paths:
       - diagnosi_tari.py
+      - confronto_lettore.py
+      - tariffe_tari.py
       - .github/workflows/diagnosi_tari.yml
   workflow_dispatch:
     inputs:
@@ -45,6 +48,8 @@ jobs:
           pip install -r requirements.txt
       - name: Diagnosi
         run: python diagnosi_tari.py
+      - name: Confronto con le delibere già lette
+        run: python confronto_lettore.py
       - name: Salva
         run: |
           git config user.name "github-actions[bot]"

@@ -13,19 +13,26 @@ _RE_NUMERO = re.compile(r"^-?\d{1,3}(?:[.\s]\d{3})*(?:,\d+)?$|^-?\d+(?:[.,]\d+)?
 
 # Colonne da non confondere con le tariffe
 _ESCLUSI_COLONNA = re.compile(
-    r"coeff|\bk[abcd]\b|\bqu[fv]\b|\bqapf\b|\bcu\b|media|persona|superf|\bmq\b(?!\.)|numero|n\.\s*ut|"
+    r"coeff|\bqu[fv]\b|\bqapf\b|\bcu\b|media|persona|superf|(?<!/)(?<!/\s)\bmq\b(?!\.)|numero|n\.\s*ut|"
     r"famiglie\b(?!.*tariff)|%|kg|costi|ctu|ctn|lord",
     flags=re.IGNORECASE,
 )
-_FISSA = re.compile(r"fiss|\btf\b|p\.\s*f", flags=re.IGNORECASE)
-_VARIABILE = re.compile(r"variab|\btv\b|p\.\s*v", flags=re.IGNORECASE)
+# Ka/Kb/Kc/Kd: colonna dei coefficienti, salvo intestazioni come "QUOTA FISSA Ka Euro/m2" (quota calcolata con Ka)
+_COEFFICIENTE = re.compile(r"\bk[abcd]\b", flags=re.IGNORECASE)
+_QUOTA_O_TARIFFA = re.compile(r"quota|tariff|euro|€", flags=re.IGNORECASE)
+# colonna del numero di componenti ("N. Componenti", "numero componenti nucleo familiare", "Nucleo familiare")
+_COLONNA_COMPONENTI = re.compile(r"component|occupant|nucleo", flags=re.IGNORECASE)
+_CELLA_COMPONENTI = re.compile(r"^(>\s*=?\s*)?([1-9])\s*(?:$|o\s+pi|ed?\s+oltre|\+|o\s+superior|e\s+pi|component|occupant|person|resident)",
+                               flags=re.IGNORECASE)
+_FISSA = re.compile(r"fiss|\bfis\.|\btf\b|\bqf\b|p\.\s*f", flags=re.IGNORECASE)
+_VARIABILE = re.compile(r"variab|\bvar\.|\btv\b|\bqv\b|p\.\s*v", flags=re.IGNORECASE)
 _TOTALE = re.compile(r"totale|complessiv", flags=re.IGNORECASE)
 _TARIFFA_GENERICA = re.compile(r"tariff|€|euro", flags=re.IGNORECASE)
 
 _NUMERI_IN_LETTERE = {"un": "1", "uno": "1", "una": "1", "due": "2", "tre": "3", "quattro": "4", "cinque": "5", "sei": "6", "sette": "7"}
 _RE_COMPONENTI = re.compile(
-    r"(\d|un|uno|una|due|tre|quattro|cinque|sei|sette)\s*(?:o\s+pi[uù]'?\s*|e\s+oltre\s+|\+\s*|o\s+superiore\s+)?(?:componenti|componente|occupanti|occupante|persone|persona)\b"
-    r"|famiglie\s+di\s+(\d)|nucle[oi]\s+(?:familiar[ei]\s+)?(?:di\s+|con\s+)?(\d)",
+    r"(\d|un|uno|una|due|tre|quattro|cinque|sei|sette)\s*(?:o\s+pi[uù]'?\s*|e\s+oltre\s+|o\s*\+\s*|\+\s*|o\s+superiore\s+)?(?:componenti|componente|occupanti|occupante|persone|persona|residenti|residente)\b"
+    r"|famiglie\s+di\s+(\d)|nucle[oi]\s+(?:familiar[ei]\s+)?(?:di\s+|con\s+)?(\d)|abitazione\s+(\d)\s*$",
     flags=re.IGNORECASE,
 )
 _RE_DOMESTICA = re.compile(r"domestic|component|occupant|famigli|nucle|abitazion", flags=re.IGNORECASE)
@@ -85,10 +92,43 @@ def _intestazioni(righe: List[List[str]]) -> tuple[List[str], int]:
 
 
 def _colonna(etichette: List[str], pattern: re.Pattern) -> Optional[int]:
-    for i, e in enumerate(etichette):
-        if pattern.search(e) and not _ESCLUSI_COLONNA.search(e):
-            return i
-    return None
+    """Prima colonna che corrisponde; se le colonne riportano anni diversi (es. "QUOTA FISSA 2025" e
+    "QUOTA FISSA 2026"), quella dell'anno più recente."""
+    trovate = [
+        i for i, e in enumerate(etichette)
+        if pattern.search(e) and not _ESCLUSI_COLONNA.search(e)
+        and not (_COEFFICIENTE.search(e) and not _QUOTA_O_TARIFFA.search(e))
+    ]
+    if not trovate:
+        return None
+    anni = {i: max(map(int, re.findall(r"\b(20\d\d)\b", etichette[i])), default=0) for i in trovate}
+    return max(trovate, key=lambda i: (anni[i], -i)) if any(anni.values()) else trovate[0]
+
+
+def _esplodi_celle(righe: List[List[Any]]) -> List[List[Any]]:
+    """Celle con più valori uno sotto l'altro (tutta la colonna in una cella, separata da a capo):
+    se la riga ha almeno due celle con lo stesso numero (>1) di valori, diventa una riga per valore."""
+    risultato = []
+    for riga in righe:
+        parti = []
+        for c in riga:
+            linee = [l.strip() for l in str(c or "").split("\n") if l.strip()]
+            # "€" su una riga e l'importo sulla successiva
+            unite: List[str] = []
+            for l in linee:
+                if unite and unite[-1] in ("€", "-€", "€ -"):
+                    unite[-1] = f"{unite[-1]} {l}"
+                else:
+                    unite.append(l)
+            parti.append(unite)
+        lunghezze = [len(p) for p in parti if len(p) > 1]
+        if len(lunghezze) >= 2 and len(set(lunghezze)) == 1:
+            n = lunghezze[0]
+            for k in range(n):
+                risultato.append([p[k] if len(p) == n else (p[0] if k == 0 and p else "") for p in parti])
+        else:
+            risultato.append(riga)
+    return risultato
 
 
 def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
@@ -104,7 +144,7 @@ def _classifica_riga(etichetta: str, contesto: str) -> Dict[str, Any]:
         info["tipo_utenza"] = "domestica"
         return info
     if m or (_RE_DOMESTICA.search(testo) and not _RE_NON_DOMESTICA.search(testo)):
-        if re.search(r"accessori|pertinenz|box|cantin", testo, flags=re.IGNORECASE):
+        if re.search(r"accessori|pertinenz|\bpert\.|box|cantin", testo, flags=re.IGNORECASE):
             info["tipo_utenza"] = "domestica_pertinenza"
         elif m and re.search(r"compostagg|\baire\b|riduz|agevol|esenz|ridott", testo, flags=re.IGNORECASE):
             info["tipo_utenza"] = "domestica_agevolata"
@@ -211,6 +251,7 @@ def coerenti(righe: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
 
 
 def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
+    righe_grezze = _esplodi_celle([r for r in righe_grezze if r])
     righe = [[_pulisci(c) for c in r] for r in righe_grezze if r and any(_pulisci(c) for c in r)]
     if len(righe) < 2:
         return []
@@ -227,11 +268,47 @@ def tariffe_da_tabella(righe_grezze: List[List[Any]]) -> List[Dict[str, Any]]:
 
     # Formato con quota fissa e variabile in colonne distinte
     if c_fissa is not None and c_var is not None and c_fissa != c_var:
+        candidati_comp = [i for i, e in enumerate(etichette)
+                          if _COLONNA_COMPONENTI.search(e) and i not in (c_fissa, c_var, c_tot)]
+        c_comp = max(
+            candidati_comp,
+            key=lambda i: sum(1 for r in righe[inizio:] if i < len(r) and _CELLA_COMPONENTI.match(r[i])),
+            default=None,
+        )
+        c_cod = next((i for i, e in enumerate(etichette)
+                      if re.search(r"(?:^|\s)(?:cat\.?|cod\.?|categoria|n\.?)$", e, flags=re.IGNORECASE)
+                      and i not in (c_fissa, c_var, c_tot)
+                      and sum(1 for r in righe[inizio:] if i < len(r) and re.fullmatch(r"\d{1,3}[a-z]?", r[i]))
+                      >= max(2, (len(righe) - inizio) // 2)), None)
         for riga in righe[inizio:]:
-            codice = riga[0] if riga and re.fullmatch(r"(?:T0?)?\d{1,3}[a-z]?(?:\s*o\s+pi[uù].*)?", riga[0], flags=re.IGNORECASE) else ""
+            m_comp = _CELLA_COMPONENTI.match(riga[c_comp]) if c_comp is not None and c_comp < len(riga) else None
+            if m_comp:
+                # "> 5" = 6 o più, ">= 6" = 6 o più
+                n_comp = int(m_comp.group(2)) + (1 if m_comp.group(1) and "=" not in m_comp.group(1) else 0)
+                # "Tipo 1 | Cat. 1 | Componenti 1": il numero di componenti è nella sua colonna
+                fissa = numero(riga[c_fissa]) if c_fissa < len(riga) else None
+                variabile = numero(riga[c_var]) if c_var < len(riga) else None
+                if fissa is None and variabile is None:
+                    continue
+                altri = " ".join(c for i, c in enumerate(riga) if c and i != c_comp and numero(c) is None)
+                info = _classifica_riga(f"{n_comp} componenti {altri}".strip(), "domestica")
+                if not info["tipo_utenza"]:
+                    continue
+                risultati.append({
+                    **info,
+                    "descrizione": f"{n_comp} componenti {altri}".strip(),
+                    "quota_fissa": fissa if fissa is not None else "",
+                    "quota_fissa_raw": _raw(riga[c_fissa]) if c_fissa < len(riga) else "",
+                    "quota_variabile": variabile if variabile is not None else "",
+                    "quota_variabile_raw": _raw(riga[c_var]) if c_var < len(riga) else "",
+                    "tariffa_totale": (numero(riga[c_tot]) or "") if c_tot is not None and c_tot < len(riga) else "",
+                })
+                continue
+            col_codice = c_cod if c_cod is not None and c_cod < len(riga) else 0
+            codice = riga[col_codice] if riga and re.fullmatch(r"(?:T0?)?\d{1,3}[a-z]?(?:\s*o\s+pi[uù].*)?", riga[col_codice], flags=re.IGNORECASE) else ""
             testi = [
                 c for i, c in enumerate(riga)
-                if c and numero(c) is None and i not in (c_fissa, c_var, c_tot) and not (codice and i == 0)
+                if c and numero(c) is None and i not in (c_fissa, c_var, c_tot) and not (codice and i == col_codice)
             ]
             # nelle descrizioni restano a volte importi di altre colonne ("€ 4 .580,59", "3,94 6,72 3%"): si tolgono
             testi = [t for t in (re.sub(r"€\s*[\d .,]+", "", c).strip(" -") for c in testi) if len(re.findall(r"[A-Za-zÀ-ÿ]", t)) >= 3]
