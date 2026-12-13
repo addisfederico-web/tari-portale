@@ -69,6 +69,25 @@ def analizza(path):
     return info
 
 
+def campione_pagine(path, pagine, dest):
+    """Salva tabelle e testo delle pagine con le tariffe, per vedere com'è fatto il formato non letto."""
+    import pdfplumber
+
+    righe = []
+    with pdfplumber.open(path) as pdf:
+        for n in pagine[:3]:
+            pg = pdf.pages[n - 1]
+            righe.append(f"===== pagina {n}: testo =====")
+            righe.append((pg.extract_text() or "")[:3000])
+            for k, tab in enumerate(pg.extract_tables()):
+                righe.append(f"----- pagina {n}, tabella {k + 1} ({len(tab)} righe) -----")
+                for r in tab[:25]:
+                    righe.append(" | ".join("" if c is None else str(c).replace("\n", "⏎") for c in r))
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    with open(dest, "w", encoding="utf-8") as f:
+        f.write("\n".join(righe))
+
+
 def causa(info, lette):
     oltre_tab = [p for p in info["chiave"] if p > et.MAX_PAGINE_TABELLE]
     scans_oltre = info["scansionate"][et.MAX_PAGINE_OCR:]
@@ -131,6 +150,13 @@ def main():
                     except Exception:
                         pass
                 chiave = info["chiave"]
+                if chiave and not lette and sum(1 for p in chiave if p <= et.MAX_PAGINE_TABELLE):
+                    try:
+                        nome = f"{r['comune']}_{riga['file']}".replace("/", "_").replace(" ", "_")
+                        campione_pagine(dest, [p for p in chiave if p <= et.MAX_PAGINE_TABELLE],
+                                        os.path.join(OUT_DIR, f"pagine_{ANNO}", nome + ".txt"))
+                    except Exception:
+                        pass
                 righe.append({
                     **riga,
                     "pagine": info["pagine"],
@@ -172,7 +198,8 @@ def main():
                 "| causa probabile (per delibera) | delibere |\n|---|---|\n")
         for c, n in conteggio.most_common():
             f.write(f"| {c} | {n} |\n")
-        f.write(f"\nDettaglio per file in `diagnosi_{ANNO}.csv`.\n")
+        f.write(f"\nDettaglio per file in `diagnosi_{ANNO}.csv`; tabelle e testo delle pagine con le tariffe non "
+                f"lette in `pagine_{ANNO}/`.\n")
     print(conteggio)
 
 
