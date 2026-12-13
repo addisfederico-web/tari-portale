@@ -36,3 +36,13 @@ Dettaglio in `confronto_2026.csv`.
 | meno_tariffe | 2 |
 
 Dettaglio in `confronto_2026.csv`.
+
+## Confronto del lettore 5 su 60 delibere già lette
+
+| esito | delibere |
+|---|---|
+| uguale | 49 |
+| piu_tariffe | 9 |
+| meno_tariffe | 2 |
+
+Dettaglio in `confronto_2026.csv`.
