@@ -1,0 +1,48 @@
+===== pagina 1: testo =====
+Comune di LOMAGNA
+UTENZE NON DOMESTICHE
+QUOTA
+QUOTA FISSA VARIABILE TARIFFA TOTALE
+Categoria
+Kc Kd Euro/m2 Euro/m2 Euro/m2
+CategoriSaottocat. Coef Nord Coef Nord Quv*Kd QF+QV
+1 Musei, biblioteche, scuole, associazioni, luoghi di culto MIN 0,40 MIN 3,28 0,457100 0,602000 1,059100
+2 Cinematografi e teatri max 0,43 max 3,50 0,491400 0,642300 1,133700
+3 Autorimesse e magazzini senza alcuna vendita diretta max 0,60 max 4,90 0,685600 0,899300 1,584900
+3 bisAUTORIMESSE E MAGAZZINI SENZA VENDITA DIRETTA,
+"ISOLATI" MIN 0,27 MIN 2,11 0,306200 0,387300 0,693500
+4 Campeggi, distributori carburanti, impianti sportivi max 0,88 max 7,21 1,005600 1,323200 2,328800
+5 Stabilimenti balneari max 0,64 max 5,22 0,731300 0,958000 1,689300
+6 Esposizioni, autosaloni max 0,51 max 4,22 0,582800 0,774500 1,357300
+7 Alberghi con ristorante max 1,64 max 13,45 1,874100 2,468400 4,342500
+7 bisBED & BREAKFAST - AGRITURISMO MIN 0,61 MIN 4,94 0,696200 0,906700 1,602900
+8 Alberghi senza ristorante max 1,08 max 8,88 1,234100 1,629700 2,863800
+9 Case di cura e riposo max 1,25 max 10,22 1,428300 1,875700 3,304000
+10 Ospedali max 1,29 max 10,55 1,474100 1,936200 3,410300
+11 Uffici, agenzie (ART. 58/QUINQUIES L. 157/2019) max 1,52 max 12,45 1,736900 2,284900 4,021800
+12 Banche ed istituti di credito e STUDI PROFESSIONALI (ART. 58
+QUINQUIES L. 157/2019) max 0,61 max 5,03 0,697100 0,923100 1,620200
+13 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri
+beni durevoli max 1,41 max 11,55 1,611200 2,119700 3,730900
+14 Edicola, farmacia, tabaccaio, plurilicenze max 1,80 max 14,78 2,056900 2,712500 4,769400
+15 Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e
+ombrelli, antiquariato max 0,83 max 6,81 0,948500 1,249800 2,198300
+16 Banchi di mercato beni durevoli max 1,78 max 14,58 2,034000 2,675800 4,709800
+17 Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista max 1,48 max 12,12 1,691100 2,224400 3,915500
+18 Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista
+max 1,03 max 8,48 1,177000 1,556300 2,733300
+19 Carrozzeria, autofficina, elettrauto max 1,41 max 11,55 1,611200 2,119700 3,730900
+20 Attività industriali con capannoni di produzione max 0,92 max 7,53 1,051200 1,382000 2,433200
+21 Attività artigianali di produzione beni specifici max 1,09 max 8,91 1,245600 1,635200 2,880800
+22 Ristoranti, trattorie, osterie, pizzerie, pub MIN 5,57 MIN 45,67 6,364800 8,381700 14,746500
+23 Mense, birrerie, amburgherie max 7,63 max 62,55 8,718800 11,479600 20,198400
+24 Bar, caffè, pasticceria MIN 3,96 MIN 32,44 4,525100 5,953600 10,478700
+24 bisBAR, CAFFE' DI CIRCOLI PRIVATI MIN 1,99 MIN 16,23 2,271100 2,977900 5,249000
+25 Supermercato, pane e pasta, macelleria, salumi e formaggi, generi
+alimentari max 2,76 max 22,67 3,153800 4,160600 7,314400
+26 Plurilicenze alimentari e/o miste max 2,61 max 21,40 2,982400 3,927500 6,909900
+27 Ortofrutta, pescherie, fiori e piante, pizza al taglio MIN 7,17 MIN 58,76 8,193100 10,784100 18
+----- pagina 1, tabella 1 (3 righe) -----
+UTENZE NON DOMESTICHE
+QUOTA⏎QUOTA FISSA VARIABILE TARIFFA TOTALE⏎Categoria⏎Kc Kd Euro/m2 Euro/m2 Euro/m2⏎CategoriSaottocat. Coef Nord Coef Nord Quv*Kd QF+QV
+1 Musei, biblioteche, scuole, associazioni, luoghi di culto MIN 0,40 MIN 3,28 0,457100 0,602000 1,059100⏎2 Cinematografi e teatri max 0,43 max 3,50 0,491400 0,642300 1,133700⏎3 Autorimesse e magazzini senza alcuna vendita diretta max 0,60 max 4,90 0,685600 0,899300 1,584900⏎3 bisAUTORIMESSE E MAGAZZINI SENZA VENDITA DIRETTA,⏎"ISOLATI" MIN 0,27 MIN 2,11 0,306200 0,387300 0,693500⏎4 Campeggi, distributori carburanti, impianti sportivi max 0,88 max 7,21 1,005600 1,323200 2,328800⏎5 Stabilimenti balneari max 0,64 max 5,22 0,731300 0,958000 1,689300⏎6 Esposizioni, autosaloni max 0,51 max 4,22 0,582800 0,774500 1,357300⏎7 Alberghi con ristorante max 1,64 max 13,45 1,874100 2,468400 4,342500⏎7 bisBED & BREAKFAST - AGRITURISMO MIN 0,61 MIN 4,94 0,696200 0,906700 1,602900⏎8 Alberghi senza ristorante max 1,08 max 8,88 1,234100 1,629700 2,863800⏎9 Case di cura e riposo max 1,25 max 10,22 1,428300 1,875700 3,304000⏎10 Ospedali max 1,29 max 10,55 1,474100 1,936200 3,410300⏎11 Uffici, agenzie (ART. 58/QUINQUIES L. 157/2019) max 1,52 max 12,45 1,736900 2,284900 4,021800⏎12 Banche ed istituti di credito e STUDI PROFESSIONALI (ART. 58⏎QUINQUIES L. 157/2019) max 0,61 max 5,03 0,697100 0,923100 1,620200⏎13 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri⏎beni durevoli max 1,41 max 11,55 1,611200 2,119700 3,730900⏎14 Edicola, farmacia, tabaccaio, plurilicenze max 1,80 max 14,78 2,056900 2,712500 4,769400⏎15 Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e⏎ombrelli, antiquariato max 0,83 max 6,81 0,948500 1,249800 2,198300⏎16 Banchi di mercato beni durevoli max 1,78 max 14,58 2,034000 2,675800 4,709800⏎17 Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista max 1,48 max 12,12 1,691100 2,224400 3,915500⏎18 Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista⏎max 1,03 max 8,48 1,177000 1,556300 2,733300⏎19 Carrozzeria, autofficina, elettrauto max 1,41 max 11,55 1,611200 2,119700 3,730900⏎20 Attività industriali con capannoni di produzione max 0,92 max 7,53 1,051200 1,382000 2,433200⏎21 Attività artigianali di produzione beni specifici max 1,09 max 8,91 1,245600 1,635200 2,880800⏎22 Ristoranti, trattorie, osterie, pizzerie, pub MIN 5,57 MIN 45,67 6,364800 8,381700 14,746500⏎23 Mense, birrerie, amburgherie max 7,63 max 62,55 8,718800 11,479600 20,198400⏎24 Bar, caffè, pasticceria MIN 3,96 MIN 32,44 4,525100 5,953600 10,478700⏎24 bisBAR, CAFFE' DI CIRCOLI PRIVATI MIN 1,99 MIN 16,23 2,271100 2,977900 5,249000⏎25 Supermercato, pane e pasta, macelleria, salumi e formaggi, generi⏎alimentari max 2,76 max 22,67 3,153800 4,160600 7,314400⏎26 Plurilicenze alimentari e/o miste max 2,61 max 21,40 2,982400 3,927500 6,909900⏎27 Ortofrutta, pescherie, fiori e piante, pizza al taglio MIN 7,17 MIN 58,76 8,193100 10,784100 18,977200⏎28 Ipermercati di generi misti max 2,74 max 22,45 3,131000 4,120200 7,251200⏎29 Banchi di mercato generi alimentari MIN 3,50 MIN 28,70 3,999500 5,267200 9,266700⏎30 Discoteche, night club max 1,91 max 15,68 2,182600 2,877700 5,060300

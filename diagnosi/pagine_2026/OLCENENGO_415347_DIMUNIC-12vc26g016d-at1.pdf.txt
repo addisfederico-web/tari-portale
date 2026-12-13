@@ -1,0 +1,85 @@
+===== pagina 1: testo =====
+TABELLA TARIFFE 2026
+Categoria Descrizione Componenti Q.F. Q.V
+1 Musei, Biblioteche, scuole, associazioni, luoghi di culto 0 0.8069 1.9986
+2 Campeggi, distributori carburanti 0 1.6894 4.2356
+3 Stabilimenti Balneari 0 0.9582 2.3907
+4 Esposizioni, autosaloni 0 0.7564 1.9218
+5 Alberghi con ristoranti 0 2.698 6.757
+6 Alberghi senza ristoranti 0 2.0172 5.0351
+7 Case di cura e riposo 0 2.3954 6.0113
+8 Uffici, agenzie e studi professionali 0 2.5215 6.3111
+9 Banche ed Istituti di credito 0 1.3868 3.4592
+10 Negozi abbigliamento, calzature, librerie, cartoleria, ferramenta e altri beni durevoli 0 2.1937 5.4655
+11 Edicola, farmacia, tabaccaio, plurilicenze 0 2.698 6.7646
+Attvità artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista,
+12 0 1.8155 4.5354
+parrucchiere)
+13 Carrozzeria, autofficina, meccanico 0 2.3197 5.8038
+14 Attività industriali, con capannoni di produzione 0 1.0842 2.6905
+15 Attività artigianali, di produzione beni specifici 0 1.3868 3.4592
+16 Ristoranti, trattorie, osterie, pizzerie 0 3.7822 11.5307
+17 Bar, Caffè, Pasticceria 0 9.1781 22.9229
+18 Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari 0 4.4378 11.0925
+19 Plurilicenze alimentari e/o miste 0 3.883 9.6781
+20 Ortofrutta, pescherie, fiori e piante 0 15.28 38.2203
+21 Discoteche, night club 0 2.6223 6.5802
+101 Utenza domestica Residenziale 1 0.7575 92.2005
+101 Utenza domestica Residenziale 2 0.8837 215.1344
+101 Utenza domestica Residenziale 3 0.9739 276.6014
+101 Utenza domestica Residenziale 4 1.046 338.0683
+101 Utenza domestica Residenziale 5 1.1182 445.6355
+101 Utenza domestica Residenziale 6 1.1723 522.4692
+101 Utenza domestica Residenziale 7 1.1723 522.4692
+101 Utenza domestica Residenziale 8 1.1723 522.4692
+101 Utenza domestica Residenziale 9 1.1723 522.4692
+101 Utenza domestica Residenziale 10 1.1723 522.4692
+102 Utenza domestica non Residenziale 3 0.9739 276.6014
+103 Utenza domestica non Residenziale COMPONENTI 1 0.7575 92.2005
+103 Utenza domestica non Residenziale COMPONENTI 2 0.8837 215.1344
+103 Utenza domestica non Residenziale COMPONENTI 3 0.9739 276.6014
+201 Raccolta sfalci 0 86 0
+999 Esenti 0 0 0
+1001 UR1,a 0 0.1 0
+1002 UR2,a 0 1.5 0
+1003 UR3,a 0 6 0
+TABELLA RIDUZIONE 2026
+Riduzione Descrizione Q.F. % Q.V %
+-1 Nessuna riduzione 0 0
+0 Nessuna riduzione 0 0
+1 Compostiera: -5% su QV 0 5
+6 AIRE 66 66
+Pagina 3/66
+----- pagina 1, tabella 1 (42 righe) -----
+TABELLA TARIFFE 2026
+Categoria Descrizione Componenti Q.F. Q.V
+1 Musei, Biblioteche, scuole, associazioni, luoghi di culto 0 0.8069 1.9986
+2 Campeggi, distributori carburanti 0 1.6894 4.2356
+3 Stabilimenti Balneari 0 0.9582 2.3907
+4 Esposizioni, autosaloni 0 0.7564 1.9218
+5 Alberghi con ristoranti 0 2.698 6.757
+6 Alberghi senza ristoranti 0 2.0172 5.0351
+7 Case di cura e riposo 0 2.3954 6.0113
+8 Uffici, agenzie e studi professionali 0 2.5215 6.3111
+9 Banche ed Istituti di credito 0 1.3868 3.4592
+10 Negozi abbigliamento, calzature, librerie, cartoleria, ferramenta e altri beni durevoli 0 2.1937 5.4655
+11 Edicola, farmacia, tabaccaio, plurilicenze 0 2.698 6.7646
+Attvità artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista,⏎12 0 1.8155 4.5354⏎parrucchiere)
+13 Carrozzeria, autofficina, meccanico 0 2.3197 5.8038
+14 Attività industriali, con capannoni di produzione 0 1.0842 2.6905
+15 Attività artigianali, di produzione beni specifici 0 1.3868 3.4592
+16 Ristoranti, trattorie, osterie, pizzerie 0 3.7822 11.5307
+17 Bar, Caffè, Pasticceria 0 9.1781 22.9229
+18 Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari 0 4.4378 11.0925
+19 Plurilicenze alimentari e/o miste 0 3.883 9.6781
+20 Ortofrutta, pescherie, fiori e piante 0 15.28 38.2203
+21 Discoteche, night club 0 2.6223 6.5802
+101 Utenza domestica Residenziale 1 0.7575 92.2005
+101 Utenza domestica Residenziale 2 0.8837 215.1344
+----- pagina 1, tabella 2 (6 righe) -----
+TABELLA RIDUZIONE 2026
+Riduzione Descrizione Q.F. % Q.V %
+-1 Nessuna riduzione 0 0
+0 Nessuna riduzione 0 0
+1 Compostiera: -5% su QV 0 5
+6 AIRE 66 66

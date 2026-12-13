@@ -1,0 +1,27 @@
+===== pagina 1: testo =====
+ALLEGATO A - TARI PUNTUALE UTENZE DOMESTICHE
+H
+Utenze Domestiche (bidone 40 lt
+indifferenziato)
+N. conferimenti compresi in
+Componenti
+tariffa
+1R 24
+2R 29
+3R 33
+4R 37
+5R 38
+6R 39
+Addebiti
+Costo eccedenza per Anno 2026= € 0,05/lt
+Per ogni svuotamento eccedente quelli garantiti, verrà applicato un costo pari a €/lit 0,050 corrispondente a 2,00 € (riferito al contenitore da 40 lt).
+----- pagina 1, tabella 1 (9 righe) -----
+Utenze Domestiche (bidone 40 lt⏎indifferenziato) | 
+Componenti | N. conferimenti compresi in
+ | tariffa
+1R | 24
+2R | 29
+3R | 33
+4R | 37
+5R | 38
+6R | 39

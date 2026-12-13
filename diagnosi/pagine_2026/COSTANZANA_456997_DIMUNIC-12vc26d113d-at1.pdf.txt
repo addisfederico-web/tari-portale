@@ -1,0 +1,65 @@
+===== pagina 3: testo =====
+e 6.2);
+• l’ente territorialmente competente (ETC): ha il compito di validare il PEF verificando “la completezza”, “la
+coerenza” e “la congruità” dei contenuti, anche attraverso un soggetto “dotato di adeguati profili di terzietà
+rispetto al gestore” (co. 6.3). L’ETC, inoltre, “assume le pertinenti determinazioni e provvede a trasmettere
+all’Autorità la predisposizione del piano e i corrispettivi del servizio” (co. 4). Correlando quest’ultima, non
+proprio lineare, espressione con la clausola di salvaguardia costituita dal comma 6.6 (“Fino all’approvazione
+da parte dell’Autorità di cui al comma precedente, si applicano, quali prezzi massimi del servizio, quelli
+determinati dall’Ente territorialmente competente”), emerge con assoluta chiarezza il fatto che le “pertinenti
+determinazioni” dell’ETC corrispondono alla necessaria ed usuale “approvazione” del PEF in sede locale,
+elemento imprescindibile e propedeutico alla determinazione delle tariffe applicabili. L’ETC è l’ente di
+governo d’ambito (EGATO), se identificato dalla (non uniforme) normativa regionale e se operativo, oppure
+coincide con il Comune in tutti quei contesti nei quali gli EGATO non sono stati definiti o non sono ancora
+operativi; ▪
+• l’ARERA: verifica la coerenza regolatoria della documentazione e dei dati ricevuti riservandosi a tal scopo la
+facoltà di richiedere ulteriori informazioni e, in caso di esito positivo, procede con l’approvazione finale dei
+corrispettivi (co. 6.5).
+• il Comune, quale unico soggetto competente all’approvazione delle tariffe, sia in caso di TARI tributo che in
+caso di tariffa avente natura corrispettiva. Una funzione “esterna” al MTR (per quanto fondamentale ad
+assicurare in concreto il finanziamento del servizio), ma a questo strettamente correlata per il tramite del PEF,
+che ne costituisce il necessario presupposto.
+Le tariffe determinate ai sensi del regolamento comunale per l’applicazione della tariffa per i servizi inerenti la
+gestione dei rifiuti solidi urbani e speciali assimilati devono sono maggiorate dell’addizionale provinciale del 5%.
+COSTI OPERATIVI DI GESTIONE
+Costi determinati dal Gestore del Servizio secondo quanto previsto dal MTR
+Quota Fissa: 32.881,00 €
+Quota Variabile: 90.623,00 €
+Costi/Ricavi determinati dall’Ente
+Quota Fissa: 0,00 €
+Quota Variabile: 0,00 €
+Costi dettagliati alla pag. n 5 del presente documento
+TOTALE COSTI OPERATIVI DI GESTIONE 123.504,00 €
+3
+08/06/2026 - 3 of 7
+===== pagina 5: testo =====
+TOTALE RUOLO NETTO ADDIZIONALE PROVINCIALE TOTALE RUOLO ANNUALE
+123.504,00 € 6.175,20 € 129.679,20 €
+Riepilogo Dettaglio Costi Piano Finanziario COMUNE DI COSTANZANA Anno 2026
+Codice Descrizione Costo consortile Costo Comunale
+MTRF Quota Fissa come da MTR Arera 32.881,00 €
+MTRV Quota Variabile come da MTR Arera 90.623,00 €
+123.504,00 € 0,00 €
+PROSPETTO RIEPILOGATIVO COSTI
+Tipo Descrizione Anno 2026 Anno 2025 Var %
+AC Altri Costi 0,00 € 0,00%
+CARC Costi Amministrativi dell'accertamento e Riscossione 0,00 € 0,00%
+CCD Costi Comuni diversi 0,00 € 0,00%
+CGG Costi Generale di Gestione 0,00 € 0,00%
+CK Costi di esercizio 0,00 € 0,00%
+CLS Costi di Spazzamento e lavaggio Strade 0,00 € 0,00%
+CRD Costi di Raccolta Differenziata 0,00 € 0,00%
+CRT Costi di Raccolta e trasporto RSU indifferenziati 0,00 € 0,00%
+CTR Costi di Trattamento e Riciclo 0,00 € 0,00%
+CTS Costi di trattamento e smaltimento RSU indifferenziati 0,00 € 0,00%
+FP-MTRF Quote Fisse Non da MTR 0,00 € 0,00 € 100,00%
+FP-MTRV Quote Variabili Non da MTR 0,00 € 0,00 € 100,00%
+MTRF Quota Fissa come da MTR Arera 32.881,00 € 30.604,00 € 7,44%
+MTRV Quota variabile come da MTR Arera 90.623,00 € 90.128,00 € 0,55%
+TOTALE 123.504,00 € 120.732,00 € 2,30%
+08/06/2026 - 5 of 7
+----- pagina 5, tabella 1 (2 righe) -----
+ | TOTALE RUOLO NETTO | ADDIZIONALE PROVINCIALE | TOTALE RUOLO ANNUALE | 
+123.504,00 € |  | 6.175,20 € | 129.679,20 € | 
+----- pagina 5, tabella 2 (1 righe) -----
+Codice | Descrizione | Costo consortile | Costo Comunale

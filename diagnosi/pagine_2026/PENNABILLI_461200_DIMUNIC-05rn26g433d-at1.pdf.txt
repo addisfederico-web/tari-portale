@@ -1,0 +1,65 @@
+===== pagina 1: testo =====
+PROSPETTO TARIFFARIO TARI - COMUNE DI PENNABILLI - ANNO 2026
+Zona: Nord | Fascia demografica: <5.000 ab. | Metodo: normalizzato DPR 158/99 | il TEFA 5% Provincia di Rimini
+TABELLA A - UTENZE DOMESTICHE
+N. componenti N. utenze Mq totali Ka Kb Tariffa fissa (EUR/mq) Tariffa variabile (EUR/utenza)
+1 451 54060 0,84 0,87 0,838644 65,5674
+2 1086 118351 0,98 1,80 0,978418 135,6566
+3 222 28485 1,08 2,08 1,078257 156,7588
+4 122 16855 1,16 2,50 1,158128 188,4120
+5 29 3674 1,24 3,25 1,237999 244,9356
+6 e oltre 14 2660 1,30 3,75 1,297902 282,6180
+TOTALE 1924 224085
+TABELLA B - UTENZE NON DOMESTICHE
+Categoria Descrizione Mq Kc Kd Tariffa fissa (EUR/mq) Tariffa variabile (EUR/mq) Tariffa totale (EUR/mq)
+1 Musei, biblioteche, scuole, associazioni, luoghi di culto 8397 0,70 6,30 1,004009 0,636807 1,640817
+2 Campeggi, distributori carburanti 1295 1,40 5,51 2,008019 0,556954 2,564973
+4 Esposizioni, autosaloni 327 0,70 3,60 1,004009 0,363890 1,367899
+5 Alberghi con ristorante 2516 1,90 16,40 2,725169 1,657720 4,382889
+6 Alberghi senza ristorante 3458 1,50 7,49 2,151449 0,757093 2,908542
+7 Case di cura e riposo 572 1,60 8,19 2,294879 0,827849 3,122728
+8 Uffici, agenzie, studi professionali 2132 1,60 13,95 2,294879 1,410073 3,704952
+9 Banche ed istituti di credito 425 0,87 7,17 1,247840 0,724747 1,972588
+10 Negozi abbigliamento, calzature, libreria, cartoleria 1512 1,55 13,68 2,223164 1,382781 3,605945
+11 Edicola, farmacia, tabaccaio, plurilicenze 549 3,05 2,80 4,374613 0,283025 4,657638
+12 Attivita' artigianali tipo botteghe 608 2,00 5,90 2,868598 0,596375 3,464973
+13 Carrozzeria, autofficina, elettrauto 1597 1,45 13,18 2,079734 1,332241 3,411975
+14 Attivita' industriali con capannoni di produzione 5803 1,80 3,40 2,581739 0,343674 2,925412
+15 Attivita' artigianali di produzione beni specifici 5765 1,85 4,50 2,653454 0,454862 3,108316
+16 Ristoranti, trattorie, osterie, pizzerie 2010 2,70 23,41 3,872608 2,366295 6,238903
+17 Bar, caffe', pasticceria 1063 2,30 21,00 3,298888 2,122691 5,421579
+18 Supermercato, pane e pasta, macelleria, salumi e formaggi1181 2,63 21,59 3,772207 2,182328 5,954535
+19 Plurilicenze alimentari e/o miste 140 3,35 12,59 4,804902 1,272604 6,077506
+TOTALE 39350
+----- pagina 1, tabella 1 (9 righe) -----
+TABELLA A - UTENZE DOMESTICHE |  |  |  |  |  | 
+N. componenti | N. utenze | Mq totali | Ka | Kb | Tariffa fissa (EUR/mq) | Tariffa variabile (EUR/utenza)
+1 | 451 | 54060 | 0,84 | 0,87 | 0,838644 | 65,5674
+2 | 1086 | 118351 | 0,98 | 1,80 | 0,978418 | 135,6566
+3 | 222 | 28485 | 1,08 | 2,08 | 1,078257 | 156,7588
+4 | 122 | 16855 | 1,16 | 2,50 | 1,158128 | 188,4120
+5 | 29 | 3674 | 1,24 | 3,25 | 1,237999 | 244,9356
+6 e oltre | 14 | 2660 | 1,30 | 3,75 | 1,297902 | 282,6180
+TOTALE 1924 224085 |  |  |  |  |  | 
+----- pagina 1, tabella 2 (21 righe) -----
+TABELLA B - UTENZE NON DOMESTICHE |  |  |  |  |  |  | 
+Categoria | Descrizione | Mq | Kc | Kd | Tariffa fissa (EUR/mq) | Tariffa variabile (EUR/mq) | Tariffa totale (EUR/mq)
+1 | Musei, biblioteche, scuole, associazioni, luoghi di culto | 8397 | 0,70 | 6,30 | 1,004009 | 0,636807 | 1,640817
+2 | Campeggi, distributori carburanti | 1295 | 1,40 | 5,51 | 2,008019 | 0,556954 | 2,564973
+4 | Esposizioni, autosaloni | 327 | 0,70 | 3,60 | 1,004009 | 0,363890 | 1,367899
+5 | Alberghi con ristorante | 2516 | 1,90 | 16,40 | 2,725169 | 1,657720 | 4,382889
+6 | Alberghi senza ristorante | 3458 | 1,50 | 7,49 | 2,151449 | 0,757093 | 2,908542
+7 | Case di cura e riposo | 572 | 1,60 | 8,19 | 2,294879 | 0,827849 | 3,122728
+8 | Uffici, agenzie, studi professionali | 2132 | 1,60 | 13,95 | 2,294879 | 1,410073 | 3,704952
+9 | Banche ed istituti di credito | 425 | 0,87 | 7,17 | 1,247840 | 0,724747 | 1,972588
+10 | Negozi abbigliamento, calzature, libreria, cartoleria | 1512 | 1,55 | 13,68 | 2,223164 | 1,382781 | 3,605945
+11 | Edicola, farmacia, tabaccaio, plurilicenze | 549 | 3,05 | 2,80 | 4,374613 | 0,283025 | 4,657638
+12 | Attivita' artigianali tipo botteghe | 608 | 2,00 | 5,90 | 2,868598 | 0,596375 | 3,464973
+13 | Carrozzeria, autofficina, elettrauto | 1597 | 1,45 | 13,18 | 2,079734 | 1,332241 | 3,411975
+14 | Attivita' industriali con capannoni di produzione | 5803 | 1,80 | 3,40 | 2,581739 | 0,343674 | 2,925412
+15 | Attivita' artigianali di produzione beni specifici | 5765 | 1,85 | 4,50 | 2,653454 | 0,454862 | 3,108316
+16 | Ristoranti, trattorie, osterie, pizzerie | 2010 | 2,70 | 23,41 | 3,872608 | 2,366295 | 6,238903
+17 | Bar, caffe', pasticceria | 1063 | 2,30 | 21,00 | 3,298888 | 2,122691 | 5,421579
+18 | Supermercato, pane e pasta, macelleria, salumi e formagg | i1181 | 2,63 | 21,59 | 3,772207 | 2,182328 | 5,954535
+19 | Plurilicenze alimentari e/o miste | 140 | 3,35 | 12,59 | 4,804902 | 1,272604 | 6,077506
+TOTALE 39350 |  |  |  |  |  |  | 

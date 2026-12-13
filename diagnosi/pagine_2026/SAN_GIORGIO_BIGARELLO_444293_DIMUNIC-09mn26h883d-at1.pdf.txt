@@ -1,0 +1,48 @@
+===== pagina 1: testo =====
+COMUNE DI SAN GIORGIO BIGARELLO
+TARIFFE CALCOLATE UTENZE Domestiche Anno: 2026
+Tariffa
+Tariffa Base
+QUOTA 0,081929 Maggiorata 0,106507
+€/Lt.
+VARIAB. 1 €/Lt.
+DATI STATISTICI QUOTA FISSA
+Raccolta
+QUOTA VARIABILE 2 Rifiuto secco residuo
+Differenziata
+(oltre il limite di soglia inferiore applicata sui conferimenti effettuati)
+Categorie domestiche N. Nuclei Sup.Tot % Incid. Coeffic. Tariffa Coeff. attrib. parte Tariffa Coeff. attrib. parte Svuotamenti lim. Svuotamenti lim.
+(intestatari) abitazioni Superficie attribuz. Quota variab.1 Quota variab.2 soglia soglia
+parte fissa Fissa RACCOLTA Variab.1 RIFIUTO SECCO inferiore Inferiore
+DIFFERENZIATA RESIDUO (svuotam. da (da questo limite si
+conteggiare paga la tariffa
+sempre) maggiorata)
+n mq % Ka €/mq Kb-Rd €/utenza Kb-secco Contenitori/anno Contenitori/anno
+(Kg/utenza/die) (Kg/utenza/die) LT.120 LT.120
+TOTALE 5.488 684.305,00 100,00%
+1 - Famiglie di 1 componente 1.758 190.462,00 27,83% 0,80 0,719387 0,86 38,634540 0,10 1 4
+2 - Famiglie di 2 componenti 1.782 232.915,00 34,04% 0,94 0,845280 1,40 63,035303 0,16 2 7
+3 - Famiglie di 3 componenti 1.059 136.433,00 19,94% 1,05 0,944196 1,94 87,436065 0,22 3 9
+4 - Famiglie di 4 componenti 678 93.980,00 13,73% 1,14 1,025127 2,48 111,836828 0,28 4 11
+5 - Famiglie di 5 componenti 157 22.984,00 3,36% 1,23 1,106058 3,02 136,237590 0,34 5 13
+6 - Famiglie di 6 o più componenti 54 7.531,00 1,10% 1,30 1,169004 3,56 160,638352 0,40 6 15
+7 - garage e cantine non pertinenziali 0 0,00 0,00% 0,80 0,719387 0,00 0,000000 0,00 0 0
+Contenitori da Lt. 120 120
+Costo Contenitori € 9,83 12,78
+----- pagina 1, tabella 1 (16 righe) -----
+COMUNE DI SAN GIORGIO BIGARELLO |  |  |  |  |  |  |  |  |  |  | 
+TARIFFE CALCOLATE UTENZE Domestiche Anno: 2026 |  |  |  |  |  |  |  |  |  |  | 
+DATI STATISTICI |  |  |  | QUOTA FISSA |  | QUOTA⏎VARIAB. 1⏎Raccolta⏎Differenziata |  | Tariffa Base⏎€/Lt. | 0,081929 | Tariffa⏎Maggiorata⏎€/Lt. | 0,106507
+ |  |  |  |  |  |  |  | QUOTA VARIABILE 2 Rifiuto secco residuo⏎(oltre il limite di soglia inferiore applicata sui conferimenti effettuati) |  |  | 
+Categorie domestiche | N. Nuclei⏎(intestatari) | Sup.Tot⏎abitazioni | % Incid.⏎Superficie | Coeffic.⏎attribuz.⏎parte fissa | Tariffa⏎Quota⏎Fissa | Coeff. attrib. parte⏎variab.1⏎RACCOLTA⏎DIFFERENZIATA | Tariffa⏎Quota⏎Variab.1 | Coeff. attrib. parte⏎variab.2⏎RIFIUTO SECCO⏎RESIDUO | Svuotamenti lim.⏎soglia⏎inferiore⏎(svuotam. da⏎conteggiare⏎sempre) |  | Svuotamenti lim.⏎soglia⏎Inferiore⏎(da questo limite si⏎paga la tariffa⏎maggiorata)
+ | n | mq | % | Ka | €/mq | Kb-Rd⏎(Kg/utenza/die) | €/utenza | Kb-secco⏎(Kg/utenza/die) | Contenitori/anno⏎LT.120 |  | Contenitori/anno⏎LT.120
+TOTALE | 5.488 | 684.305,00 | 100,00% |  |  |  |  |  |  |  | 
+1 - Famiglie di 1 componente | 1.758 | 190.462,00 | 27,83% | 0,80 | 0,719387 | 0,86 | 38,634540 | 0,10 | 1 |  | 4
+2 - Famiglie di 2 componenti | 1.782 | 232.915,00 | 34,04% | 0,94 | 0,845280 | 1,40 | 63,035303 | 0,16 | 2 |  | 7
+3 - Famiglie di 3 componenti | 1.059 | 136.433,00 | 19,94% | 1,05 | 0,944196 | 1,94 | 87,436065 | 0,22 | 3 |  | 9
+4 - Famiglie di 4 componenti | 678 | 93.980,00 | 13,73% | 1,14 | 1,025127 | 2,48 | 111,836828 | 0,28 | 4 |  | 11
+5 - Famiglie di 5 componenti | 157 | 22.984,00 | 3,36% | 1,23 | 1,106058 | 3,02 | 136,237590 | 0,34 | 5 |  | 13
+6 - Famiglie di 6 o più componenti | 54 | 7.531,00 | 1,10% | 1,30 | 1,169004 | 3,56 | 160,638352 | 0,40 | 6 |  | 15
+7 - garage e cantine non pertinenziali | 0 | 0,00 | 0,00% | 0,80 | 0,719387 | 0,00 | 0,000000 | 0,00 | 0 |  | 0
+ |  |  |  | Contenitori da Lt. |  |  |  |  | 120 |  | 120
+ |  |  |  | Costo Contenitori € |  |  |  |  | 9,83 |  | 12,78

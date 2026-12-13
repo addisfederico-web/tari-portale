@@ -1,0 +1,82 @@
+===== pagina 1: testo =====
+PEF 2026-2029
+2026
+Schio
+Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 4 78.844 - 4 78.844
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS 1 3.478 - 1 3.478
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 1 .129.146 - 1 .129.146
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 .524.196 - 1 .524.196
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆exp - - -
+TV
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP - - -
+116,TV
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXP - - -
+TV
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO - - -
+ANT,TV
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnew EXP - - -
+TV
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXP - - -
+TV
+Fattore di Sharing b 0 ,60 0,60 0 ,60
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 4 29.406 - 4 29.406
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance AR 4 51.966 - 4 51.966
+sc
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(AR + AR ) 5 28.823 - 5 28.823
+a sc,a
+Componente a conguaglio relativa ai costi variabili RCtot - - -
+TV
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax) - - -
+pre,TV,a
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 2 53.143 2 53.143
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 2.616.840 253.143 2.869.982
+Costi dell’attività di spazzamento e di lavaggio CSL 4 34.233 - 4 34.233
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC 1 26.858 29.946 1 56.805
+Costi generali di gestione CGG 4 93.430 246.115 7 39.545
+Costi relativi alla quota di crediti inesigibili CCD - - -
+Altri costi CO 4 .449 19.888 2 4.337
+AL
+Costi comuni CC 6 24.737 295.949 9 20.686
+Ammortamenti Amm 3 98.048 - 3 98.048
+Accantonamenti Acc 2 64.797 166.331 4 31.128
+- di cui costi di gestione post-operativa delle discariche 2 64.797 - 2 64.797
+- di cui per crediti - 166.331 1 66.331
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento - - -
+- di cui per altri non in eccesso rispetto a norme tributarie - - -
+Remunerazione del capitale investito netto R 9 4.935 - 9 4.935
+Remunerazione delle immobilizzazioni in corso R 2 .561 - 2 .561
+LIC
+Costi d'uso del capitale di cui all'art. 13.11 del MTR-3 CK - - -
+proprietari
+Costi d'uso del capitale CK 7 60.341 166.331 9 26.672
+Costi operativi fissi previsionali di cui all'articolo 17.3 del MTR-3 COEXP - - -
+116,TF
+Costi operativi fissi previsionali di cui all'a
+----- pagina 1, tabella 1 (91 righe) -----
+PEF 2026-2029 |  |  |  |  |  | 
+ |  |  |  |  |  | 
+ |  |  | 2026 |  |  | 
+ |  |  | Schio |  |  | 
+ |  |  | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | 
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT |  | 4 78.844 | - | 4 78.844 | 
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS |  | 1 3.478 | - | 1 3.478 | 
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR |  | 1 .129.146 | - | 1 .129.146 | 
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD |  | 1 .524.196 | - | 1 .524.196 | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆exp⏎TV |  | - | - | - | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP⏎116,TV |  | - | - | - | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXP⏎TV |  | - | - | - | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 CO⏎ANT,TV |  | - | - | - | 
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnew EXP⏎TV |  | - | - | - | 
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXP⏎TV |  | - | - | - | 
+ | Fattore di Sharing b |  | 0 ,60 | 0,60 | 0 ,60 | 
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR |  | 4 29.406 | - | 4 29.406 | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance AR⏎sc |  | 4 51.966 | - | 4 51.966 | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(AR + AR )⏎a sc,a |  | 5 28.823 | - | 5 28.823 | 
+ | Componente a conguaglio relativa ai costi variabili RCtot⏎TV |  | - | - | - | 
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)⏎pre,TV,a |  | - | - | - | 
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  |  | 2 53.143 | 2 53.143 | 
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif |  | 2.616.840 | 253.143 | 2.869.982 | 
+ |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL |  | 4 34.233 | - | 4 34.233 | 

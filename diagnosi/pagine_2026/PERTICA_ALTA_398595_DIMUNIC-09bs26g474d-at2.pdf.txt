@@ -1,0 +1,22 @@
+===== pagina 1: testo =====
+Utenze Domestiche (bidone 40 lt indifferenziato)
+Componenti N. conferimenti compresi in tariffa
+1R 20
+2R 22
+3R 24
+4R 26
+5R 28
+6R 30
+Addebiti
+Costo eccedenza per Anno 2026= € 0,05/lt
+Per ogni svuotamento eccedente quelli garantiti, verrà applicato un costo pari a €/lit 0,050
+corrispondente a 2,00 € (riferito al contenitore da 40 lt).
+----- pagina 1, tabella 1 (8 righe) -----
+Utenze Domestiche (bidone 40 lt indifferenziato) | 
+Componenti | N. conferimenti compresi in tariffa
+1R | 20
+2R | 22
+3R | 24
+4R | 26
+5R | 28
+6R | 30

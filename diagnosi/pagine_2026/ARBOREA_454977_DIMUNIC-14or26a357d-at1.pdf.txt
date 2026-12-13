@@ -1,0 +1,120 @@
+===== pagina 1: testo =====
+COMUNE DI ARBOREA (OR)
+RIEPILOGO 2026
+TOTALE QUOTA FISSA QUOTA VARIABILE UTENZE SUPERFICIE
+ABITAZIONI 333.884,63 € 53,00% 97.938,17 € 235.946,46 € ABITAZIONI 1.708 242.138,00
+DITTE 296.086,37 € 47,00% 86.850,83 € 209.235,54 € DITTE 267 123.069,00
+TOTALE 629.971,00 € 184.789,00 € 445.182,00 € TOTALE 1.975 365.207,00
+29,33% 70,67%
+UTENZE DOMESTICHE - TARIFFE TARI 2026
+QUOTA FISSA 97.938,120 € QUOTA VARIABILE 235.946,390 €
+Tariffa Fissa Tariffa
+CATEGORIA Componenti Coeff. Ka CATEGORIA Componenti Coeff. Kb
+€/mq Variabile €
+ABITAZIONE 1 COMPONENTE 1 0,75 0,32822 ABITAZIONE 1 COMPONENTE 1 0,72 63,41321
+ABITAZIONE 2 COMPONENTI 2 0,88 0,38512 ABITAZIONE 2 COMPONENTI 2 1,44 126,82642
+ABITAZIONE 3 COMPONENTI 3 1,00 0,43763 ABITAZIONE 3 COMPONENTI 3 1,85 162,93672
+ABITAZIONE 4 COMPONENTI 4 1,08 0,47264 ABITAZIONE 4 COMPONENTI 4 2,70 237,79953
+ABITAZIONE 5 COMPONENTI 5 1,11 0,48577 ABITAZIONE 5 COMPONENTI 5 3,17 279,19427
+ABITAZIONE 6 COMPONENTI 6 1,10 0,48140 ABITAZIONE 6 COMPONENTI 6 3,40 299,45127
+UTENZE NON DOMESTICHE - TARIFFE TARI 2026
+QUOTA FISSA 86.850,820 € QUOTA VARIABILE 209.235,550 €
+Tariffa Fissa Tariffa
+CATEGORIA Cod.Categoria Coeff. Kc CATEGORIA Cod.Categoria Coeff. Kd
+€/mq Variabile €/mq
+Musei, biblioteche, scuole, Musei, biblioteche, scuole,
+1 0,29 0,26620 1 2,54 0,63026
+associazioni, luoghi di culto associazioni, luoghi di culto
+Campeggi, distributori carburanti, Campeggi, distributori carburanti,
+2 0,44 0,40388 2 3,83 0,95035
+impianti sportivi impianti sportivi
+Stabilimenti balneari 3 0,66 0,60583 Stabilimenti balneari 3 5,80 1,43918
+Esposizioni, autosaloni 4 0,34 0,31209 Esposizioni, autosaloni 4 3,20 0,79403
+Alberghi con ristorante 5 1,01 0,92710 Alberghi con ristorante 5 8,91 2,21087
+Alberghi senza ristorante 6 0,85 0,78023 Alberghi senza ristorante 6 7,51 1,86348
+Case di cura e riposo 7 0,89 0,81695 Case di cura e riposo 7 8,25 2,04710
+Uffici, agenzie 8 0,90 0,82613 Uffici, agenzie 8 7,89 1,95777
+Banche ed istituti di credito, studi Banche ed istituti di credito, studi
+9 0,44 0,40388 9 4,50 1,11660
+professionali professionali
+Negozi abbigliamento, calzature, Negozi abbigliamento, calzature,
+libreria, cartoleria, ferramenta, e altri 10 0,94 0,86284 libreria, cartoleria, ferramenta, e altri 10 8,24 2,04462
+beni durevoli beni durevoli
+Edicola, farmacia, tabaccaio, Edicola, farmacia, tabaccaio,
+11 1,02 0,93628 11 8,98 2,22824
+plurilicenze plurilicenze
+Attività artigianali tipo botteghe: Attività artigianali tipo botteghe:
+falegname, idraulico, fabbro, 12 0,78 0,71598 falegname, idraulico, fabbro, 12 6,85 1,69972
+elettricista, parrucc. elettricista, parrucc.
+Carrozzeria, autofficina, elettrauto 13 0,91 0,83531 Carrozzeria, autofficina, elettrauto 13 7,98 1,98011
+Attività industriali con capannoni di Attività industriali con capannoni di
+14 0,41 0,37635 14 3,62 0,89824
+produzione produzione
+Attività artigianali di produzione beni Attività artigianali di produzione beni
+15 0,67 0,61501 15 5,91 1,46647
+specifici specifici
+Ristoranti, trattorie
+----- pagina 1, tabella 1 (30 righe) -----
+COMUNE DI ARBOREA (OR) |  |  |  |  |  |  | 
+ |  |  |  |  |  |  | 
+RIEPILOGO 2026 |  |  |  |  |  |  | 
+TOTALE QUOTA FISSA QUOTA VARIABILE UTENZE SUPERFICIE⏎ABITAZIONI 333.884,63 € 53,00% 97.938,17 € 235.946,46 € ABITAZIONI 1.708 242.138,00⏎DITTE 296.086,37 € 47,00% 86.850,83 € 209.235,54 € DITTE 267 123.069,00⏎TOTALE 629.971,00 € 184.789,00 € 445.182,00 € TOTALE 1.975 365.207,00⏎29,33% 70,67% |  |  |  |  |  |  | 
+UTENZE DOMESTICHE - TARIFFE TARI 2026 |  |  |  |  |  |  | 
+QUOTA FISSA 97.938,120 € QUOTA VARIABILE 235.946,390 €⏎Tariffa Fissa Tariffa⏎CATEGORIA Componenti Coeff. Ka CATEGORIA Componenti Coeff. Kb⏎€/mq Variabile €⏎ABITAZIONE 1 COMPONENTE 1 0,75 0,32822 ABITAZIONE 1 COMPONENTE 1 0,72 63,41321⏎ABITAZIONE 2 COMPONENTI 2 0,88 0,38512 ABITAZIONE 2 COMPONENTI 2 1,44 126,82642⏎ABITAZIONE 3 COMPONENTI 3 1,00 0,43763 ABITAZIONE 3 COMPONENTI 3 1,85 162,93672⏎ABITAZIONE 4 COMPONENTI 4 1,08 0,47264 ABITAZIONE 4 COMPONENTI 4 2,70 237,79953⏎ABITAZIONE 5 COMPONENTI 5 1,11 0,48577 ABITAZIONE 5 COMPONENTI 5 3,17 279,19427⏎ABITAZIONE 6 COMPONENTI 6 1,10 0,48140 ABITAZIONE 6 COMPONENTI 6 3,40 299,45127 |  |  |  |  |  |  | 
+UTENZE NON DOMESTICHE - TARIFFE TARI 2026 |  |  |  |  |  |  | 
+QUOTA FISSA 86.850,820 € QUOTA VARIABILE 209.235,550 €⏎Tariffa Fissa Tariffa⏎CATEGORIA Cod.Categoria Coeff. Kc CATEGORIA Cod.Categoria Coeff. Kd⏎€/mq Variabile €/mq⏎Musei, biblioteche, scuole, Musei, biblioteche, scuole,⏎1 0,29 0,26620 1 2,54 0,63026⏎associazioni, luoghi di culto associazioni, luoghi di culto⏎Campeggi, distributori carburanti, Campeggi, distributori carburanti,⏎2 0,44 0,40388 2 3,83 0,95035⏎impianti sportivi impianti sportivi⏎Stabilimenti balneari 3 0,66 0,60583 Stabilimenti balneari 3 5,80 1,43918⏎Esposizioni, autosaloni 4 0,34 0,31209 Esposizioni, autosaloni 4 3,20 0,79403⏎Alberghi con ristorante 5 1,01 0,92710 Alberghi con ristorante 5 8,91 2,21087⏎Alberghi senza ristorante 6 0,85 0,78023 Alberghi senza ristorante 6 7,51 1,86348⏎Case di cura e riposo 7 0,89 0,81695 Case di cura e riposo 7 8,25 2,04710⏎Uffici, agenzie 8 0,90 0,82613 Uffici, agenzie 8 7,89 1,95777⏎Banche ed istituti di credito, studi Banche ed istituti di credito, studi⏎9 0,44 0,40388 9 4,50 1,11660⏎professionali professionali⏎Negozi abbigliamento, calzature, Negozi abbigliamento, calzature,⏎libreria, cartoleria, ferramenta, e altri 10 0,94 0,86284 libreria, cartoleria, ferramenta, e altri 10 8,24 2,04462⏎beni durevoli beni durevoli⏎Edicola, farmacia, tabaccaio, Edicola, farmacia, tabaccaio,⏎11 1,02 0,93628 11 8,98 2,22824⏎plurilicenze plurilicenze⏎Attività artigianali tipo botteghe: Attività artigianali tipo botteghe:⏎falegname, idraulico, fabbro, 12 0,78 0,71598 falegname, idraulico, fabbro, 12 6,85 1,69972⏎elettricista, parrucc. elettricista, parrucc.⏎Carrozzeria, autofficina, elettrauto 13 0,91 0,83531 Carrozzeria, autofficina, elettrauto 13 7,98 1,98011⏎Attività industriali con capannoni di Attività industriali con capannoni di⏎14 0,41 0,37635 14 3,62 0,89824⏎produzione produzione⏎Attività artigianali di produzione beni Attività artigianali di produzione beni⏎15 0,67 0,61501 15 5,91 1,46647⏎specifici specifici⏎Ristoranti, trattorie, osterie, pizzerie, Ristoranti, trattorie, osterie, pizzerie,⏎16 5,54 5,08527 16 48,74 12,09404⏎mense, pub, birrerie mense, pub, birrerie⏎Bar, caffè, pasticceria 17 4,38 4,02048 Bar, caffè, pasticceria 17 38,50 9,55315⏎Supermercato, pane e pasta, Supermercato, pane e pasta,⏎macelleria, salumi e formaggi, generi 18 0,57 0,52321 macelleria, salumi e formaggi, generi 18 5,00 1,24067⏎alimentari alimentari⏎Plurilicenze alimentari e/o miste 19 2,14 1,96435 Plurilicenze alimentari e/o miste 19 18,80 4,66491⏎Ortofrutta, pescherie, fiori e piante 20 0,34 0,31209 Ortofrutta, pescherie, fiori e piante 20 3,00 0,74440⏎Discoteche, night-club 21 1,02 0,93628 Discoteche, night-club 21 8,95 2,22080 |  |  |  |  |  |  | 
+CATEGORIA | Cod.Categoria | Coeff. Kc | Tariffa Fissa⏎€/mq | CATEGORIA | Cod.Categoria | Coeff. Kd | Tariffa⏎Variabile €/mq
+Musei, biblioteche, scuole,⏎associazioni, luoghi di culto | 1 | 0,29 | 0,26620 | Musei, biblioteche, scuole,⏎associazioni, luoghi di culto | 1 | 2,54 | 0,63026
+Campeggi, distributori carburanti,⏎impianti sportivi | 2 | 0,44 | 0,40388 | Campeggi, distributori carburanti,⏎impianti sportivi | 2 | 3,83 | 0,95035
+Stabilimenti balneari | 3 | 0,66 | 0,60583 | Stabilimenti balneari | 3 | 5,80 | 1,43918
+Esposizioni, autosaloni | 4 | 0,34 | 0,31209 | Esposizioni, autosaloni | 4 | 3,20 | 0,79403
+Alberghi con ristorante | 5 | 1,01 | 0,92710 | Alberghi con ristorante | 5 | 8,91 | 2,21087
+Alberghi senza ristorante | 6 | 0,85 | 0,78023 | Alberghi senza ristorante | 6 | 7,51 | 1,86348
+Case di cura e riposo | 7 | 0,89 | 0,81695 | Case di cura e riposo | 7 | 8,25 | 2,04710
+Uffici, agenzie | 8 | 0,90 | 0,82613 | Uffici, agenzie | 8 | 7,89 | 1,95777
+Banche ed istituti di credito, studi⏎professionali | 9 | 0,44 | 0,40388 | Banche ed istituti di credito, studi⏎professionali | 9 | 4,50 | 1,11660
+Negozi abbigliamento, calzature,⏎libreria, cartoleria, ferramenta, e altri⏎beni durevoli | 10 | 0,94 | 0,86284 | Negozi abbigliamento, calzature,⏎libreria, cartoleria, ferramenta, e altri⏎beni durevoli | 10 | 8,24 | 2,04462
+Edicola, farmacia, tabaccaio,⏎plurilicenze | 11 | 1,02 | 0,93628 | Edicola, farmacia, tabaccaio,⏎plurilicenze | 11 | 8,98 | 2,22824
+Attività artigianali tipo botteghe:⏎falegname, idraulico, fabbro,⏎elettricista, parrucc. | 12 | 0,78 | 0,71598 | Attività artigianali tipo botteghe:⏎falegname, idraulico, fabbro,⏎elettricista, parrucc. | 12 | 6,85 | 1,69972
+Carrozzeria, autofficina, elettrauto | 13 | 0,91 | 0,83531 | Carrozzeria, autofficina, elettrauto | 13 | 7,98 | 1,98011
+Attività industriali con capannoni di⏎produzione | 14 | 0,41 | 0,37635 | Attività industriali con capannoni di⏎produzione | 14 | 3,62 | 0,89824
+Attività artigianali di produzione beni⏎specifici | 15 | 0,67 | 0,61501 | Attività artigianali di produzione beni⏎specifici | 15 | 5,91 | 1,46647
+Ristoranti, trattorie, osterie, pizzerie,⏎mense, pub, birrerie | 16 | 5,54 | 5,08527 | Ristoranti, trattorie, osterie, pizzerie,⏎mense, pub, birrerie | 16 | 48,74 | 12,09404
+----- pagina 1, tabella 2 (2 righe) -----
+ | TOTALE | QUOTA FISSA
+ABITAZIONI⏎DITTE | 333.884,63 € 53,00% 97.938,17 €⏎296.086,37 € 47,00% 86.850,83 € | 
+----- pagina 1, tabella 3 (2 righe) -----
+QUOTA VARIABILE |  | UTENZE SUPERFICIE
+235.946,46 €⏎209.235,54 € | ABITAZIONI⏎DITTE | 1.708 242.138,00⏎267 123.069,00
+----- pagina 1, tabella 4 (1 righe) -----
+TOTALE | 629.971,00 €
+----- pagina 1, tabella 5 (2 righe) -----
+184.789,00 €
+29,33%
+----- pagina 1, tabella 6 (2 righe) -----
+445.182,00 € | TOTALE | 1.975 365.207,00
+70,67% |  | 
+----- pagina 1, tabella 7 (1 righe) -----
+QUOTA FISSA | 97.938,120 €
+----- pagina 1, tabella 8 (1 righe) -----
+QUOTA VARIABILE | 235.946,390 €
+----- pagina 1, tabella 9 (7 righe) -----
+CATEGORIA | Componenti | Coeff. Ka | Tariffa Fissa⏎€/mq
+ABITAZIONE 1 COMPONENTE | 1 | 0,75 | 0,32822
+ABITAZIONE 2 COMPONENTI | 2 | 0,88 | 0,38512
+ABITAZIONE 3 COMPONENTI | 3 | 1,00 | 0,43763
+ABITAZIONE 4 COMPONENTI | 4 | 1,08 | 0,47264
+ABITAZIONE 5 COMPONENTI | 5 | 1,11 | 0,48577
+ABITAZIONE 6 COMPONENTI | 6 | 1,10 | 0,48140
+----- pagina 1, tabella 10 (7 righe) -----
+CATEGORIA | Componenti | Coeff. Kb | Tariffa⏎Variabile €
+ABITAZIONE 1 COMPONENTE | 1 | 0,72 | 63,41321
+ABITAZIONE 2 COMPONENTI | 2 | 1,44 | 126,82642
+ABITAZIONE 3 COMPONENTI | 3 | 1,85 | 162,93672
+ABITAZIONE 4 COMPONENTI | 4 | 2,70 | 237,79953
+ABITAZIONE 5 COMPONENTI | 5 | 3,17 | 279,19427
+ABITAZIONE 6 COMPONENTI | 6 | 3,40 | 299,45127
+----- pagina 1, tabella 11 (1 righe) -----
+QUOTA FISSA | 86.850,820 €
+----- pagina 1, tabella 12 (1 righe) -----
+QUOTA VARIABILE | 209.235,550 €

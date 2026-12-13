@@ -1,0 +1,20 @@
+===== pagina 3: testo =====
+PROSPETTO RIEPILOGO UTENZE DOMESTICHE
+Num. Componenti Num.Utenze Importo RSU Superf. MQ Imp. Parte Variab. Imp.Comp. FraSe Imposta IVA Imp.Riduz. P. Variab.
+Parte Fissa Ar.Eco P. Fissa
+Utenze con 1 Componenti 401 90.555 31.368,00 72.009,21 0,00 0,00 8.402,12
+18.545,49 0,00 1.922,36
+Utenze con 2 Componenti 151 58.690 13.520,00 48.367,23 0,00 0,00 80,21
+10.323,19 0,00 27,75
+Utenze con 3 Componenti 95 45.307 8.283,00 38.100,22 0,00 0,00 0,00
+7.206,21 0,00 0,00
+Utenze con 4 Componenti 61 33.097 5.282,00 28.133,99 0,00 0,00 0,00
+4.962,99 0,00 0,00
+Utenze con 5 Componenti 21 14.175 2.469,00 11.791,02 0,00 0,00 0,00
+2.384,30 0,00 0,00
+Utenze con 6 Componenti 1 773 200,00 581,53 0,00 0,00 0,00
+191,40 0,00 0,00
+TOTALI 730 242.597,63 € 61.122,00 198.983,20 € 0,00 € 0,00 € 8.482,33 €
+43.613,58 € 0,00 € 1.950,11 €
+23/07/2026
+Pagina 3 di 5

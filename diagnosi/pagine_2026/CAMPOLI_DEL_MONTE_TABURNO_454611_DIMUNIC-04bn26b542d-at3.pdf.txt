@@ -1,0 +1,20 @@
+===== pagina 1: testo =====
+ANNO Tariffa Numero Utenze Superficie Quota Fissa Quota Variabile
+2026 DA DA - Abitazione 1 188,75 21639,82 0,7191 51,1048
+2026 DA DA - Abitazione 2 144 20141 0,8437 89,4334
+2026 DA DA - Abitazione 3 99,81 14150,62 0,9588 102,2096
+2026 DA DA - Abitazione 4 112 16348 1,0355 127,762
+2026 DA DA - Abitazione 5 35 5323 1,0642 127,762
+2026 DA DA - Abitazione 6 16 2660 1,0547 239,5538
+2026 DNR DNR - Non residenti 202,49 16260,67 0,7191 44,7167
+2026 DP DP - Superfici pertinenziali 264 15534,87 0,9588 0
+----- pagina 1, tabella 1 (9 righe) -----
+ANNO | Tariffa | Numero Utenze | Superficie | Quota Fissa | Quota Variabile
+2026 | DA DA - Abitazione 1 | 188,75 | 21639,82 | 0,7191 | 51,1048
+2026 | DA DA - Abitazione 2 | 144 | 20141 | 0,8437 | 89,4334
+2026 | DA DA - Abitazione 3 | 99,81 | 14150,62 | 0,9588 | 102,2096
+2026 | DA DA - Abitazione 4 | 112 | 16348 | 1,0355 | 127,762
+2026 | DA DA - Abitazione 5 | 35 | 5323 | 1,0642 | 127,762
+2026 | DA DA - Abitazione 6 | 16 | 2660 | 1,0547 | 239,5538
+2026 | DNR DNR - Non residenti | 202,49 | 16260,67 | 0,7191 | 44,7167
+2026 | DP DP - Superfici pertinenziali | 264 | 15534,87 | 0,9588 | 0

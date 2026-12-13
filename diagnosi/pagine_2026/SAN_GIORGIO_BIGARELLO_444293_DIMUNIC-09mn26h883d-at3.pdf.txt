@@ -1,0 +1,94 @@
+===== pagina 1: testo =====
+COMUNE DI SAN GIORGIO BIGARELLO
+RIPARTIZIONE COSTI 2026
+Valore Piano Finanziario (esclusi
+introiti particolari)
+1.692.368,14
+-3,44%
+Valore con copertura da gettito
+svuot.nti extra soglia
+-58.228,70
+96,56%
+Valore a copertura diretta
+1.634.139,45
+66,10% 33,90%
+Costo Utenze domestiche Costo Utenze non domestiche
+1.080.154,61 553.984,84
+36,10% 22,61% 7,39% 14,41% 14,78% 4,71%
+Quota fissa UTD Quota Variabile 1 UTD Quota Variabile 2 UTD Quota fissa UTND Quota Variabile 1 UTND Quota Variabile 2 UTND
+589.958,57 369.477,26 120.718,78 235.504,44 241.531,50 76.948,89
+50,51% 37,39% 12,10%
+Peso specifico utenze domestiche Peso specifico utenze non domestiche
+Totale Costi fissi Totale Costi variabile 1 Totale Costi variabile 2
+kg.*lt. kg.*lt.
+0,1 825.463,02 611.008,76 197.667,67 0,083333
+----- pagina 1, tabella 1 (3 righe) -----
+COMUNE DI SAN GIORGIO BIGARELLO
+RIPARTIZIONE COSTI 2026
+Valore Piano Finanziario (esclusi⏎introiti particolari)⏎1.692.368,14⏎-3,44%⏎Valore con copertura da gettito⏎svuot.nti extra soglia⏎-58.228,70⏎96,56%⏎Valore a copertura diretta⏎1.634.139,45⏎66,10% 33,90%⏎Costo Utenze domestiche Costo Utenze non domestiche⏎1.080.154,61 553.984,84⏎36,10% 22,61% 7,39% 14,41% 14,78% 4,71%⏎Quota fissa UTD Quota Variabile 1 UTD Quota Variabile 2 UTD Quota fissa UTND Quota Variabile 1 UTND Quota Variabile 2 UTND⏎589.958,57 369.477,26 120.718,78 235.504,44 241.531,50 76.948,89⏎50,51% 37,39% 12,10%⏎Peso specifico utenze domestiche Peso specifico utenze non domestiche⏎Totale Costi fissi Totale Costi variabile 1 Totale Costi variabile 2⏎kg.*lt. kg.*lt.⏎0,1 825.463,02 611.008,76 197.667,67 0,083333
+----- pagina 1, tabella 2 (3 righe) -----
+Valore Piano Finanziario (esclusi
+introiti particolari)
+1.692.368,14
+----- pagina 1, tabella 3 (4 righe) -----
+ | -3,44%
+Valore con copertura da gettito | 
+svuot.nti extra soglia | 
+-58.228,70 | 
+----- pagina 1, tabella 4 (4 righe) -----
+ | 96,56%
+ | 
+Valore a copertura diretta | 
+1.634.139,45 | 
+----- pagina 1, tabella 5 (4 righe) -----
+ | 66,10%
+ | 
+Costo Utenze domestiche | 
+1.080.154,61 | 
+----- pagina 1, tabella 6 (4 righe) -----
+33,90%
+
+Costo Utenze non domestiche
+553.984,84
+----- pagina 1, tabella 7 (3 righe) -----
+ | 36,10%
+Quota fissa UTD | 
+589.958,57 | 
+----- pagina 1, tabella 8 (3 righe) -----
+ | 22,61%
+Quota Variabile 1 UTD | 
+369.477,26 | 
+----- pagina 1, tabella 9 (3 righe) -----
+ | 7,39%
+Quota Variabile 2 UTD | 
+120.718,78 | 
+----- pagina 1, tabella 10 (3 righe) -----
+ | 14,41%
+Quota fissa UTND | 
+235.504,44 | 
+----- pagina 1, tabella 11 (3 righe) -----
+ | 14,78%
+Quota Variabile 1 UTND | 
+241.531,50 | 
+----- pagina 1, tabella 12 (3 righe) -----
+ | 4,71%
+Quota Variabile 2 UTND | 
+76.948,89 | 
+----- pagina 1, tabella 13 (3 righe) -----
+ | 50,51%
+Totale Costi fissi | 
+825.463,02 | 
+----- pagina 1, tabella 14 (3 righe) -----
+ | 37,39%
+Totale Costi variabile 1 | 
+611.008,76 | 
+----- pagina 1, tabella 15 (3 righe) -----
+ | 12,10%
+Totale Costi variabile 2 | 
+197.667,67 | 
+----- pagina 1, tabella 16 (2 righe) -----
+Peso specifico utenze domestiche⏎kg.*lt.
+0,1
+----- pagina 1, tabella 17 (2 righe) -----
+Peso specifico utenze non domestiche⏎kg.*lt.
+0,083333

@@ -1,0 +1,193 @@
+===== pagina 1: testo =====
+COMUNE DI SAN GIORGIO BIGARELLO
+TARIFFE CALCOLATE UTENZE Non Domestiche Anno: 2026
+Tariffa Tariffa
+QUOTA Base 0,081929 Maggiorata 0,106507
+VARIAB. 1 €/Lt. €/Lt.
+DATI STATISTICI QUOTA FISSA
+Raccolta
+QUOTA VARIABILE 2 Rifiuto secco residuo
+Differenziata
+(oltre il limite di soglia inferiore applicata sui conferimenti effettuati)
+Descrizione categorie Utenze Sup.Tot % Incid. Coeffic. Tariffa Coeff. attrib. parte Tariffa Coeff. attrib. parte Svuotamenti limite Svuotamenti limite
+per Cat. Superficie attribuz. Quota Fissa variab.1 Quota variab.2 soglia inferiore soglia superiore
+Categ. parte fissa RACCOLTA Variab.1 RIFIUTO SECCO (svuotam. da (da questo limite si
+DIFFERENZIATA RESIDUO conteggiare paga la tariffa
+sempre) maggiorata)
+n mq % Kc €/mq Kd-Rd €/mq Kd-secco Litri/mq/Y Litri/mq/Y
+(Kg/mq/Y) (Kg/mq/Y)
+TOTALE 465 282.354,00 100,00%
+1 - Musei, biblioteche 0 0,00 0,00% 0,42 0,385153 4,30 0,621681 0,70 4,20 10,09
+2 - Cinematografi e teatri 0 0,00 0,00% 0,43 0,393386 2,98 0,430117 0,53 3,15 7,57
+3 - Autorimesse 7 3.705,00 1,31% 0,59 0,539763 4,79 0,692135 0,10 0,62 1,49
+4 - Campeggi 0 0,00 0,00% 0,88 0,805070 6,13 0,886040 1,08 6,49 15,58
+5 - Stabilimenti balneari, piscine e simili 1 394,00 0,14% 0,64 0,585505 4,69 0,678091 0,53 3,18 7,64
+6 - Autosaloni 5 4.156,00 1,47% 0,51 0,466575 4,09 0,591436 0,11 0,66 1,58
+7 - Alberghi con ristorante 2 481,00 0,17% 1,62 1,482060 13,09 1,892594 0,35 2,10 5,04
+8 - Alberghi senza ristorante 1 1.741,00 0,62% 1,07 0,978892 8,38 1,211307 0,50 3,01 7,23
+9 - Case di riposo 0 0,00 0,00% 1,25 1,143565 5,42 0,783116 4,80 28,82 69,18
+10 - Ospedali, case di cura e cliniche 0 0,00 0,00% 1,29 1,180159 7,02 1,014316 3,53 21,21 50,90
+11 - Uffici e agenzie 59 14.829,00 5,25% 1,52 1,390575 12,00 1,734284 0,45 2,73 6,55
+12 - Banche ed istituti di credito 0 0,00 0,00% 0,61 0,558060 4,23 0,610867 0,80 4,83 11,60
+13 - Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli 29 12.416,00 4,40% 1,41 1,289941 11,16 1,613924 0,39 2,32 5,58
+14 - Edicola, farmacia, tabaccaio, plurilicenze beni durevoli 10 1.192,00 0,42% 1,80 1,646734 14,39 2,080651 0,31 1,85 4,46
+15 - Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e ombrelli, antiquariato 2 2.096,00 0,74% 0,83 0,759327 6,60 0,954048 0,21 1,27 3,05
+16 - Banchi ambulanti di beni durevoli 0 0,00 0,00% 1,78 1,628437 10,21 1,475553 4,37 26,24 63,00
+17 - Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista 31 2.938,00 1,04% 1,21 1,104226 11,21 1,620376 0,65 3,91 9,40
+18 - Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista 4 682,00 0,24% 1,03 0,942298 8,20 1,185555 0,28 1,68 4,04
+19 - Carrozzeria, autofficina, elettrauto, vetrerie 20 8.955,00 3,17% 1,24 1,134416 11,05 1,597518 0,46 2,76 6,64
+21 - Attività artigianali di produzione beni specifici non alimentari 34 16.917,00 5,99% 0,84 0,763901 7,46 1,078156 0,52 3,14 7,54
+22 - Ristoranti, trattorie, osterie, pizzerie, pub 7 1.792,00 0,63% 4,05 3,705151
+----- pagina 1, tabella 1 (34 righe) -----
+COMUNE DI SAN GIORGIO BIGARELLO |  |  |  |  |  |  |  |  |  |  | 
+TARIFFE CALCOLATE UTENZE Non Domestiche Anno: 2026 |  |  |  |  |  |  |  |  |  |  | 
+DATI STATISTICI |  |  |  | QUOTA FISSA |  | QUOTA⏎VARIAB. 1⏎Raccolta⏎Differenziata |  | Tariffa⏎Base⏎€/Lt. | 0,081929 | Tariffa⏎Maggiorata⏎€/Lt. | 0,106507
+ |  |  |  |  |  |  |  | QUOTA VARIABILE 2 Rifiuto secco residuo⏎(oltre il limite di soglia inferiore applicata sui conferimenti effettuati) |  |  | 
+Descrizione categorie | Utenze⏎per⏎Categ. | Sup.Tot⏎Cat. | % Incid.⏎Superficie | Coeffic.⏎attribuz.⏎parte fissa | Tariffa⏎Quota Fissa | Coeff. attrib. parte⏎variab.1⏎RACCOLTA⏎DIFFERENZIATA | Tariffa⏎Quota⏎Variab.1 | Coeff. attrib. parte⏎variab.2⏎RIFIUTO SECCO⏎RESIDUO | Svuotamenti limite⏎soglia inferiore⏎(svuotam. da⏎conteggiare⏎sempre) |  | Svuotamenti limite⏎soglia superiore⏎(da questo limite si⏎paga la tariffa⏎maggiorata)
+ | n | mq | % | Kc | €/mq | Kd-Rd⏎(Kg/mq/Y) | €/mq | Kd-secco⏎(Kg/mq/Y) | Litri/mq/Y |  | Litri/mq/Y
+TOTALE | 465 | 282.354,00 | 100,00% |  |  |  |  |  |  |  | 
+1 - Musei, biblioteche | 0 | 0,00 | 0,00% | 0,42 | 0,385153 | 4,30 | 0,621681 | 0,70 | 4,20 |  | 10,09
+2 - Cinematografi e teatri | 0 | 0,00 | 0,00% | 0,43 | 0,393386 | 2,98 | 0,430117 | 0,53 | 3,15 |  | 7,57
+3 - Autorimesse | 7 | 3.705,00 | 1,31% | 0,59 | 0,539763 | 4,79 | 0,692135 | 0,10 | 0,62 |  | 1,49
+4 - Campeggi | 0 | 0,00 | 0,00% | 0,88 | 0,805070 | 6,13 | 0,886040 | 1,08 | 6,49 |  | 15,58
+5 - Stabilimenti balneari, piscine e simili | 1 | 394,00 | 0,14% | 0,64 | 0,585505 | 4,69 | 0,678091 | 0,53 | 3,18 |  | 7,64
+6 - Autosaloni | 5 | 4.156,00 | 1,47% | 0,51 | 0,466575 | 4,09 | 0,591436 | 0,11 | 0,66 |  | 1,58
+7 - Alberghi con ristorante | 2 | 481,00 | 0,17% | 1,62 | 1,482060 | 13,09 | 1,892594 | 0,35 | 2,10 |  | 5,04
+8 - Alberghi senza ristorante | 1 | 1.741,00 | 0,62% | 1,07 | 0,978892 | 8,38 | 1,211307 | 0,50 | 3,01 |  | 7,23
+9 - Case di riposo | 0 | 0,00 | 0,00% | 1,25 | 1,143565 | 5,42 | 0,783116 | 4,80 | 28,82 |  | 69,18
+10 - Ospedali, case di cura e cliniche | 0 | 0,00 | 0,00% | 1,29 | 1,180159 | 7,02 | 1,014316 | 3,53 | 21,21 |  | 50,90
+11 - Uffici e agenzie | 59 | 14.829,00 | 5,25% | 1,52 | 1,390575 | 12,00 | 1,734284 | 0,45 | 2,73 |  | 6,55
+12 - Banche ed istituti di credito | 0 | 0,00 | 0,00% | 0,61 | 0,558060 | 4,23 | 0,610867 | 0,80 | 4,83 |  | 11,60
+13 - Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli | 29 | 12.416,00 | 4,40% | 1,41 | 1,289941 | 11,16 | 1,613924 | 0,39 | 2,32 |  | 5,58
+14 - Edicola, farmacia, tabaccaio, plurilicenze beni durevoli | 10 | 1.192,00 | 0,42% | 1,80 | 1,646734 | 14,39 | 2,080651 | 0,31 | 1,85 |  | 4,46
+15 - Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e ombrelli, antiquariato | 2 | 2.096,00 | 0,74% | 0,83 | 0,759327 | 6,60 | 0,954048 | 0,21 | 1,27 |  | 3,05
+16 - Banchi ambulanti di beni durevoli | 0 | 0,00 | 0,00% | 1,78 | 1,628437 | 10,21 | 1,475553 | 4,37 | 26,24 |  | 63,00
+17 - Attività artigianali tipo botteghe: parrucchiere, barbiere, estetista | 31 | 2.938,00 | 1,04% | 1,21 | 1,104226 | 11,21 | 1,620376 | 0,65 | 3,91 |  | 9,40
+18 - Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista | 4 | 682,00 | 0,24% | 1,03 | 0,942298 | 8,20 | 1,185555 | 0,28 | 1,68 |  | 4,04
+===== pagina 2: testo =====
+COMUNE DI SAN GIORGIO BIGARELLO
+TARIFFE CALCOLATE UTENZE Non Domestiche Anno: 2026
+Tariffa Tariffa
+QUOTA Base 0,081929 Maggiorata 0,106507
+VARIAB. 1 €/Lt. €/Lt.
+DATI STATISTICI QUOTA FISSA
+Raccolta
+QUOTA VARIABILE 2 Rifiuto secco residuo
+Differenziata
+(oltre il limite di soglia inferiore applicata sui conferimenti effettuati)
+Descrizione categorie Utenze Sup.Tot % Incid. Coeffic. Tariffa Coeff. attrib. parte Tariffa Coeff. attrib. parte Svuotamenti limite Svuotamenti limite
+per Cat. Superficie attribuz. Quota Fissa variab.1 Quota variab.2 soglia inferiore soglia superiore
+Categ. parte fissa RACCOLTA Variab.1 RIFIUTO SECCO (svuotam. da (da questo limite si
+DIFFERENZIATA RESIDUO conteggiare paga la tariffa
+sempre) maggiorata)
+n mq % Kc €/mq Kd-Rd €/mq Kd-secco Litri/mq/Y Litri/mq/Y
+(Kg/mq/Y) (Kg/mq/Y)
+29 - Banchi ambulanti di genere alimentari 0 0,00 0,00% 6,92 6,330776 39,75 5,746357 17,03 102,20 245,30
+30 - Discoteche, night club e sale giochi 0 0,00 0,00% 1,91 1,747367 12,78 1,847578 2,90 17,40 41,78
+31 - Scuole pubbl.e priv.,edifici comunali e della p.a.,assoc.volont.onlus,luoghi accessori al culto 18 7.165,00 2,54% 0,27 0,247010 3,63 0,524583 0,23 1,39 3,35
+32 - Magazzini senza alcuna vendita diretta 79 75.251,00 26,65% 0,60 0,548911 4,66 0,674423 0,24 1,41 3,40
+33 - Stazioni ferroviarie con o senza biglietteria (non si applica agli altri uffici) 0 0,00 0,00% 0,60 0,548911 4,17 0,602163 0,74 4,41 10,59
+34 - Magaz. sfitti/inutilizzati con serv. allacciati e/o mobilio, aree a bassa prod.rif., parcheggi coperti 5 5.637,00 2,00% 0,30 0,274456 2,36 0,341285 0,09 0,54 1,30
+35 - Autotrasporti e corriere spedizioni e magazzini vendita ingrosso 35 69.759,00 24,71% 0,60 0,548911 4,69 0,677611 0,21 1,28 3,08
+36 - Distributori carburante con o senza area vendita prodotti 3 327,00 0,12% 0,88 0,805070 7,02 1,014468 0,14 0,86 2,07
+37 - Impianti di lavaggio autoveicoli, automatici e non, con o senza area vendita prodotti 0 0,00 0,00% 0,88 0,805070 6,71 0,969432 0,50 3,03 7,28
+38 - Palestre, scuole di ballo e simili attivita' sportiva al chiuso 4 2.077,00 0,74% 0,88 0,805070 6,98 1,009292 0,18 1,07 2,59
+39 - Impianti sportivi (stadi di calcio o altri sport, di atletica, ecc.) attiv.sportiva all'aperto 7 1.594,00 0,56% 0,77 0,704436 6,21 0,897199 0,81 4,89 11,74
+40 - Esposizioni beni durevoli (mobilifici, arredi giardino e simili) 8 10.621,00 3,76% 0,51 0,466575 4,05 0,585100 0,17 1,04 2,50
+41 - Poliambulatori, Centri diagnostici, Centri medici polivalenti e Cliniche "giornaliere" 1 527,00 0,19% 1,28 1,173755 8,37 1,209553 2,18 13,10 31,46
+42 - Agriturismo con pernottamento e ristorazione 3 1.825,00 0,65% 1,14 1,041102 6,53 0,944290 0,27 1,61 3,88
+43 - Agriturismo con solo pernottamento 2 413,00 0,15% 0,75 0,689798 6,04 0,872629 0,18 1,08 2,61
+44 - Convitti, conventi, caserme e carceri 2 877,00 0,31% 1,24 1,134416 9,95 1,439160 0,27 1,59 3,84
+45 - Studi professionali 14 798,00 0,28% 0,61 0,558060 4,52 0,653409 0,51 3,06 7,36
+46 - Studi medici ,veterinari, fisio
+----- pagina 2, tabella 1 (45 righe) -----
+COMUNE DI SAN GIORGIO BIGARELLO |  |  |  |  |  |  |  |  |  |  | 
+TARIFFE CALCOLATE UTENZE Non Domestiche Anno: 2026 |  |  |  |  |  |  |  |  |  |  | 
+DATI STATISTICI |  |  |  | QUOTA FISSA |  | QUOTA⏎VARIAB. 1⏎Raccolta⏎Differenziata |  | Tariffa⏎Base⏎€/Lt. | 0,081929 | Tariffa⏎Maggiorata⏎€/Lt. | 0,106507
+ |  |  |  |  |  |  |  | QUOTA VARIABILE 2 Rifiuto secco residuo⏎(oltre il limite di soglia inferiore applicata sui conferimenti effettuati) |  |  | 
+Descrizione categorie | Utenze⏎per⏎Categ. | Sup.Tot⏎Cat. | % Incid.⏎Superficie | Coeffic.⏎attribuz.⏎parte fissa | Tariffa⏎Quota Fissa | Coeff. attrib. parte⏎variab.1⏎RACCOLTA⏎DIFFERENZIATA | Tariffa⏎Quota⏎Variab.1 | Coeff. attrib. parte⏎variab.2⏎RIFIUTO SECCO⏎RESIDUO | Svuotamenti limite⏎soglia inferiore⏎(svuotam. da⏎conteggiare⏎sempre) |  | Svuotamenti limite⏎soglia superiore⏎(da questo limite si⏎paga la tariffa⏎maggiorata)
+ | n | mq | % | Kc | €/mq | Kd-Rd⏎(Kg/mq/Y) | €/mq | Kd-secco⏎(Kg/mq/Y) | Litri/mq/Y |  | Litri/mq/Y
+29 - Banchi ambulanti di genere alimentari | 0 | 0,00 | 0,00% | 6,92 | 6,330776 | 39,75 | 5,746357 | 17,03 | 102,20 |  | 245,30
+30 - Discoteche, night club e sale giochi | 0 | 0,00 | 0,00% | 1,91 | 1,747367 | 12,78 | 1,847578 | 2,90 | 17,40 |  | 41,78
+31 - Scuole pubbl.e priv.,edifici comunali e della p.a.,assoc.volont.onlus,luoghi accessori al culto | 18 | 7.165,00 | 2,54% | 0,27 | 0,247010 | 3,63 | 0,524583 | 0,23 | 1,39 |  | 3,35
+32 - Magazzini senza alcuna vendita diretta | 79 | 75.251,00 | 26,65% | 0,60 | 0,548911 | 4,66 | 0,674423 | 0,24 | 1,41 |  | 3,40
+33 - Stazioni ferroviarie con o senza biglietteria (non si applica agli altri uffici) | 0 | 0,00 | 0,00% | 0,60 | 0,548911 | 4,17 | 0,602163 | 0,74 | 4,41 |  | 10,59
+34 - Magaz. sfitti/inutilizzati con serv. allacciati e/o mobilio, aree a bassa prod.rif., parcheggi coperti | 5 | 5.637,00 | 2,00% | 0,30 | 0,274456 | 2,36 | 0,341285 | 0,09 | 0,54 |  | 1,30
+35 - Autotrasporti e corriere spedizioni e magazzini vendita ingrosso | 35 | 69.759,00 | 24,71% | 0,60 | 0,548911 | 4,69 | 0,677611 | 0,21 | 1,28 |  | 3,08
+36 - Distributori carburante con o senza area vendita prodotti | 3 | 327,00 | 0,12% | 0,88 | 0,805070 | 7,02 | 1,014468 | 0,14 | 0,86 |  | 2,07
+37 - Impianti di lavaggio autoveicoli, automatici e non, con o senza area vendita prodotti | 0 | 0,00 | 0,00% | 0,88 | 0,805070 | 6,71 | 0,969432 | 0,50 | 3,03 |  | 7,28
+38 - Palestre, scuole di ballo e simili attivita' sportiva al chiuso | 4 | 2.077,00 | 0,74% | 0,88 | 0,805070 | 6,98 | 1,009292 | 0,18 | 1,07 |  | 2,59
+39 - Impianti sportivi (stadi di calcio o altri sport, di atletica, ecc.) attiv.sportiva all'aperto | 7 | 1.594,00 | 0,56% | 0,77 | 0,704436 | 6,21 | 0,897199 | 0,81 | 4,89 |  | 11,74
+40 - Esposizioni beni durevoli (mobilifici, arredi giardino e simili) | 8 | 10.621,00 | 3,76% | 0,51 | 0,466575 | 4,05 | 0,585100 | 0,17 | 1,04 |  | 2,50
+41 - Poliambulatori, Centri diagnostici, Centri medici polivalenti e Cliniche "giornaliere" | 1 | 527,00 | 0,19% | 1,28 | 1,173755 | 8,37 | 1,209553 | 2,18 | 13,10 |  | 31,46
+42 - Agriturismo con pernottamento e ristorazione | 3 | 1.825,00 | 0,65% | 1,14 | 1,041102 | 6,53 | 0,944290 | 0,27 | 1,61 |  | 3,88
+43 - Agriturismo con solo pernottamento | 2 | 413,00 | 0,15% | 0,75 | 0,689798 | 6,04 | 0,872629 | 0,18 | 1,08 |  | 2,61
+44 - Convitti, conventi, caserme e carceri | 2 | 877,00 | 0,31% | 1,24 | 1,134416 | 9,95 | 1,439160 | 0,27 | 1,59 |  | 3,84
+45 - Studi professionali | 14 | 798,00 | 0,28% | 0,61 | 0,558060 | 4,52 | 0,653409 | 0,51 | 3,06 |  | 7,36
+46 - Studi medici ,veterinari, fisioterapisti, psicologi, analisi | 12 | 876,00 | 0,31% | 1,52 | 1,390575 | 11,15 | 1,611419 | 0,40 | 2,43 |  | 5,83
+47 - Sede di partito, associazione sindacale, autoscuole, altre associazioni culturali o sportive | 3 | 1.670,00 | 0,59% | 0,70 | 0,640396 | 5,81 | 0,840568 | 0,15 | 0,88 |  | 2,11
+===== pagina 3: testo =====
+COMUNE DI SAN GIORGIO BIGARELLO
+TARIFFE CALCOLATE UTENZE Non Domestiche Anno: 2026
+Tariffa Tariffa
+QUOTA Base 0,081929 Maggiorata 0,106507
+VARIAB. 1 €/Lt. €/Lt.
+DATI STATISTICI QUOTA FISSA
+Raccolta
+QUOTA VARIABILE 2 Rifiuto secco residuo
+Differenziata
+(oltre il limite di soglia inferiore applicata sui conferimenti effettuati)
+Descrizione categorie Utenze Sup.Tot % Incid. Coeffic. Tariffa Coeff. attrib. parte Tariffa Coeff. attrib. parte Svuotamenti limite Svuotamenti limite
+per Cat. Superficie attribuz. Quota Fissa variab.1 Quota variab.2 soglia inferiore soglia superiore
+Categ. parte fissa RACCOLTA Variab.1 RIFIUTO SECCO (svuotam. da (da questo limite si
+DIFFERENZIATA RESIDUO conteggiare paga la tariffa
+sempre) maggiorata)
+n mq % Kc €/mq Kd-Rd €/mq Kd-secco Litri/mq/Y Litri/mq/Y
+(Kg/mq/Y) (Kg/mq/Y)
+69 - Produzione compresa tra 100 e 150 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+70 - Produzione compresa tra 90 e 100 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+71 - Produzione compresa tra 80 e 90 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+72 - Produzione compresa tra 70 e 80 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+73 - Produzione compresa tra 60 e 70 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+74 - Produzione compresa tra 50 e 60 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+75 - Produzione compresa tra 45 e 50 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+76 - produzione compresa tra 40 e 45 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+77 - Produzione compresa tra 35 e 40 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+78 - Produzione compresa tra 30 e 35 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+79 - Produzione compresa tra 25 e 30 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+80 - Produzione compresa tra 20 e 25 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+81 - Produzione compresa tra 15 e 20 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+82 - Produzione compresa tra 10 e 15 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+83 - Produzione compresa tra 7 e 10 lt/mq (RND) 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+84 - 84 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+86 - 86 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+87 - 87 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+88 - 88 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+89 - 89 0 0,00 0,00% 0,00 0,000000 0,00 0,000000 0,00 0,00 0,01
+90 - Strutture non alberghiere di cui alla LR 27/2015 2 172,00 0,06% 0,75 0,685224 5,97 0,862923 0,25 1,48 3,57
+----- pagina 3, tabella 1 (27 righe) -----
+COMUNE DI SAN GIORGIO BIGARELLO |  |  |  |  |  |  |  |  |  |  | 
+TARIFFE CALCOLATE UTENZE Non Domestiche Anno: 2026 |  |  |  |  |  |  |  |  |  |  | 
+DATI STATISTICI |  |  |  | QUOTA FISSA |  | QUOTA⏎VARIAB. 1⏎Raccolta⏎Differenziata |  | Tariffa⏎Base⏎€/Lt. | 0,081929 | Tariffa⏎Maggiorata⏎€/Lt. | 0,106507
+ |  |  |  |  |  |  |  | QUOTA VARIABILE 2 Rifiuto secco residuo⏎(oltre il limite di soglia inferiore applicata sui conferimenti effettuati) |  |  | 
+Descrizione categorie | Utenze⏎per⏎Categ. | Sup.Tot⏎Cat. | % Incid.⏎Superficie | Coeffic.⏎attribuz.⏎parte fissa | Tariffa⏎Quota Fissa | Coeff. attrib. parte⏎variab.1⏎RACCOLTA⏎DIFFERENZIATA | Tariffa⏎Quota⏎Variab.1 | Coeff. attrib. parte⏎variab.2⏎RIFIUTO SECCO⏎RESIDUO | Svuotamenti limite⏎soglia inferiore⏎(svuotam. da⏎conteggiare⏎sempre) |  | Svuotamenti limite⏎soglia superiore⏎(da questo limite si⏎paga la tariffa⏎maggiorata)
+ | n | mq | % | Kc | €/mq | Kd-Rd⏎(Kg/mq/Y) | €/mq | Kd-secco⏎(Kg/mq/Y) | Litri/mq/Y |  | Litri/mq/Y
+69 - Produzione compresa tra 100 e 150 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+70 - Produzione compresa tra 90 e 100 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+71 - Produzione compresa tra 80 e 90 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+72 - Produzione compresa tra 70 e 80 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+73 - Produzione compresa tra 60 e 70 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+74 - Produzione compresa tra 50 e 60 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+75 - Produzione compresa tra 45 e 50 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+76 - produzione compresa tra 40 e 45 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+77 - Produzione compresa tra 35 e 40 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+78 - Produzione compresa tra 30 e 35 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+79 - Produzione compresa tra 25 e 30 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+80 - Produzione compresa tra 20 e 25 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+81 - Produzione compresa tra 15 e 20 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+82 - Produzione compresa tra 10 e 15 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+83 - Produzione compresa tra 7 e 10 lt/mq (RND) | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+84 - 84 | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+86 - 86 | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+87 - 87 | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01
+88 - 88 | 0 | 0,00 | 0,00% | 0,00 | 0,000000 | 0,00 | 0,000000 | 0,00 | 0,00 |  | 0,01

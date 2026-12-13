@@ -1,0 +1,49 @@
+===== pagina 1: testo =====
+Riepilogo Finale Tariffe domestiche e non domestiche Anno 2026
+Quota Fissa Quota Var.
+Descrizione Attività
+[euro/m2] [euro/m2]
+Musei, biblioteche, scuole, associazioni, luoghi di culto
+Cinematografi, teatri
+Autorimesse, magazzini senza alcuna vendita diretta
+Campeggi, distributori carburanti, impianti sportivi
+Stabilimenti balneari
+Esposizioni, autosaloni
+Alberghi con ristorante
+Alberghi senza ristorante
+Carceri, case di cura e di riposo, caserme
+Ospedali
+Uffici e agenzie
+Banche, istituti di credito e studi professionali
+Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli
+Edicole, farmacie, tabaccai, plurilicenze
+Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e ombrelli, antiquariato
+Banchi di mercato beni durevoli
+Barbiere, estetista, parrucchiere
+Carrozzeria, autofficina, elettrauto
+Attività industriali con capannoni di produzione
+Attività artigianali di produzione beni specifici
+Ristoranti, trattorie, osterie, pizzerie e pub
+Mense, birrerie, hamburgerie
+Bar, caffè, pasticceria
+Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari
+Plurilicenze alimentari e/o miste
+Ortofrutta, pescherie, fiori e piante, pizza al taglio
+Ipermercati di generi misti
+Banchi di mercato generi alimentari
+Discoteche, night club
+Quota Fissa Quota Var.
+Numero Componenti
+[euro/m2] [euro/nucleo]
+1
+2
+3
+4
+5
+>5
+----- pagina 1, tabella 1 (2 righe) -----
+Descrizione Attività | Quota Fissa⏎[euro/m2] | Quota Var.⏎[euro/m2]
+Musei, biblioteche, scuole, associazioni, luoghi di culto⏎Cinematografi, teatri⏎Autorimesse, magazzini senza alcuna vendita diretta⏎Campeggi, distributori carburanti, impianti sportivi⏎Stabilimenti balneari⏎Esposizioni, autosaloni⏎Alberghi con ristorante⏎Alberghi senza ristorante⏎Carceri, case di cura e di riposo, caserme⏎Ospedali⏎Uffici e agenzie⏎Banche, istituti di credito e studi professionali⏎Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli⏎Edicole, farmacie, tabaccai, plurilicenze⏎Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e ombrelli, antiquariato⏎Banchi di mercato beni durevoli⏎Barbiere, estetista, parrucchiere⏎Carrozzeria, autofficina, elettrauto⏎Attività industriali con capannoni di produzione⏎Attività artigianali di produzione beni specifici⏎Ristoranti, trattorie, osterie, pizzerie e pub⏎Mense, birrerie, hamburgerie⏎Bar, caffè, pasticceria⏎Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari⏎Plurilicenze alimentari e/o miste⏎Ortofrutta, pescherie, fiori e piante, pizza al taglio⏎Ipermercati di generi misti⏎Banchi di mercato generi alimentari⏎Discoteche, night club |  | 
+----- pagina 1, tabella 2 (2 righe) -----
+Numero Componenti | Quota Fissa⏎[euro/m2] | Quota Var.⏎[euro/nucleo]
+1⏎2⏎3⏎4⏎5⏎>5 |  | 

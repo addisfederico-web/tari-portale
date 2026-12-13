@@ -1,0 +1,180 @@
+===== pagina 8: testo =====
+CCOOMMUUNNEE DDII OOYYAACCEE -- PPrroott 00000033557711 ddeell 2200//0077//22002266 TTiitt 11 CCll FFaasscc
+UNITĖ DES COMMUNES VALDÔTAINES GRAND-COMBIN
+_____________________________________________________________________
+4 Suddivisione costi tra utenze domestiche e utenze non domestiche
+La ripartizione dei costi tra utenze domestiche e non domestiche è rimasta invariata sino
+all’anno 2022. A seguito della chiusura di alcune attività produttive dovute alla crisi
+economica determinata dall’emergenza sanitaria, si è registrata la riduzione di un punto
+percentuale sul totale delle superfici delle utenze non domestiche, ragione per cui è stato
+necessario apportare delle modifiche alla ripartizione dei costi tra utenze domestiche e non
+domestiche per l’anno 2022. La percentuale è stata parametrata applicando alla superfici
+delle utenze non domestiche i coefficienti di produttività dei rifiuti (kc e kd) previsti dal DPR
+159/99.
+Dopo tale intervento non sono state apportate variazioni ai coefficienti di produttività dei
+rifiuti.
+Di seguito la ripartizione dei costi per l’anno 2026:
+PEF 2026 COSTI FISSI COSTI VARIABILI TOTALE %
+DOMESTICHE € 501.341,09 € 808.193,16 € 1.128.109,73 79%
+NON DOMESTICHE € 133.267,89 € 214.836,16 € 348.104,04 21%
+TOTALE € 634.608,98 € 1.023029,32 € 1.657.638,30 100%
+Costi da ripartire: € 1.657.638,30 100% UD copertura costi fissi € 501.341,09 79%
+Quota Costi Fissi € 634.608,98 38,28% UD copertura costi variabili € 808.193,16 79%
+Quota Costi Variabili € 1.023.029,32 61,72% UND copertura costi fissi € 133.267,89 21%
+UND copertura costi variab. € 214.836,16 21%
+8
+----- pagina 8, tabella 1 (25 righe) -----
+La ripartizione dei costi tra utenze domestiche e non domestiche è rimasta invariata sino |  |  |  |  |  |  |  |  | 
+all’anno 2022. A seguito della chiusura di alcune attività produttive dovute alla crisi |  |  |  |  |  |  |  |  | 
+economica determinata dall’emergenza sanitaria, si è registrata la riduzione di un punto |  |  |  |  |  |  |  |  | 
+percentuale sul totale delle superfici delle utenze non domestiche, ragione per cui è stato |  |  |  |  |  |  |  |  | 
+necessario apportare delle modifiche alla ripartizione dei costi tra utenze domestiche e non |  |  |  |  |  |  |  |  | 
+domestiche per l’anno 2022. La percentuale è stata parametrata applicando alla superfici |  |  |  |  |  |  |  |  | 
+delle utenze non domestiche i coefficienti di produttività dei rifiuti (kc e kd) previsti dal DPR |  |  |  |  |  |  |  |  | 
+159/99. |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  | 
+Dopo tale intervento non sono state apportate variazioni ai coefficienti di produttività dei |  |  |  |  |  |  |  |  | 
+rifiuti. |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  | 
+Di seguito la ripartizione dei costi per l’anno 2026: |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  | 
+PEF 2026 |  | COSTI FISSI |  | COSTI VARIABILI |  | TOTALE |  | % | 
+DOMESTICHE |  | € 501.341,09 |  | € 808.193,16 |  | € 1.128.109,73 |  | 79% | 
+NON DOMESTICHE |  | € 133.267,89 |  | € 214.836,16 |  | € 348.104,04 |  | 21% | 
+TOTALE |  | € 634.608,98 |  | € 1.023029,32 |  | € 1.657.638,30 |  | 100% | 
+ |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  | 
+Costi da ripartire: | € 1.657.638,30 |  | 100% |  | UD copertura costi fissi |  | € 501.341,09 |  | 79%
+Quota Costi Fissi | € 634.608,98 |  | 38,28% |  | UD copertura costi variabili |  | € 808.193,16 |  | 79%
+Quota Costi Variabili | € 1.023.029,32 |  | 61,72% |  | UND copertura costi fissi |  | € 133.267,89 |  | 21%
+ |  |  |  |  | UND copertura costi variab. |  | € 214.836,16 |  | 21%
+===== pagina 9: testo =====
+CCOOMMUUNNEE DDII OOYYAACCEE -- PPrroott 00000033557711 ddeell 2200//0077//22002266 TTiitt 11 CCll FFaasscc
+UNITĖ DES COMMUNES VALDÔTAINES GRAND-COMBIN
+_____________________________________________________________________
+5 CALCOLO TARIFFE
+5.1 TARIFFE calcolate con metodo DPR 158/99
+Il D.P.R. n. 158 del 1999, definisce “l’insieme dei criteri e delle condizioni che devono
+essere rispettati per la determinazione della tariffa da parte degli enti locali”, in modo da
+“coprire tutti i costi afferenti al servizio di gestione dei rifiuti urbani”.
+Il metodo, pertanto, è costituito da un complesso di regole, metodologie e prescrizioni per
+determinare, da un lato, i costi del servizio di gestione e, dall’altro, l’intera struttura tariffaria
+applicabile alle varie categorie di utenza, in maniera tale che il gettito che ne deriva copra
+tutti i costi del servizio.
+Il metodo normalizzato del Decreto prevede l’applicazione di coefficienti di produttività che
+vengono proposti in tre categorie minimo, medio e massimo.
+La legge 27 dicembre 2013, n. 147, all’art. 1, comma 652, aveva previsto la possibilità di
+applicare dei coefficienti di produttività quantitativa e qualitativa di rifiuti inferiori ai minimi o
+superiori ai massimi indicati del 50 per cento.
+Il comma 38 della legge 27 dicembre 2017, n. 205 (Finanziaria 2018) ha esteso per il 2018
+la facoltà per i Comuni di adottare, nel calcolo della quota variabile della tariffa delle utenze
+domestiche, nonché della quota fissa e di quella variabile delle utenze non domestiche,
+valori dei coefficienti Kb, Kc e Kd inferiori fino al 50% dei limiti minimi o superiori fino al
+50% dei limiti massimi previsti dal citato DPR 158/1999.
+L’art. 57bis della legge 157/2020 stabilisce che la possibilità di derogare ai coefficienti
+dettati dal DPR158/1999 viene istituzionalizzata come sistema e la sua applicabilità è
+rimessa alla decisione di ARERA. Tale articolo prevede una modifica al comma 652 della
+legge 147/2013 che riporta: “per gli anni a decorrere dal 2014 e fino a diversa
+regolamentazione disposta dall’ARERA….”
+In virtù di tale deroga, è stato possibile mantenere la stessa articolazione dei coefficienti
+utilizzati a partire dal 2017.
+Applicando il metodo normalizzato vengono individuate le tariffe per le utenze domestiche
+e non domestiche.
+Per quanto attiene alle utenze non domestiche, l’Unité des Communes valdôtaines Grand-
+Combin ha sempre applicato i coefficienti minimi per tutte le categorie di attività.
+Per assicurare che le tariffe così calcolate permettano la copertura dei costi individuati dal
+PEF, è stato simulato il calcolo del dovuto sul singolo Comune inserendo nel software
+gestionale le tariffe individuate e si è ottenuta la conferma della copertura dei costi come
+descritto nel PEF. Pertanto, il prospetto che segue, riassume il riparto dei costi tra i Comuni
+del comprensorio.
+9
+----- pagina 9, tabella 1 (26 righe) -----
+Il metodo normalizzato del Decreto prevede l’applicazione di coefficienti di produttività che
+vengono proposti in tre categorie minimo, medio e massimo.
+La legge 27 dicembre 2013, n. 147, all’art. 1, comma 652, aveva previsto la possibilità di
+applicare dei coefficienti di produttività quantitativa e qualitativa di rifiuti inferiori ai minimi o
+superiori ai massimi indicati del 50 per cento.
+Il comma 38 della legge 27 dicembre 2017, n. 205 (Finanziaria 2018) ha esteso per il 2018
+la facoltà per i Comuni di adottare, nel calcolo della quota variabile della tariffa delle utenze
+domestiche, nonché della quota fissa e di quella variabile delle utenze non domestiche,
+valori dei coefficienti Kb, Kc e Kd inferiori fino al 50% dei limiti minimi o superiori fino al
+50% dei limiti massimi previsti dal citato DPR 158/1999.
+L’art. 57bis della legge 157/2020 stabilisce che la possibilità di derogare ai coefficienti
+dettati dal DPR158/1999 viene istituzionalizzata come sistema e la sua applicabilità è
+rimessa alla decisione di ARERA. Tale articolo prevede una modifica al comma 652 della
+legge 147/2013 che riporta: “per gli anni a decorrere dal 2014 e fino a diversa
+regolamentazione disposta dall’ARERA….”
+In virtù di tale deroga, è stato possibile mantenere la stessa articolazione dei coefficienti
+utilizzati a partire dal 2017.
+Applicando il metodo normalizzato vengono individuate le tariffe per le utenze domestiche
+e non domestiche.
+Per quanto attiene alle utenze non domestiche, l’Unité des Communes valdôtaines Grand-
+Combin ha sempre applicato i coefficienti minimi per tutte le categorie di attività.
+Per assicurare che le tariffe così calcolate permettano la copertura dei costi individuati dal
+PEF, è stato simulato il calcolo del dovuto sul singolo Comune inserendo nel software
+gestionale le tariffe individuate e si è ottenuta la conferma della copertura dei costi come
+descritto nel PEF. Pertanto, il prospetto che segue, riassume il riparto dei costi tra i Comuni
+===== pagina 10: testo =====
+CCOOMMUUNNEE DDII OOYYAACCEE -- PPrroott 00000033557711 ddeell 2200//0077//22002266 TTiitt 11 CCll FFaasscc
+UNITĖ DES COMMUNES VALDÔTAINES GRAND-COMBIN
+_____________________________________________________________________
+COMUNI Percentuale di Riparto
+ALLEIN 3,69%
+BIONAZ 4,56%
+DOUES 8,84%
+ETROUBLES 11,48%
+GIGNOD 23,04%
+OLLOMONT 7,35%
+OYACE 3,10%
+ROISAN 11,47%
+SAINT-RHEMY-EN-BOSSES 10,57%
+SAINT-OYEN 5,13%
+VALPELLINE 10,80%
+TOTALE 100,00%
+Tale previsione deriva dall’applicazione delle tariffe dettagliate nelle pagine seguenti e
+applicate alle utenze della banca dati aggiornata a giugno 2026. Si precisa che la
+previsione elaborata sarà oggetto di ulteriori aggiornamenti
+5.1.1 Utenza domestiche (DOM)
+Coefficienti 2026
+Nucleo familiare
+Ka Kb PF PV
+vani accessori 0,84 0 0,66333 €
+Utenze domestiche con 1 componenti 0,84 0,60 0,66333 € 74,39929 €
+Utenze domestiche con 2 componenti 0,98 1,40 0,77389 € 173,59834 €
+Utenze domestiche con 3 componenti 1,08 1,80 0,85286 € 223,19786 €
+Utenze domestiche con 4 componenti 1,16 2,20 0,91603 € 272,79738 €
+Utenze domestiche con 5 componenti 1,24 2,90 0,97921 € 359,59655 €
+Utenze domestiche con 6 o più componenti 1,30 3,40 1,02659 € 421,59596 €
+10
+----- pagina 10, tabella 1 (13 righe) -----
+COMUNI | Percentuale di Riparto
+ALLEIN | 3,69%
+BIONAZ | 4,56%
+DOUES | 8,84%
+ETROUBLES | 11,48%
+GIGNOD | 23,04%
+OLLOMONT | 7,35%
+OYACE | 3,10%
+ROISAN | 11,47%
+SAINT-RHEMY-EN-BOSSES | 10,57%
+SAINT-OYEN | 5,13%
+VALPELLINE | 10,80%
+TOTALE | 100,00%
+----- pagina 10, tabella 2 (6 righe) -----
+
+Tale previsione deriva dall’applicazione delle tariffe dettagliate nelle pagine seguenti e
+applicate alle utenze della banca dati aggiornata a giugno 2026. Si precisa che la
+previsione elaborata sarà oggetto di ulteriori aggiornamenti
+
+
+----- pagina 10, tabella 3 (9 righe) -----
+Nucleo familiare | Coefficienti |  | 2026 | 
+ | Ka | Kb | PF | PV
+vani accessori | 0,84 | 0 | 0,66333 € | 
+Utenze domestiche con 1 componenti | 0,84 | 0,60 | 0,66333 € | 74,39929 €
+Utenze domestiche con 2 componenti | 0,98 | 1,40 | 0,77389 € | 173,59834 €
+Utenze domestiche con 3 componenti | 1,08 | 1,80 | 0,85286 € | 223,19786 €
+Utenze domestiche con 4 componenti | 1,16 | 2,20 | 0,91603 € | 272,79738 €
+Utenze domestiche con 5 componenti | 1,24 | 2,90 | 0,97921 € | 359,59655 €
+Utenze domestiche con 6 o più componenti | 1,30 | 3,40 | 1,02659 € | 421,59596 €

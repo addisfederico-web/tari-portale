@@ -1,0 +1,42 @@
+===== pagina 1: testo =====
+Indice dei fogli e legenda celle di compilazione
+Fogli INPUT Foglio Breve descrizione dei contenuti Fogli OUTPUT Foglio Breve descrizione dei contenuti
+IN_Anagrafica Anagrafica gestori e ambito tariffario CK Calcolo dei costi di capitale per il periodo 2026-2029
+IN_Par Scelta dello schema regolatorio e definizione coefficienti Xa, Ka, CRIa, b, R1 Fogli di calcolo CKRD C l'a a n lc nu o a lo li t d à e 2 i 0 c 2 o 6 sti di capitale attribuibil alla raccolta differenziata per
+IN_BIL_Gest_24 Inserimento dei dati del Bilancio d'esercizio dei gestori relativi all'anno 2024 T_ante_detr.4.5 C de a t l r c a o z l i o o n d i e d ll i e c u c i o a m ll p .a o rt n 4 e . n 5 t i d d e i l l c a o d st e o l i d b e e l r a P E 3 F 9 e 7/ d 20 e 2 l 5 li / m R i / t r e if di crescita ante
+IN_BIL_Gest_25 Inserimento dei dati del Bilancio d'esercizio dei gestori relativi all'anno 2025 T_post_detr.4.5 C de a t l r c a o z l i o o n d i e d ll i e c u c i o a m ll p 'a o rt n . e 4 n .5 t i d d e i l c la o s d t e o l i d b e e l r P a E 3 F 9 e 7 / d 2 e 0 l 2 l 5 im /R it / e ri f di crescita post
+IN_BIL_Com_24 I 2 n 0 s 2 e 4 rimento dei dati del Bilancio d'esercizio del Comune (laddove il Comune svolga attività di gestione) relativi all'anno Output PEF ModPEF MTR-3 2026-2029 compilato con i risultati del calcolo
+IN_BIL_Com_25 I 2 n 0 s 2 e 5 rimento dei dati del Bilancio d'esercizio del Comune (laddove il Comune svolga attività di gestione) relativi all'anno PEF ambiti tariffari PEFUni_Dettagli I r n e d d i a c t a to zi o a n i e se d n e si l d to e t l a l'a le rt e ic n o t l r o a t 3 e 1 t .2 a r d if e fa l r M ie T p R- e 3 r ambito tariffario in caso di PEF
+IN_CTS_CTR_RC Inserimento dei costi CTR e CTS 2024 e 2025 e calcolo conguaglio RCimp art 19.1 lettera g) MTR-3 Parametri MTR-3 Tabelle I d n i f l c a a zi l o co ne lo , Vite utili e deflatori degli investimenti di cui al MTR-3 utilizzate nel tool
+IN_RC_ANT I e n f s f e e r t i t m iv e a n m to e n d t e e l l s e o c st o e m nu p t o i n n e e l n le ti m di e a d n e t s ic im ip e a a zi n o n n u e a v li a tà lo a ri i z z fi a n t i e d n e e l c lle a l a c n o n lo u a d l e it i à c 2 o 0 n 2 g 4 u e a g 2 l 0 i 2 e 5 d e e l I l n e s e p r o im ste e n re to tt i d fi e c i a c ti o v s e ti Foglio di controllo Riepilogo CHECK Segnalazione di eventuali errori di compilazione del tool
+Inserimento dati di Input IN_RC_CO_INC I e n f s f e e r t i t m iv e a n m to e n d t e e l l s e o c st o e m nu p t o i n n e e l n le ti m pr e e d v e is s i i o m n e a l a i i n n n c u e a n l t it iv à a a n i t f i i n v i a d lo e r l i z c z a a l t c e o n lo e l d le e a i c n o n n u g a u lit a à g 2 li 0 e 2 4 d e e l l 2 e 0 p 25 o s e te I n re se tt r i i f m ic e a n ti t v o e dei costi
+IN_Cespiti Inserimento dei Cespiti
+IN_LIC_RCSlic I c n o se n r g im ua e g n l t i o o d p e e l r l e a g Im gi m or o n b a i m liz e za n z to io d ni e i i n p c a o ra rs m o e re t l r
+----- pagina 1, tabella 1 (27 righe) -----
+Indice dei fogli e legenda celle di compilazione |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  | 
+ | Fogli INPUT | Foglio | Breve descrizione dei contenuti |  | Fogli OUTPUT | Foglio | Breve descrizione dei contenuti | 
+ |  | IN_Anagrafica | Anagrafica gestori e ambito tariffario |  | Fogli di calcolo | CK | Calcolo dei costi di capitale per il periodo 2026-2029 | 
+ |  | IN_Par | Scelta dello schema regolatorio e definizione coefficienti Xa, Ka, CRIa, b, R1 |  |  | CKRD | Calcolo dei costi di capitale attribuibil alla raccolta differenziata per⏎l'annualità 2026 | 
+ |  | IN_BIL_Gest_24 | Inserimento dei dati del Bilancio d'esercizio dei gestori relativi all'anno 2024 |  |  | T_ante_detr.4.5 | Calcolo delle componenti di costo del PEF e del limite di crescita ante⏎detrazioni di cui all.art 4.5 della delibera 397/2025/R/rif | 
+ |  | IN_BIL_Gest_25 | Inserimento dei dati del Bilancio d'esercizio dei gestori relativi all'anno 2025 |  |  | T_post_detr.4.5 | Calcolo delle componenti di costo del PEF e del limite di crescita post⏎detrazioni di cui all'art. 4.5 della delibera 397/2025/R/rif | 
+ |  | IN_BIL_Com_24 | Inserimento dei dati del Bilancio d'esercizio del Comune (laddove il Comune svolga attività di gestione) relativi all'anno⏎2024 |  | Output | PEF | ModPEF MTR-3 2026-2029 compilato con i risultati del calcolo | 
+ |  | IN_BIL_Com_25 | Inserimento dei dati del Bilancio d'esercizio del Comune (laddove il Comune svolga attività di gestione) relativi all'anno⏎2025 |  | PEF ambiti tariffari | PEFUni_Dettagli | Indicazione del totale entrate tariffarie per ambito tariffario in caso di PEF⏎redatto ai sensi dell'articolo 31.2 del MTR-3 | 
+ |  | IN_CTS_CTR_RC | Inserimento dei costi CTR e CTS 2024 e 2025 e calcolo conguaglio RCimp art 19.1 lettera g) MTR-3 |  | Parametri MTR-3 | Tabelle | Inflazione, Vite utili e deflatori degli investimenti di cui al MTR-3 utilizzate nel tool⏎di calcolo | 
+ |  | IN_RC_ANT | Inserimento delle componenti di anticipazione valorizzate nelle annualità 2024 e 2025 e Inserimento dei costi⏎effettivamente sostenuti nelle medesime annualità ai fini del calcolo dei conguagli e delle poste rettificative |  | Foglio di controllo | Riepilogo CHECK | Segnalazione di eventuali errori di compilazione del tool | 
+ | Inserimento dati di Input | IN_RC_CO_INC | Inserimento delle componenti previsionali incentivanti valorizzate nelle annualità 2024 e 2025 e Inserimento dei costi⏎effettivamente sostenuti nelle medesime annualità ai fini del calcolo dei conguagli e delle poste rettificative |  |  |  |  | 
+ |  | IN_Cespiti | Inserimento dei Cespiti |  |  |  |  | 
+ |  | IN_LIC_RCSlic | Inserimento delle Immobilizzazioni in corso relative al periodo 2026-2029; Inserimento delle Rlic 2022 e 2023 ai fini del⏎conguaglio per aggiornamento dei parametri finanziari |  |  |  |  | 
+ |  | IN_RCwacc&S,lic | Inserimento delle componenti di costo di uso del capitale valorizzate per il periodo 2026-2029 ai fini del calcolo del⏎conguaglio per aggiornamento dei parametri finanziari |  |  |  |  | 
+ |  | IN_COexp_RC_T | Inserimento dei Costi previsionali,dei conguagli e dell'IVA indetraibile, costi per attività esterne al ciclo RU |  |  |  |  | 
+ |  | Rett_Ta-1 | Inserimento di Rettifiche sulle Entrate Tariffarie dell'anno a-1 in caso di passaggio a tariffa corrrispettiva tra l'anno a e⏎l'anno a-1 |  |  |  |  | 
+ |  | IN_Detr 4.5 del_397 | Inserimento delle detrazioni di cui all'art. 4.5 della deliberazione 397/2025/R/rif |  |  |  |  | 
+ |  | IN_Rimd | Rimodulazione delta (∑Ta-∑Tmax) o istanza art.4 MTR-3, Recupero delta (∑Ta-∑Tmax) anni successivi |  |  |  |  | 
+ |  | IN_Calcolo H | I d n e se fi r n im izi e o n n t e o d d e a g t l i i d o i b in ie p t u ti t v A i 2 R 0si2 , A 8 R es c2_0si 2 e 9 CRDsc_si ai fini della verifica del raggiungimento degli obiettivi 2026 e della |  |  |  |  | 
+LEGENDA⏎Cella compilabile per inserimento di dati di input o scelta delle opzioni da menu a tendina |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  | 
+ |  | Cella non compilabile che accoglie formule e intestazioni/descrizioni di voci e componenti |  |  |  |  |  | 
+ |  | Cella non compilabile |  |  |  |  |  | 
+ |  |  |  |  |  |  |  | 
+----- pagina 1, tabella 2 (1 righe) -----
+Compilazione corretta⏎0,85 | Compilazione errata⏎0.85

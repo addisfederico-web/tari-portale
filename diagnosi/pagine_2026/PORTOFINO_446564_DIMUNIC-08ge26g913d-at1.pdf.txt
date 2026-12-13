@@ -1,0 +1,60 @@
+===== pagina 1: testo =====
+Comune di Portofino TARI 2026
+Simulazione TARI comma 651 2026_01 Legge 147/2013
+LISTINO TARI comma 651
+(al NETTO di tasse e addizionali)
+Parte fissa Parte variabile
+categorie tariffa euro/ mq anno euro/anno
+D01. Abitazioni 1 componente familiare € 0 ,50977 € 3 8,42346
+D02. Abitazioni 2 componenti familiari € 0 ,59473 € 9 5,98960
+D03. Abitazioni 3 componenti familiari € 0 ,65542 € 1 09,78130
+D04. Abitazioni 4 componenti familiari € 0 ,70397 € 1 32,40500
+D05. Abitazioni 5 componenti familiari € 0 ,75252 € 1 66,85838
+D06. Abitazioni 6 o più componenti familiari € 0 ,78893 € 1 95,62706
+N01. Uffici della Pubblica Amministrazione, musei, biblioteche, scuole, associazioni, luoghi di culto € 1 ,31319 € 1 ,73350
+N02. Campeggi, € 2 ,54074 € 3 ,68860
+N03. Specchi acquei-Gravitelli-stabilimenti balneari € 2 ,28438 € 3 ,44632
+N04. Esposizioni, autosaloni € 1 ,81300 € 2 ,79682
+N05. Alberghi con ristorante € 4 ,82259 € 7 ,24390
+N06. Alberghi senza ristorante € 2 ,90081 € 4 ,34104
+N07. Case di cura e riposo € 3 ,62601 € 6 ,77334
+N08. Uffici e agenzie € 4 ,09739 € 6 ,16361
+N09. Banche, Istituti di credito e Studi professionali € 2 ,10308 € 3 ,16796
+N10. Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli € 4 ,02487 € 6 ,04431
+N11. Edicola, farmacia, tabaccaio, plurilicenze € 5 ,51153 € 8 ,25128
+N12. Attività artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista parrucchiere) € 2 ,58862 € 3 ,93175
+N13. Carrozzeria, autofficina, elettrauto € 3 ,77105 € 5 ,64666
+N14. Attività industriali con capannoni di produzione € 2 ,39317 € 4 ,99053
+N15. Attività artigianali di produzione beni specifici € 2 ,40393 € 2 ,99581
+N16. Ristoranti, trattorie osterie, pizzerie, Agriturismi solo ristorazione € 2 4,30640 € 3 5,80659
+N17. Bar, caffè, pasticceria € 1 9,96299 € 2 9,19032
+N18. Supermercato, pane e pasta, macelleria, salumi e formaggi, generi alimentari € 8 ,62990 € 1 2,95683
+N19. Plurilicenze alimentari e/o miste € 9 ,46388 € 1 4,18956
+N20. Ortofrutta, pescherie, fiori e piante € 2 6,46986 € 3 8,94340
+N21. Discoteche, night club, sale scommesse € 6 ,92567 € 1 0,39198
+----- pagina 1, tabella 1 (41 righe) -----
+Comune di Portofino TARI 2026⏎Simulazione TARI comma 651 2026_01 Legge 147/2013⏎LISTINO TARI comma 651⏎(al NETTO di tasse e addizionali) |  | 
+categorie tariffa | Parte fissa⏎euro/ mq anno | Parte variabile⏎euro/anno
+D01. Abitazioni 1 componente familiare | € 0 ,50977 | € 3 8,42346
+D02. Abitazioni 2 componenti familiari | € 0 ,59473 | € 9 5,98960
+D03. Abitazioni 3 componenti familiari | € 0 ,65542 | € 1 09,78130
+D04. Abitazioni 4 componenti familiari | € 0 ,70397 | € 1 32,40500
+D05. Abitazioni 5 componenti familiari | € 0 ,75252 | € 1 66,85838
+D06. Abitazioni 6 o più componenti familiari | € 0 ,78893 | € 1 95,62706
+N01. Uffici della Pubblica Amministrazione, musei, biblioteche, scuole, associazioni, luoghi di culto | € 1 ,31319 | € 1 ,73350
+ |  | 
+ |  | 
+N02. Campeggi, | € 2 ,54074 | € 3 ,68860
+N03. Specchi acquei-Gravitelli-stabilimenti balneari | € 2 ,28438 | € 3 ,44632
+N04. Esposizioni, autosaloni | € 1 ,81300 | € 2 ,79682
+N05. Alberghi con ristorante | € 4 ,82259 | € 7 ,24390
+N06. Alberghi senza ristorante | € 2 ,90081 | € 4 ,34104
+N07. Case di cura e riposo | € 3 ,62601 | € 6 ,77334
+ |  | 
+N08. Uffici e agenzie | € 4 ,09739 | € 6 ,16361
+N09. Banche, Istituti di credito e Studi professionali | € 2 ,10308 | € 3 ,16796
+N10. Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e altri beni durevoli | € 4 ,02487 | € 6 ,04431
+N11. Edicola, farmacia, tabaccaio, plurilicenze | € 5 ,51153 | € 8 ,25128
+ |  | 
+ |  | 
+N12. Attività artigianali tipo botteghe (falegname, idraulico, fabbro, elettricista parrucchiere) | € 2 ,58862 | € 3 ,93175

@@ -1,0 +1,39 @@
+===== pagina 1: testo =====
+COMUNE DI FORMICOLA
+PROVINCIA DI CASERTA
+Via Morisani, 37 – 0823 1990454 UFF. FINANZIARIO
+PEC: protocollo.formicola@asmepec.it
+SETTORE FINANZIARIO
+TARIFFE UTENZE DOMESTICHE ANNO 2026
+Metodo monomia
+Allegato B
+Codice Tipo Descrizione TARIFFA 2026
+1 Domestica UTENZE DOMESTICHE OCCUPANTE 1 1,86
+2 Domestica UTENZE DOMESTICHE OCCUPANTI 2 1,98
+3 Domestica UTENZE DOMESTICHE OCCUPANTI 3 2,23
+4 Domestica UTENZE DOMESTICHE OCCUPANTI 4 2,48
+5 Domestica UTENZE DOMESTICHE OCCUPANTI 5 3,22
+6 Domestica UTENZE DOMESTICHE OCCUPANTI 6 4,21
+11 Domestica PERTINENZE OCCUPANTE 1 1,86
+12 Domestica PERTINENZE OCCUPANTI 2 1,98
+13 Domestica PERTINENZE OCCUPANTI 3 2,23
+14 Domestica PERTINENZE OCCUPANTI 4 2,48
+15 Domestica PERTINENZE OCCUPANTI 5 3,22
+16 Domestica PERTINENZE OCCUPANTI 6 4,21
+Formicola, 15 Luglio 2026
+Il Responsabile del Servizio Finanziario
+F.to Dott. Marco Migliaccio
+----- pagina 1, tabella 1 (13 righe) -----
+ | Codice |  |  | Tipo |  |  | Descrizione |  |  | TARIFFA 2026 | 
+1 |  |  | Domestica |  |  | UTENZE DOMESTICHE OCCUPANTE 1 |  |  | 1,86 |  | 
+2 |  |  | Domestica |  |  | UTENZE DOMESTICHE OCCUPANTI 2 |  |  | 1,98 |  | 
+3 |  |  | Domestica |  |  | UTENZE DOMESTICHE OCCUPANTI 3 |  |  | 2,23 |  | 
+4 |  |  | Domestica |  |  | UTENZE DOMESTICHE OCCUPANTI 4 |  |  | 2,48 |  | 
+5 |  |  | Domestica |  |  | UTENZE DOMESTICHE OCCUPANTI 5 |  |  | 3,22 |  | 
+6 |  |  | Domestica |  |  | UTENZE DOMESTICHE OCCUPANTI 6 |  |  | 4,21 |  | 
+11 |  |  | Domestica |  |  | PERTINENZE OCCUPANTE 1 |  |  | 1,86 |  | 
+12 |  |  | Domestica |  |  | PERTINENZE OCCUPANTI 2 |  |  | 1,98 |  | 
+13 |  |  | Domestica |  |  | PERTINENZE OCCUPANTI 3 |  |  | 2,23 |  | 
+14 |  |  | Domestica |  |  | PERTINENZE OCCUPANTI 4 |  |  | 2,48 |  | 
+15 |  |  | Domestica |  |  | PERTINENZE OCCUPANTI 5 |  |  | 3,22 |  | 
+16 |  |  | Domestica |  |  | PERTINENZE OCCUPANTI 6 |  |  | 4,21 |  | 

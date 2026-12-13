@@ -1,0 +1,261 @@
+===== pagina 53: testo =====
+Comune di Zoagli
+TARI ANNO 2026-2029- PIANO ECONOMICO FINANZIARIO DELIBERAZIONE ARERA 397/2025
+PEF 2026-2029
+2026 2027 2028 2029
+Comune di Zoagli Comune di Zoagli Comune di Zoagli Comune di Zoagli
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT - - - - - - - - - - - -
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - 66.694 66.694 - 61.791 61.791 - 61.791 61.791 - 61.791 61.791
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR - - - - - - - - - - - -
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b - - - - - - - - - - - -
+Proventi della vendita di materiale ed energia derivante da rifiuti AR - - - - - - - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc - - - - - - - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) - - - - - - - - - - - -
+Componente a conguaglio relativa ai costi variabili RCtotTV - - 2 83- 2 83 - - - - - - - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - 2 83- 2 83 - - - - - - - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 6 .669 6 .669 6 .179 6 .179 6 .179 6 .179 6 .179 6 .179
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif - 73.080 73.080 - 67.970 67.970 - 67.970 67.970 - 67.970 67.970
+Costi dell’attività di spazzamento e di lavaggio CSL - - - - - - - - - - - -
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC - 27.943 27.943 - 22.115 22.115 - 22.115 22.115 - 22.115 22.115
+Costi generali di gestione CGG - 7 .226 7 .226 - 8 .804 8 .804 - 8 .804 8 .804 - 8 .804 8 .804
+Costi relativi alla quota di crediti inesigibili CCD - - - - - - - - - - - -
+Altri co
+===== pagina 54: testo =====
+Comune di Zoagli
+TARI ANNO 2026-2029- PIANO ECONOMICO FINANZIARIO DELIBERAZIONE ARERA 397/2025
+GF ambiente S.r.l.
+Azienda certificata ISO 9001:2015 Sede di Bologna: Via della Corte,2
+40012 Calderara di Reno (BO)
+Tel. (051)726291 Fax (051)726293
+[25] info@gfambiente.it – www.gfambiente.it
+Verifica del limite di crescita
+rpiacoefficiente
+di recupero di produttività Xa
+coeff. Potenziamento del servizio Ka
+coeff. per recupero inflazione CRIa
+Parametro per la determinazione del limite alla crescita delle tariffe ρ
+(1+ρ)
+∑Ta
+∑TVa-1
+∑TFa-1
+∑Ta-1
+∑T/ ∑T a a-1
+∑T (entrate tariffarie massime applicabili nel rispetto del limite di crescita) max
+delta (∑T-∑T ) a max
+TVa dopo distribuzione delta (∑Ta-∑Tmax)
+TFa dopo distribuzione delta (∑Ta-∑Tmax)
+Ta=TVa+TFa dopo distribuzione delta (∑Ta-∑Tmax)
+Detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 - parte variabile
+Detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 - parte fissa
+∑TV totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al comma 4.5 Determina 1/DTAC/2025 a
+∑TF totale delle entrate tariffarie relative alle componenti di costo fisso dopo le detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 a
+Totale entrate tariffarie dopo le detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025
+Attività esterne Ciclo integrato RU
+QUALITA'
+Macro Indicatore R1
+R1 a
+Classe R1a
+Obiettivo R1a+2
+Classe obiettivo R1a+2
+Macro Indicatore R2
+R2a
+Classe R2a
+Obiettivo R2a+2
+Obiettivo R2a+2
+Calcolo H di partenza determinato dal PEF 2024-2025 aggiornamento
+agg AR sc_si di partenza
+agg CRD sc_si di partenza
+H di partenza
+Classe di partenza
+H Target 2024
+Classe target 2024
+Calcolo H effettivo
+agg AR sc_si effettivo
+agg CRD sc_si effettivo
+H effettivo effettivo
+Classe H effettivo
+H target biennale da conseguire nell'anno a da verificare nel PEF a+2
+Classe H Target
+Riclassificazione H
+agg AR sc_si riclassificato
+agg CRD sc_si riclassificato
+H riclassificato a
+Componente , 𝐶𝑂𝑟𝑑𝑇𝑉𝑎
+-
+-
+-
+-
+73.080
+38.585
+1 11.665
+18.067
+1,9%
+0,00%
+0,00%
+0,00%
+1,90%
+1,0190
+111.665
+-
+-
+-
+-
+-
+-
+73.080
+38.585
+111.665
+-
+24.585
+73.080
+14.000
+87.080
+18.067
+-
+I
+0,10
+I
+-
+G
+0,10
+G
+-
+-
+0,0%
+I
+5,0%
+I
+-
+-
+0,0%
+I
+10,0%
+H
+-
+-
+0,0%
+-
+-
+-
+-
+-
+67.970
+34.536
+1 02.506
+17.904
+1,9%
+0,00%
+0,00%
+0,00%
+1,90%
+1,0190
+102.506
+73.080
+38.585
+111.665
+0,9180
+102.506
+-
+67.970
+34.536
+102.506
+-
+24.585
+67.970
+9 .951
+77.922
+17.904
+-
+I
+0,10
+I
+-
+G
+0,10
+G
+-
+-
+-
+-
+67.970
+34.536
+1 02.506
+17.904
+1,9%
+0,00%
+0,00%
+0,00%
+1,90%
+1,0190
+102.506
+67.970
+34.536
+102.506
+1,0000
+102.506
+-
+67.970
+34.536
+102.506
+-
+24.585
+67.970
+9 .951
+77.922
+17.904
+-
+I
+0,10
+I
+-
+G
+0,10
+G
+-
+-
+-
+-
+67.970
+34.536
+1 02.506
+17.904
+1,9%
+0,00%
+0,00%
+0,00%
+1,90%
+1,0190
+102.506
+67.970
+34.536
+102.506
+1,0000
+102.506
+-
+67.970
+34.536
+102.506
+-
+24.585
+67.970
+9 .951
+77.922
+17.904
+-
+I
+0,10
+I
+-
+G
+0,10
+G
+TABELLA 1 – PIANO ECONOMICO FINANZIARIO

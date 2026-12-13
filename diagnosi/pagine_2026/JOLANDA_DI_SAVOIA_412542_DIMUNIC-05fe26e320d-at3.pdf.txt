@@ -1,0 +1,156 @@
+===== pagina 1: testo =====
+All_B_ListinoTariffe_JolandaSavoia_26.xlsx
+IMPORTO DEL PIANO ECONOMICO/FINANZIARIO DELL'ANNO 2026
+importo da incassare 7 77.736 €
+% costi fissi 50,07%
+% costi variabili 49,93%
+parte fissa 3 89.447 €
+parte variabile 3 88.289 €
+% costi domestici 75,76%
+totale costi domestici 5 89.213 €
+costi domestici fissi 2 95.045 €
+costi domestici variabili 2 94.168 €
+% costi non domestici 24,24%
+totale costi non domestici 1 88.523 €
+costi non domestici fissi 9 4.402 €
+costi non domestici variabili 9 4.121 €
+TARIFFE 2026 QF QV
+Ka Kb
+UTENZA DOMESTICA (in euro/m2) (in euro/anno)
+1 residente 0,84 0,98 1,42391 148,71612
+2 residenti 0,98 1,67 1,66123 253,42441
+3 residenti 1,08 2,02 1,83074 306,53731
+4 residenti 1,16 2,46 1,96635 373,30781
+5 residenti 1,24 2,90 2,10196 440,07832
+6 o + residenti 1,30 3,40 2,20367 515,95389
+importi delle tariffe al netto dell’IVA e del tributo provinciale per l’esercizio delle funzioni di tutela,
+protezione ed igiene dell’ambiente, cosiddetta “addizionale provinciale”
+TARIFFE 2026 QF QV
+Kc Kd
+UTENZA NON DOMESTICA (in euro/m2) (in euro/m2)
+1 musei,bibliot,centri soc,assoc,luoghi di
+0,38 3,58 1,53616 1,67766
+culto
+2 campeggi, distributori carburanti, impianti
+0,67 5,60 2,70850 2,62427
+sporti
+3 aree scoperte operative 0,30 2,00 1,21276 0,93724
+4 esp., autosal.(autor.cinemat.mag. senza
+0,30 2,92 1,21276 1,36837
+vend. dire
+5 alberghi con ristorante 1,32 10,80 5,33615 5,06110
+6 alberghi senza ristorante 0,80 7,49 3,23403 3,50997
+7 case cura,riposo,comunita
+1,17 9,00 4,72976 4,21758
+residen,caserma convitto
+8 uffici,agenzie,studi
+1,13 9,30 4,56806 4,35817
+profes,ambulatorio,poliambula
+9 banche ed istituti di credito 1,45 9,30 5,86167 4,35817
+10 neg., abbigl.,calz,librer,cartol.,ferr,antiq.
+1,00 9,12 4,04253 4,27382
+11 edicola, farmacia, tabaccaio, plurilicenze
+1,10 12,45 4,44679 5,83432
+12 att. artig.
+0,72 7,45 2,91062 3,49122
+botteghe(faleg.,idra.,fabbro,elettr.)
+1
+Comune di Jolanda di Savoia Prot. n. 0005935 del 14-07-2026
+----- pagina 1, tabella 1 (14 righe) -----
+IMPORTO DEL PIANO ECONOMICO/FINANZIARIO DELL'ANNO 2026 | 
+importo da incassare | 7 77.736 €
+% costi fissi | 50,07%
+% costi variabili | 49,93%
+parte fissa | 3 89.447 €
+parte variabile | 3 88.289 €
+% costi domestici | 75,76%
+totale costi domestici | 5 89.213 €
+costi domestici fissi | 2 95.045 €
+costi domestici variabili | 2 94.168 €
+% costi non domestici | 24,24%
+totale costi non domestici | 1 88.523 €
+costi non domestici fissi | 9 4.402 €
+costi non domestici variabili | 9 4.121 €
+----- pagina 1, tabella 2 (7 righe) -----
+TARIFFE 2026⏎UTENZA DOMESTICA |  | Ka | Kb | QF⏎(in euro/m2) | QV⏎(in euro/anno)
+1 | residente | 0,84 | 0,98 | 1,42391 | 148,71612
+2 | residenti | 0,98 | 1,67 | 1,66123 | 253,42441
+3 | residenti | 1,08 | 2,02 | 1,83074 | 306,53731
+4 | residenti | 1,16 | 2,46 | 1,96635 | 373,30781
+5 | residenti | 1,24 | 2,90 | 2,10196 | 440,07832
+6 | o + residenti | 1,30 | 3,40 | 2,20367 | 515,95389
+----- pagina 1, tabella 3 (13 righe) -----
+TARIFFE 2026⏎UTENZA NON DOMESTICA |  | Kc | Kd | QF⏎(in euro/m2) | QV⏎(in euro/m2)
+1 | musei,bibliot,centri soc,assoc,luoghi di⏎culto | 0,38 | 3,58 | 1,53616 | 1,67766
+2 | campeggi, distributori carburanti, impianti⏎sporti | 0,67 | 5,60 | 2,70850 | 2,62427
+3 | aree scoperte operative | 0,30 | 2,00 | 1,21276 | 0,93724
+4 | esp., autosal.(autor.cinemat.mag. senza⏎vend. dire | 0,30 | 2,92 | 1,21276 | 1,36837
+5 | alberghi con ristorante | 1,32 | 10,80 | 5,33615 | 5,06110
+6 | alberghi senza ristorante | 0,80 | 7,49 | 3,23403 | 3,50997
+7 | case cura,riposo,comunita⏎residen,caserma convitto | 1,17 | 9,00 | 4,72976 | 4,21758
+8 | uffici,agenzie,studi⏎profes,ambulatorio,poliambula | 1,13 | 9,30 | 4,56806 | 4,35817
+9 | banche ed istituti di credito | 1,45 | 9,30 | 5,86167 | 4,35817
+10 | neg., abbigl.,calz,librer,cartol.,ferr,antiq. | 1,00 | 9,12 | 4,04253 | 4,27382
+11 | edicola, farmacia, tabaccaio, plurilicenze | 1,10 | 12,45 | 4,44679 | 5,83432
+12 | att. artig.⏎botteghe(faleg.,idra.,fabbro,elettr.) | 0,72 | 7,45 | 2,91062 | 3,49122
+===== pagina 2: testo =====
+All_B_ListinoTariffe_JolandaSavoia_26.xlsx
+TARIFFE 2026 QF QV
+Kc Kd
+UTENZA NON DOMESTICA (in euro/m2) (in euro/m2)
+13 carrozzeria, autofficina, elettrauto 0,92 7,60 3,71913 3,56151
+14 attivita' industriali con capannoni di
+0,81 7,46 3,27445 3,49591
+produzione
+15 attivita' artigianali di produzione di beni
+0,76 7,20 3,07233 3,37407
+specif
+16 ristoranti, trattorie, osterie,
+2,76 27,50 11,15739 12,88706
+pizzerie,pub,mense
+17 bar, caffe, pasticceria, gelateria 2,75 23,50 11,11697 11,01257
+18 superm.,pane e pasta,macell.,salumi e
+1,78 18,20 7,19571 8,52889
+form.,alimen
+19 pluricenze alimentari e/o miste 1,78 16,50 7,19571 7,73223
+20 ortofrut,pescherie,fiori,piante,rosticc,pizza
+2,65 26,00 10,71272 12,18413
+tagl
+21 discoteche, night club, sale giochi, giostre
+1,61 13,45 6,50848 6,30294
+22 circoli ricreativi 1,30 10,00 5,25529 4,68620
+23 scuole private e pubbliche non statali,
+0,34 2,45 1,37446 1,14812
+municipio
+24 ingrosso frutta e verdura, magazzini frigo
+1,72 8,00 6,95316 3,74896
+25 occupazione temporanea vendita beni
+1,00 7,50 4,04253 3,51465
+durevoli
+26 occupazione temporanea vendita generi
+3,00 25,00 12,12760 11,71550
+alimentari
+27 comunita non residenziali, caserme senza
+0,56 2,05 2,26382 0,96067
+convitto
+importi delle tariffe al netto dell’IVA e del tributo provinciale per l’esercizio delle funzioni di tutela,
+protezione ed igiene dell’ambiente, cosiddetta “addizionale provinciale”
+2
+Comune di Jolanda di Savoia Prot. n. 0005935 del 14-07-2026
+----- pagina 2, tabella 1 (16 righe) -----
+TARIFFE 2026⏎UTENZA NON DOMESTICA |  | Kc | Kd | QF⏎(in euro/m2) | QV⏎(in euro/m2)
+13 | carrozzeria, autofficina, elettrauto | 0,92 | 7,60 | 3,71913 | 3,56151
+14 | attivita' industriali con capannoni di⏎produzione | 0,81 | 7,46 | 3,27445 | 3,49591
+15 | attivita' artigianali di produzione di beni⏎specif | 0,76 | 7,20 | 3,07233 | 3,37407
+16 | ristoranti, trattorie, osterie,⏎pizzerie,pub,mense | 2,76 | 27,50 | 11,15739 | 12,88706
+17 | bar, caffe, pasticceria, gelateria | 2,75 | 23,50 | 11,11697 | 11,01257
+18 | superm.,pane e pasta,macell.,salumi e⏎form.,alimen | 1,78 | 18,20 | 7,19571 | 8,52889
+19 | pluricenze alimentari e/o miste | 1,78 | 16,50 | 7,19571 | 7,73223
+20 | ortofrut,pescherie,fiori,piante,rosticc,pizza⏎tagl | 2,65 | 26,00 | 10,71272 | 12,18413
+21 | discoteche, night club, sale giochi, giostre | 1,61 | 13,45 | 6,50848 | 6,30294
+22 | circoli ricreativi | 1,30 | 10,00 | 5,25529 | 4,68620
+23 | scuole private e pubbliche non statali,⏎municipio | 0,34 | 2,45 | 1,37446 | 1,14812
+24 | ingrosso frutta e verdura, magazzini frigo | 1,72 | 8,00 | 6,95316 | 3,74896
+25 | occupazione temporanea vendita beni⏎durevoli | 1,00 | 7,50 | 4,04253 | 3,51465
+26 | occupazione temporanea vendita generi⏎alimentari | 3,00 | 25,00 | 12,12760 | 11,71550
+27 | comunita non residenziali, caserme senza⏎convitto | 0,56 | 2,05 | 2,26382 | 0,96067

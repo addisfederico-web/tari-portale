@@ -1,0 +1,140 @@
+===== pagina 3: testo =====
+- la deliberazione ARERA n. 386/2023/R/rif;
+- la deliberazione ARERA n. 133/2025/R/rif;
+- la deliberazione ARERA n. 355/2025/R/rif;
+- la deliberazione ARERA n. 397/2025/R/rif, recante l'approvazione del Metodo Tariffario Rifiuti
+(MTR-3) per il terzo periodo regolatorio 2026-2029;
+- la Determina ARERA n. 1/DTAC/2025;
+- la Determina del Direttore Generale di AGER Puglia n. 481 del 25 luglio 2026, con la quale è
+stato validato il Piano Economico Finanziario del servizio di gestione dei rifiuti urbani del Comune
+di Campi Salentina per il periodo regolatorio 2026-2029.
+VISTA la Deliberazione di Consiglio Comunale approvata nell'odierna seduta, di presa d'atto della
+determina del Direttore Generale dell'AGER Puglia n. 481 del 25 luglio 2026, avente ad oggetto la
+validazione del Piano Economico Finanziario per il Servizio Integrato di Gestione Rifiuti,
+relativamente agli anni 2026/2029, dal quale emerge costo complessivo riconosciuto per l’anno
+2026 di € 2.329.481 che, decurtato delle somme relative al trasferimento MIUR relativo alla Tari
+sugli edifici scolastici e del contributo erogato da Biorepack tramite Ager (€. 6.896) ed
+incrementato delle attività esterne al ciclo integrato RU (€. 8.438), ammonta ad € 2.331.024 così
+ripartita:
+COSTI FISSI €. 936.817
+COSTI VARIABILI €. 1.394.207
+RITENUTO pertanto di procedere all'approvazione delle tariffe della Tassa sui Rifiuti (TARI) per
+l'anno 2026, nel rispetto del Piano Economico Finanziario validato e della normativa vigente;
+CONSIDERATO CHE ai sensi dell’art. 6, comma 6 della delibera di ARERA n. 443/2019, “… i
+prezzi risultanti dal PEF finale validato dell’ETC costituiscono i prezzi massimi del servizio che
+possono essere applicati agli utenti dei servizi – e quindi assumono piena ed immediata efficacia –
+fino all’approvazione da parte dell’Autorità …”;
+DATO ATTO CHE:
+1) a norma dell’art. 4 del D.P.R. n. 158 del 27.04.1999 – Regolamento recante norme per la
+elaborazione del metodo normalizzato per definire la tariffa del servizio di gestione del ciclo dei
+rifiuti urbani – la tariffa deve essere articolata nelle fasce di utenza domestica e non domestica e
+l’ente locale deve, a tal fine, ripartire i costi da coprire attraverso la tariffa nelle due tipologie di
+utenza indicate;
+2) il metodo normalizzato indica che la ripartizione dei costi tra utenze domestiche e non
+domestiche deve essere fatta sulla base di dati “oggettivi” (ad es. sui rifiuti prodotti o i costi indotti)
+in modo da consentire una attribuzione certa tra le due macro categorie e che pertanto in mancanza
+di tali dati, si è optato di mantenere pressochè invariata la ripartizione degli anni passati (76,00%
+utenze domestiche, 24,00% utenze non domestiche);
+VISTA l'articolazione delle tariffe della Tassa sui Rifiuti (TARI) per l'anno 2026, determinata
+mediante l'applicazione dei coefficienti Ka, Kb, Kc e Kd previsti dal D.P.R. n. 158/1999, distinta
+per utenze domestiche e utenze non domestiche, come di seguito riportata:
+Delibera C.C. n. 38 del 
+===== pagina 4: testo =====
+UTENZE DOMESTICHE
+Tariffa
+Tariffa parte
+Tariffa Tariffa parte
+variabile
+parte fissa parte fissa variabile
+Componenti Ka Kb €/nucleo
+€/mq €/mq €/nucleo
+familiare
+familiare
+2025 2026
+2026
+2025
+1 0,81 1,12 1,03 1,10 162,00 184,74
+2 0,94 1,30 1,19 1,60 235,63 268,71
+3 1,02 1,41 1,3 1,80 265,09 302,3
+4 1,09 1,51 1,38 2,20 323,99 369,48
+5 1,10 1,52 1,4 2,61 384,37 438,34
+6 o più 1,06 1,47 1,35 2,89 425,61 485,36
+UTENZE NON DOMESTICHE
+Tariffa Tariffa Tariffa Tariffa
+Tariffa
+parte parte parte parte
+totale
+fissa fissa variabile variabile
+Categoria di attività Kc Kd
+€/mq
+€/mq €/mq €/mq €/mq
+2026
+2025 2026 2025 2026
+Musei, biblioteche, scuole, associazioni,
+luoghi di culto 0,63 1,34 1,22 5,50 1,64 1,89 3,11
+Cinematografi e teatri 0,47 1,00 0,91 4,12 1,22 1,42 2,33
+Autorimesse e magazzini senza alcuna
+vendita diretta 0,44 0,94 0,85 3,90 1,16 1,34 2,19
+Campeggi, distributori carburanti,
+impianti sportivi 0,74 1,58 1,44 6,55 1,95 2,25 3,69
+Stabilimenti balneari 0,59 1,26 1,15 5,20 1,55 1,79 2,94
+Esposizioni, autosaloni 0,57 1,21 1,11 5,04 1,50 1,73 2,84
+Alberghi con ristorante 1,41 3,00 2,7 9,81 2,92 3,37 6,07
+Alberghi senza ristorante 0,85 1,81 1,65 8,50 2,53 2,92 4,57
+Case di cura e riposo 1,09 2,32 2,12 9,62 2,86 3,31 5,43
+Ospedale 1,43 3,05 2,78 12,60 3,75 4,33 7,11
+Uffici, agenzie, studi professionali 1,17 2,49 2,27 10,30 3,06 3,54 5,81
+Banche ed istituti di credito 0,79 1,68 1,53 6,93 2,06 2,38 3,91
+Negozi abbigliamento, calzature, libreria,
+cartoleria, ferramenta, e altri beni
+durevoli 1,10 2,34 2,14 9,90 2,94 3,41 5,55
+edicola, farmacia, tabaccaio, plurilicenze 1,50 3,19 2,91 13,22 3,93 4,55 7,46
+Delibera C.C. n. 38 del 30/07/2026 4
+===== pagina 7: testo =====
+DELIBERA
+1. DI APPROVARE, per l’anno 2026, le tariffe della Tassa sui Rifiuti (TARI), sulla base del Piano
+Economico Finanziario validato da AGER Puglia, nelle misure riportate nel Piano Tariffario 2026
+che segue e che costituisce parte integrante e sostanziale del presente provvedimento:
+UTENZE DOMESTICHE
+Tariffa
+Tariffa parte
+Tariffa Tariffa parte
+variabile
+parte fissa parte fissa variabile
+Componenti Ka Kb €/nucleo
+€/mq €/mq €/nucleo
+familiare
+familiare
+2025 2026
+2026
+2025
+1 0,81 1,12 1,03 1,10 162,00 184,74
+2 0,94 1,30 1,19 1,60 235,63 268,71
+3 1,02 1,41 1,3 1,80 265,09 302,3
+4 1,09 1,51 1,38 2,20 323,99 369,48
+5 1,10 1,52 1,4 2,61 384,37 438,34
+6 o più 1,06 1,47 1,35 2,89 425,61 485,36
+UTENZE NON DOMESTICHE
+Tariffa Tariffa Tariffa Tariffa
+Tariffa
+parte parte parte parte
+totale
+fissa fissa variabile variabile
+Categoria di attività Kc Kd
+€/mq
+€/mq €/mq €/mq €/mq
+2026
+2025 2026 2025 2026
+Musei, biblioteche, scuole, associazioni,
+luoghi di culto 0,63 1,34 1,22 5,50 1,64 1,89 3,11
+Cinematografi e teatri 0,47 1,00 0,91 4,12 1,22 1,42 2,33
+Autorimesse e magazzini senza alcuna
+vendita diretta 0,44 0,94 0,85 3,90 1,16 1,34 2,19
+Campeggi, distributori carburanti,
+impianti sportivi 0,74 1,58 1,44 6,55 1,95 2,25 3,69
+Stabilimenti balneari 0,59 1,26 1,15 5,20 1,55 1,79 2,94
+Esposizioni, autosaloni 0,57 1,21 1,11 5,04 1,50 1,73 2,84
+Alberghi con ristorante 1,41 3,00 2,7 9,81 2,92 3,37 6,07
+Alberghi senza ristorante 0,85 1,81 1,65 8,50 2,53 2,92 4,57
+Case di cura e riposo 1,09 2,32 2,12 9,62 2,86 3,31 5,43
+Delibera C.C. n. 38 del 30/07/2026 7

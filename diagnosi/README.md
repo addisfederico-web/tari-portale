@@ -12,4 +12,4 @@
 | pagine_scansionate_oltre_limite_ocr | 1 |
 | scansione_lunga_oltre_limite_ocr | 1 |
 
-Dettaglio per file in `diagnosi_2026.csv`.
+Dettaglio per file in `diagnosi_2026.csv`; tabelle e testo delle pagine con le tariffe non lette in `pagine_2026/`.

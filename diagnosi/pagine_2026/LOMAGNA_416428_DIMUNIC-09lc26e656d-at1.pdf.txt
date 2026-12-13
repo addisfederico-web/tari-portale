@@ -1,0 +1,29 @@
+===== pagina 1: testo =====
+Comune di LOMAGNA
+0
+UTENZE DOMESTICHE
+Coefficiente Coefficiente
+attribuzione attribuzione QUOTA VARIABILE per
+Famiglie parte fissa parte variabile QUOTA FISSA PERSONA
+Ka Kb Euro/m2 Euro/ Persona
+Nord
+Famiglie di 1 componente 0,80 0,60 0,584240 25,59364
+Famiglie di 2 componenti 0,94 1,40 0,686490 59,71850
+Famiglie di 3 componenti 1,05 1,80 0,766820 76,78093
+Famiglie di 4 componenti 1,14 2,20 0,832550 93,84336
+Famiglie di 5 componenti 1,23 2,90 0,898270 123,70261
+Famiglie di 6 o più componenti 1,30 3,40 0,949390 145,03064
+ALLEGATO A DELIBERAZIONE C.C.
+TARIFFE TARI 2026
+----- pagina 1, tabella 1 (11 righe) -----
+UTENZE DOMESTICHE |  |  |  | 
+Famiglie | Coefficiente⏎attribuzione⏎parte fissa | Coefficiente⏎attribuzione⏎parte variabile | QUOTA FISSA | QUOTA VARIABILE per⏎PERSONA
+ | Ka | Kb | Euro/m2 | Euro/ Persona
+ | Nord |  |  | 
+Famiglie di 1 componente | 0,80 | 0,60 | 0,584240 | 25,59364
+Famiglie di 2 componenti | 0,94 | 1,40 | 0,686490 | 59,71850
+Famiglie di 3 componenti | 1,05 | 1,80 | 0,766820 | 76,78093
+Famiglie di 4 componenti | 1,14 | 2,20 | 0,832550 | 93,84336
+Famiglie di 5 componenti | 1,23 | 2,90 | 0,898270 | 123,70261
+Famiglie di 6 o più componenti | 1,30 | 3,40 | 0,949390 | 145,03064
+ |  |  |  | 

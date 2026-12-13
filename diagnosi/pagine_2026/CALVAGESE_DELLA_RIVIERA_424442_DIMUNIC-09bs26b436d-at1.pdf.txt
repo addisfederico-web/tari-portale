@@ -1,0 +1,179 @@
+===== pagina 1: testo =====
+TARI - Piano Economico Tariffario Anno 2026
+Piano Costi (modello MTR Arera)
+Comune di Calvagese
+Costi del/i gestore/i diverso/i dal Comunedel/i C C o o m sti u ne/i C i R c U lo ( T in O te T g PE ra F) to
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 2 9.663 - 2 9.663
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS 3 3.978 - 3 3.978
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 6 0.162 4 .253 6 4.415
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 50.815 - 1 50.815
+C C C o o o s s s t t t i i i o o o p p p e e e r r r a a a t t t i i i v v v i i i v v v a a a r r r i i i a a a b b b i i i l l l i i i p p p r r r e e e v v v i i i s s s i i i o o o n n n a a a l l l i i i d d d i i i c c c u u u i i i a a a l l l l l l ' ' ' a a a r r r t t t i i i c c c o o o l l l o o o 1 1 1 7 7 7 . . . 2 3 4 d d d e e e l l l M M M T T T R R R - - - 3 3 3 C C C T O Q S E E ∆ X X e P P x 1 T p V 1 T 6 V ,TV - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV 1 .803 - 1 .803
+C C o o s s t t i i o o p p e e r r a a t t i i v v i i i i n n c c e e n n t t i i v v a a n n t t i i s n is o t n e m sis a te tic m i a v t a ic ri i a v b a il r i i a d b i c ili u d i i a c ll u 'a i r a tic ll' o a l r o tic 1 o 0 l o d e 1 l 0 M d T e R l - M 3 T R C -3 O n C e O w I E E X X P PT T V V 6 . 7 - 56 0 , 0 0 - 6 . 7 - 56
+Fattore di Sharing b 0 ,55 0 ,55 1
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 8 .688 2 .580,60 1 1.269
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 5 6.745 - 5 6.745
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 3 6.054 1 .422 3 7.475
+Componente a conguaglio relativa ai costi variabili RCtotTV 3 .284 2 4.935 2 8.219
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a 3 .284 2 4.935 2 8.219
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 2 5.453 2 5.453
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 2 50.408 5 3.219 3 03.626
+Costi dell’attività di spazzamento e di lavaggio CSL 2 7.423 - 2 7.423
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC 2 .015 4 4.772 4 6.786
+Costi generali di gestione CGG 5 4.528 4 .891 5 9.419
+Costi relativi alla quota di crediti inesigibili CCD - - -
+Altri costi COAL 1 57 - 1 57
+Costi comuni CC 5 6.700 4 9.663 1 06.363
+Ammortamenti Amm 1 5.141 - 1 5.141
+Accantonamenti Acc - - -
+- di cui costi di gestione post-operativa delle discariche - - -
+- di cui per crediti - - -
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento - - -
+- di cui per altri non in eccesso rispetto a norme tributarie - - -
+Remunerazione del capitale inve
+----- pagina 1, tabella 1 (96 righe) -----
+TARI - Piano Economico Tariffario Anno 2026⏎Piano Costi (modello MTR Arera)⏎Comune di Calvagese |  |  |  |  | 
+ |  |  | Comune di Calvagese |  | 
+ |  |  | Costi del/i gestore/i diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT |  | 2 9.663 | - | 2 9.663
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS |  | 3 3.978 | - | 3 3.978
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR |  | 6 0.162 | 4 .253 | 6 4.415
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD |  | 1 50.815 | - | 1 50.815
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV |  | - | - | -
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV |  | - | - | -
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV |  | - | - | -
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV |  | 1 .803 | - | 1 .803
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV |  | 6 .756 | 0,00 | 6 .756
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV |  | - | - | -
+ | Fattore di Sharing b |  | 0 ,55 | 0 ,55 | 1
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR |  | 8 .688 | 2 .580,60 | 1 1.269
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc |  | 5 6.745 | - | 5 6.745
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) |  | 3 6.054 | 1 .422 | 3 7.475
+ | Componente a conguaglio relativa ai costi variabili RCtotTV |  | 3 .284 | 2 4.935 | 2 8.219
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a |  | 3 .284 | 2 4.935 | 2 8.219
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  |  | 2 5.453 | 2 5.453
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif |  | 2 50.408 | 5 3.219 | 3 03.626
+ |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL |  | 2 7.423 | - | 2 7.423
+ | Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC |  | 2 .015 | 4 4.772 | 4 6.786
+ | Costi generali di gestione CGG |  | 5 4.528 | 4 .891 | 5 9.419
+----- pagina 1, tabella 2 (4 righe) -----
+raccolta differenziata % - (a-2)
+qa-2 ton
+costo unitario effettivo - Cueff €cent/kg - (a-2)
+Benchmark di riferimento [cent€/kg] (fabbisogno standard/costo medio settore) - (a-2)
+----- pagina 1, tabella 3 (4 righe) -----
+ | 82%
+ | 1 .624
+ | 2 9,99
+ | 2 4,17
+===== pagina 3: testo =====
+Utenze non domestiche -Quota Fissa 2026
+Tipo Attività Cod. n.attività m2 totali m2 equivalenti Kc Sup * kc Qapf*Kc
+Musei, biblioteche, scuole, associazioni, luoghi di culto 1 3 2.253 2.253 0,32 721 0 ,37
+Campeggi, distributori carburanti 2 4 448 448 0,80 358 0 ,91
+Stabilimenti balneari 3 - 0,38 - 0 ,43
+Esposizioni, autosaloni 4 66 20.058 20.058 0,43 8.625 0 ,49
+Alberghi con ristorante 5 2 6.298 6.298 1,33 8.376 1 ,52
+Alberghi senza ristorante 6 - - - 0,80 - 0 ,91
+Case di cura e di riposo 7 - 0,95 - 1 ,09
+Uffici e agenzie 8 47 6.055 6.045 1,13 6.830 1 ,29
+Banche, istituti di credito e studi professionali 9 16 1.775 1.775 0,58 1.030 0 ,66
+Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta
+2 260 260 1,11 289 1 ,27
+e altri beni durevoli 1 0
+Edicole, farmacie, tabaccai, plurilicenza 1 1 1 83 83 1,52 126 1 ,74
+Attività artigianali tipo botteghe (falegname, idraulico, fabbro,
+22 6.573 6.573 0,88 5.784 1 ,01
+elettricista, parrucchiere) 1 2
+Carrozzeria, autofficina, elettrauto 1 3 2 811 811 1,04 843 1 ,19
+Attività industriali con capannoni di produzione 1 4 - 0,91 - 1 ,04
+Attività artigianali di produzione beni specifici 1 5 38 13.009 12.927 1,09 14.091 1 ,25
+Ristoranti, trattorie e osterie, pizzerie 1 6 12 2.615 2.177 4,84 10.538 5 ,53
+Bar, caffè, pasticceria 1 7 8 697 697 3,64 2.537 4 ,16
+Supermercato, pane e pasta, macelleria, salumi e formaggi,
+- 1,76 - 2 ,01
+generi alimentari 1 8
+Plurilicenze alimentari e/o miste 1 9 2 460 460 1,54 708 1 ,76
+Ortofrutta, pescherie, fiori e piante 2 0 1 43 43 6,06 261 6 ,92
+Discoteche, night club 2 1 - - - 1,64 - 1 ,87
+TOTALI 226 61.438 60.908 61.118
+----- pagina 3, tabella 1 (23 righe) -----
+Tipo Attività | Cod. | n.attività | m2 totali | m2 equivalenti | Kc | Sup * kc | Qapf*Kc
+Musei, biblioteche, scuole, associazioni, luoghi di culto 1⏎Campeggi, distributori carburanti 2⏎Stabilimenti balneari 3⏎Esposizioni, autosaloni 4⏎Alberghi con ristorante 5 |  | 3 | 2.253 | 2.253 | 0,32 | 721 | 0 ,37
+ |  | 4 | 448 | 448 | 0,80 | 358 | 0 ,91
+ |  |  |  | - | 0,38 | - | 0 ,43
+ |  | 66 | 20.058 | 20.058 | 0,43 | 8.625 | 0 ,49
+ |  | 2 | 6.298 | 6.298 | 1,33 | 8.376 | 1 ,52
+Alberghi senza ristorante 6 |  | - | - | - | 0,80 | - | 0 ,91
+Case di cura e di riposo 7⏎Uffici e agenzie 8⏎Banche, istituti di credito e studi professionali 9⏎Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta⏎e altri beni durevoli 1 0⏎Edicole, farmacie, tabaccai, plurilicenza 1 1⏎Attività artigianali tipo botteghe (falegname, idraulico, fabbro,⏎elettricista, parrucchiere) 1 2⏎Carrozzeria, autofficina, elettrauto 1 3⏎Attività industriali con capannoni di produzione 1 4⏎Attività artigianali di produzione beni specifici 1 5⏎Ristoranti, trattorie e osterie, pizzerie 1 6⏎Bar, caffè, pasticceria 1 7⏎Supermercato, pane e pasta, macelleria, salumi e formaggi,⏎generi alimentari 1 8⏎Plurilicenze alimentari e/o miste 1 9⏎Ortofrutta, pescherie, fiori e piante 2 0⏎Discoteche, night club 2 1 |  |  |  | - | 0,95 | - | 1 ,09
+ |  | 47 | 6.055 | 6.045 | 1,13 | 6.830 | 1 ,29
+ |  | 16 | 1.775 | 1.775 | 0,58 | 1.030 | 0 ,66
+ |  | 2 | 260 | 260 | 1,11 | 289 | 1 ,27
+ |  | 1 | 83 | 83 | 1,52 | 126 | 1 ,74
+ |  | 22 | 6.573 | 6.573 | 0,88 | 5.784 | 1 ,01
+ |  | 2 | 811 | 811 | 1,04 | 843 | 1 ,19
+ |  |  |  | - | 0,91 | - | 1 ,04
+ |  | 38 | 13.009 | 12.927 | 1,09 | 14.091 | 1 ,25
+ |  | 12 | 2.615 | 2.177 | 4,84 | 10.538 | 5 ,53
+ |  | 8 | 697 | 697 | 3,64 | 2.537 | 4 ,16
+ |  |  |  | - | 1,76 | - | 2 ,01
+ |  | 2 | 460 | 460 | 1,54 | 708 | 1 ,76
+ |  | 1 | 43 | 43 | 6,06 | 261 | 6 ,92
+ |  | - | - | - | 1,64 | - | 1 ,87
+TOTALI |  | 226 | 61.438 | 60.908 |  | 61.118 | 
+===== pagina 4: testo =====
+Utenze non domestiche -Quota Variabile 2026
+Descrzione Attività Cod. n. attività m2 totali m2 equivalenti Kd Kg Rifiuti Prodotti Cu*kd
+Musei, biblioteche, scuole, associazioni, luoghi di culto 1 3 2.253 2.253 2,60 5.858 0,63920
+Campeggi, distributori carburanti 2 4 448 448 6,55 2.934 1,61028
+Stabilimenti balneari 3 - - - 3,11 - 0,76458
+Esposizioni, autosaloni 4 66 20.058 19.949 3,55 70.819 0,87275
+Alberghi con ristorante 5 2 6.298 6.298 10,93 68.837 2,68708
+Alberghi senza ristorante 6 - - - 6,55 - 1,61028
+Case di cura e di riposo 7 - - - 7,82 - 1,92250
+Uffici e agenzie 8 47 6.055 5.184 9,30 48.207 2,28635
+Banche, istituti di credito e studi professionali 9 16 1.775 1.775 4,78 8.485 1,17514
+Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e
+2 260 260 2.371 2,24210
+altri beni durevoli 10 9,12
+Edicole, farmacie, tabaccai, plurilicenza 11 1 83 83 12,45 1.033 3,06076
+Attività artigianali tipo botteghe (falegname, idraulico, fabbro,
+22 6.573 6.573 47.326 1,77008
+elettricista, parrucchiere) 12 7,20
+Carrozzeria, autofficina, elettrauto 13 2 811 811 8,51 6.902 2,09214
+Attività industriali con capannoni di produzione 14 - - - 7,50 - 1,84383
+Attività artigianali di produzione beni specifici 15 38 13.009 10.482 8,92 93.500 2,19293
+Ristoranti, trattorie e osterie, pizzerie 16 12 2.615 2.177 39,67 86.373 9,75265
+Bar, caffè, pasticceria 17 8 697 697 29,82 20.785 7,33108
+Supermercato, pane e pasta, macelleria, salumi e formaggi, generi
+- - - - 3,54753
+alimentari 18 14,43
+Plurilicenze alimentari e/o miste 19 2 460 460 12,59 5.791 3,09518
+Ortofrutta, pescherie, fiori e piante 20 1 43 43 49,72 2.138 12,22338
+Discoteche, night club 21 - - - 13,45 - 3,30661
+TOTALI 226 61.438 57.493 471.359
+----- pagina 4, tabella 1 (23 righe) -----
+Descrzione Attività | Cod. | n. attività | m2 totali | m2 equivalenti | Kd | Kg Rifiuti Prodotti | Cu*kd
+Musei, biblioteche, scuole, associazioni, luoghi di culto 1⏎Campeggi, distributori carburanti 2⏎Stabilimenti balneari 3⏎Esposizioni, autosaloni 4⏎Alberghi con ristorante 5 |  | 3 | 2.253 | 2.253 | 2,60 | 5.858 | 0,63920
+ |  | 4 | 448 | 448 | 6,55 | 2.934 | 1,61028
+ |  | - | - | - | 3,11 | - | 0,76458
+ |  | 66 | 20.058 | 19.949 | 3,55 | 70.819 | 0,87275
+ |  | 2 | 6.298 | 6.298 | 10,93 | 68.837 | 2,68708
+Alberghi senza ristorante 6 |  | - | - | - | 6,55 | - | 1,61028
+Case di cura e di riposo 7 |  | - | - | - | 7,82 | - | 1,92250
+Uffici e agenzie 8⏎Banche, istituti di credito e studi professionali 9⏎Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta e⏎altri beni durevoli 10⏎Edicole, farmacie, tabaccai, plurilicenza 11⏎Attività artigianali tipo botteghe (falegname, idraulico, fabbro,⏎elettricista, parrucchiere) 12⏎Carrozzeria, autofficina, elettrauto 13⏎Attività industriali con capannoni di produzione 14⏎Attività artigianali di produzione beni specifici 15⏎Ristoranti, trattorie e osterie, pizzerie 16⏎Bar, caffè, pasticceria 17⏎Supermercato, pane e pasta, macelleria, salumi e formaggi, generi⏎alimentari 18⏎Plurilicenze alimentari e/o miste 19⏎Ortofrutta, pescherie, fiori e piante 20⏎Discoteche, night club 21⏎TOTALI |  | 47 | 6.055 | 5.184 | 9,30 | 48.207 | 2,28635
+ |  | 16 | 1.775 | 1.775 | 4,78 | 8.485 | 1,17514
+ |  | 2 | 260 | 260 | 9,12 | 2.371 | 2,24210
+ |  | 1 | 83 | 83 | 12,45 | 1.033 | 3,06076
+ |  | 22 | 6.573 | 6.573 | 7,20 | 47.326 | 1,77008
+ |  | 2 | 811 | 811 | 8,51 | 6.902 | 2,09214
+ |  | - | - | - | 7,50 | - | 1,84383
+ |  | 38 | 13.009 | 10.482 | 8,92 | 93.500 | 2,19293
+ |  | 12 | 2.615 | 2.177 | 39,67 | 86.373 | 9,75265
+ |  | 8 | 697 | 697 | 29,82 | 20.785 | 7,33108
+ |  | - | - | - | 14,43 | - | 3,54753
+ |  | 2 | 460 | 460 | 12,59 | 5.791 | 3,09518
+ |  | 1 | 43 | 43 | 49,72 | 2.138 | 12,22338
+ |  | - | - | - | 13,45 | - | 3,30661
+ |  | 226 | 61.438 | 57.493 |  | 471.359 | 

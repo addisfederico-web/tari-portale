@@ -1,0 +1,61 @@
+===== pagina 1: testo =====
+2026 2027
+Comune di Zoagli Comune di Zoagli
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 7 7.683 - 7 7.683 8 3.105 - 8 3.105
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - 6 6.694 6 6.694 - 6 1.791 6 1.791
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 4 2.975 - 4 2.975 4 3.791 - 4 3.791
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 82.604 - 1 82.604 1 78.435 - 1 78.435
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV 1 0.713 - 1 0.713 1 8.571 - 1 8.571
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - -
+Fattore di Sharing b 0 ,60 0 ,60 0 ,60 0 ,60 0 ,60 0 ,60
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 2 3.184 - 2 3.184 2 3.184 - 2 3.184
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 1 7.820 - 1 7.820 1 7.820 - 1 7.820
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 2 4.603 - 2 4.603 2 4.603 - 2 4.603
+Componente a conguaglio relativa ai costi variabili RCtotTV - - 2 83 - 2 83 - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - 2 83 - 2 83 - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 3 5.607 3 5.607 3 6.109 3 6.109
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 2 89.372 1 02.017 3 91.389 2 99.300 9 7.900 3 97.200
+Costi dell’attività di spazzamento e di lavaggio CSL 1 01.917 - 1 01.917 9 9.919 - 9 9.919
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC - 2 7.943 2 7.943 - 2 2.115 2 2.115
+Costi generali di gestione CGG 1 06.489 7 .226 1 13.714 1 04.401 8 .804 1 13.205
+Costi relativi alla quota di crediti inesigibili CCD - - - - - -
+Altri costi COAL 2 00 1 .718 1 .919 1 96 1 .689 1 .885
+Costi comuni CC 1 06.689 3 6.887 1 43.576 1 04.597 3 2.609 1 37.206
+Ammortamenti Amm 6 0.043 - 6 0.043 6 4.617 - 6 4.617
+Accantonamenti Acc - - - - - -
+- di cui costi di gestione post-operativa delle discariche - - - - - -
+- di cui per crediti - - - - - -
+- di cui per rischi e oneri previsti da normativa di settore e/o dal contratto di affidamento - - - - - -
+- di cui per al
+----- pagina 1, tabella 1 (88 righe) -----
+ | 2026 |  |  | 2027 |  | 
+ | Comune di Zoagli |  |  | Comune di Zoagli |  | 
+ | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 7 7.683 | - | 7 7.683 | 8 3.105 | - | 8 3.105
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | 6 6.694 | 6 6.694 | - | 6 1.791 | 6 1.791
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 4 2.975 | - | 4 2.975 | 4 3.791 | - | 4 3.791
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 1 82.604 | - | 1 82.604 | 1 78.435 | - | 1 78.435
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | 1 0.713 | - | 1 0.713 | 1 8.571 | - | 1 8.571
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | -
+Fattore di Sharing b | 0 ,60 | 0 ,60 | 0 ,60 | 0 ,60 | 0 ,60 | 0 ,60
+Proventi della vendita di materiale ed energia derivante da rifiuti AR | 2 3.184 | - | 2 3.184 | 2 3.184 | - | 2 3.184
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 1 7.820 | - | 1 7.820 | 1 7.820 | - | 1 7.820
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 2 4.603 | - | 2 4.603 | 2 4.603 | - | 2 4.603
+Componente a conguaglio relativa ai costi variabili RCtotTV | - | - 2 83 | - 2 83 | - | - | -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - 2 83 | - 2 83 | - | - | -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 3 5.607 | 3 5.607 |  | 3 6.109 | 3 6.109
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 2 89.372 | 1 02.017 | 3 91.389 | 2 99.300 | 9 7.900 | 3 97.200
+ |  |  |  |  |  | 
+Costi dell’attività di spazzamento e di lavaggio CSL | 1 01.917 | - | 1 01.917 | 9 9.919 | - | 9 9.919
+Costi per l’attività di gestione delle tariffe e dei rapporti con gli utenti CARC | - | 2 7.943 | 2 7.943 | - | 2 2.115 | 2 2.115
+Costi generali di gestione CGG | 1 06.489 | 7 .226 | 1 13.714 | 1 04.401 | 8 .804 | 1 13.205
