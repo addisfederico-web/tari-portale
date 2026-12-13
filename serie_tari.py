@@ -11,6 +11,8 @@ scrive export_tari/serie/tari_domestiche_comuni.csv: una riga per comune, anno e
   di 3 anni prima: oltre, l'anno resta senza tariffe)
 - corrispettiva: TARI puntuale fissata dal gestore, tariffe non presenti nelle delibere comunali
 
+Il link alla delibera di ogni anno è in riepilogo_tariffe_tari_<anno_tariffe>.csv.
+
 spesa_annua_80mq = quota fissa x 80 m² + quota variabile: un indicatore semplice per confrontare comuni e anni
 (senza TEFA, riduzioni e tributi provinciali).
 """
@@ -26,8 +28,8 @@ EXPORT_DIR = "export_tari"
 OUT = os.path.join(EXPORT_DIR, "serie", "tari_domestiche_comuni.csv")
 MAX_ANNI_RIPIEGO = 3
 COLONNE = [
-    "codice_catastale", "comune", "provincia", "regione", "anno", "componenti", "quota_fissa", "quota_variabile",
-    "spesa_annua_80mq", "anno_tariffe", "origine", "url_delibera",
+    "codice_catastale", "comune", "provincia", "anno", "componenti", "quota_fissa", "quota_variabile",
+    "spesa_annua_80mq", "anno_tariffe", "origine",
 ]
 
 
