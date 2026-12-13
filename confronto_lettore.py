@@ -63,14 +63,24 @@ def main():
         else:
             stato = "valori_diversi"
         esiti[stato] += 1
-        righe.append({"comune": r["comune"], "url_delibera": r["url_delibera"], "esito": stato,
+        dettaglio = ""
+        if stato != "uguale":
+            dettaglio = " || ".join(
+                f"{t['tipo_utenza']}|{t.get('componenti', '')}|{t.get('categoria_codice', '')}|{t['descrizione'][:60]}|"
+                f"{t['quota_fissa_raw']}|{t['quota_variabile_raw']}|{t['modalita_estrazione']}|{t.get('serie_principale', '')}|"
+                f"{str(t['file_fonte']).rsplit('nome=', 1)[-1]}"
+                for t in nuove
+            )
+            prima_nd_cat = sorted({t["categoria_codice"] for t in salvate[r["url_delibera"]] if t["tipo_utenza"] == "non_domestica"})
+            dettaglio = f"categorie non domestiche prima: {' '.join(prima_nd_cat)} || {dettaglio}"
+        righe.append({"comune": r["comune"], "url_delibera": r["url_delibera"], "esito": stato, "dettaglio": dettaglio,
                       "domestiche_prima": prima_dom, "domestiche_dopo": dopo_dom,
                       "non_domestiche_prima": prima_nd, "non_domestiche_dopo": dopo_nd})
         print(f"  {n}/{len(campione)} {r['comune']}: {stato}", flush=True)
     os.makedirs("diagnosi", exist_ok=True)
     with open(os.path.join("diagnosi", f"confronto_{ANNO}.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["comune", "url_delibera", "esito", "domestiche_prima", "domestiche_dopo",
-                                          "non_domestiche_prima", "non_domestiche_dopo"], delimiter=";")
+                                          "non_domestiche_prima", "non_domestiche_dopo", "dettaglio"], delimiter=";")
         w.writeheader()
         w.writerows(righe)
     with open(os.path.join("diagnosi", "README.md"), "a", encoding="utf-8") as f:

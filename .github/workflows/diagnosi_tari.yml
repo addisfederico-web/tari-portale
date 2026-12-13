@@ -20,6 +20,10 @@ on:
         description: "Numero di delibere"
         required: false
         default: "80"
+      solo_confronto:
+        description: "Solo il confronto con le delibere già lette"
+        type: boolean
+        default: false
       comuni:
         description: "Comuni da esaminare in ogni caso (separati da virgola)"
         required: false
@@ -47,6 +51,7 @@ jobs:
           sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
           pip install -r requirements.txt
       - name: Diagnosi
+        if: github.event.inputs.solo_confronto != 'true' && !contains(github.event.head_commit.message, '[solo confronto]')
         run: python diagnosi_tari.py
       - name: Confronto con le delibere già lette
         run: python confronto_lettore.py
