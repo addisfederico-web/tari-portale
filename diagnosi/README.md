@@ -25,3 +25,14 @@ Dettaglio per file in `diagnosi_2026.csv`; tabelle e testo delle pagine con le t
 | meno_tariffe | 2 |
 
 Dettaglio in `confronto_2026.csv`.
+
+## Confronto del lettore 4 su 60 delibere già lette
+
+| esito | delibere |
+|---|---|
+| uguale | 44 |
+| piu_tariffe | 9 |
+| valori_diversi | 5 |
+| meno_tariffe | 2 |
+
+Dettaglio in `confronto_2026.csv`.
