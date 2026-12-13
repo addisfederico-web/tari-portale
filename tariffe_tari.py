@@ -195,7 +195,8 @@ def coerenti(righe: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     """Controllo sull'insieme delle tariffe domestiche lette da uno stesso file.
 
     Per ogni numero di componenti sceglie la lettura che continua la serie crescente (le quote non
-    scendono con più componenti) e la marca con serie_principale = "si": è quella da usare per grafici e
+    scendono con più componenti), preferendo le righe senza qualifiche ("Due componenti", non "Due
+    componenti-Aree non servite") e, a parità, la prima nel documento; la marca con serie_principale = "si": è quella da usare per grafici e
     confronti. Le altre letture restano con serie_principale = "no" (tariffe ridotte, non residenti, zone).
     Le righe domestiche di un file vengono scartate solo se non possono essere tariffe: quota fissa fatta
     di interi in sequenza (1, 2, 3...) oppure quota fissa e variabile che calano entrambe al crescere
@@ -213,8 +214,17 @@ def coerenti(righe: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         v = r.get(campo)
         return v if isinstance(v, (int, float)) else None
 
+    def con_qualifica(r):
+        """Riga di un caso particolare ("Due componenti-Aree non servite", "... uso stagionale"): oltre al
+        numero di componenti la descrizione ha altre parole."""
+        resto = _RE_COMPONENTI.sub("", str(r.get("descrizione") or ""))
+        resto = re.sub(r"\b(utenz\w*|domestic\w*|n\.|nucle\w*|familiar\w*|famigli\w*|di|con|da|o|e|pi[uù]|oltre|cat\.?)\b", "", resto,
+                       flags=re.IGNORECASE)
+        return 1 if re.search(r"[A-Za-zÀ-ÿ]{3,}", resto) else 0
+
     for gruppo in per_file.values():
         per_comp: Dict[int, List[Dict[str, Any]]] = {}
+        posizione = {id(r): i for i, r in enumerate(gruppo)}
         for r in gruppo:
             per_comp.setdefault(int(r["componenti"]), []).append(r)
         scelte: List[Dict[str, Any]] = []
@@ -229,8 +239,9 @@ def coerenti(righe: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                     pen += 2
                 if prec_f is not None and f is not None and f < prec_f * 0.97:
                     pen += 1
-                salto = (v - prec_v) / prec_v if prec_v and v is not None else 0
-                return (pen, abs(salto))
+                # a parità: la riga senza qualifiche, poi la prima nel documento (la tabella principale
+                # viene prima delle varianti per zona o per uso)
+                return (pen, con_qualifica(r), posizione[id(r)])
             scelta = sorted(per_comp[comp], key=costo)[0]
             scelta["serie_principale"] = "si"
             scelte.append(scelta)

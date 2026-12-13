@@ -37,7 +37,7 @@ COLONNE_TARIFFE = [
 ]
 # Versione del lettore delle tariffe (tariffe_tari.py + questo file). Va aumentata quando la lettura
 # migliora: le delibere lette con una versione precedente vengono rielaborate dai run successivi.
-VERSIONE_LETTORE = "4"
+VERSIONE_LETTORE = "5"
 
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
