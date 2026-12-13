@@ -17,6 +17,9 @@ on:
         description: "Numero di delibere"
         required: false
         default: "80"
+      comuni:
+        description: "Comuni da esaminare in ogni caso (separati da virgola)"
+        required: false
 
 permissions:
   contents: write
@@ -28,6 +31,7 @@ jobs:
     env:
       ANNO: ${{ github.event.inputs.anno }}
       CAMPIONE: ${{ github.event.inputs.campione || '80' }}
+      COMUNI: ${{ github.event.inputs.comuni || 'SASSUOLO' }}
       OMP_THREAD_LIMIT: "1"
     steps:
       - uses: actions/checkout@v7

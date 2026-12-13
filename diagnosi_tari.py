@@ -6,7 +6,8 @@ limiti del lettore (MAX_PAGINE_TABELLE, MAX_PAGINE_OCR), pagine con parole chiav
 delle tabelle trovate. Il risultato (diagnosi/diagnosi_<anno>.csv e un riepilogo in diagnosi/README.md)
 indica dove intervenire sul lettore.
 
-Variabili: ANNO (default anno in corso), CAMPIONE (default 80).
+Variabili: ANNO (default anno in corso), CAMPIONE (default 80), COMUNI (nomi separati da virgola: delibere di
+questi comuni aggiunte al campione in ogni caso, anche se lette, per esaminare letture sbagliate).
 """
 
 import csv
@@ -121,6 +122,8 @@ def main():
     ]
     random.seed(int(ANNO))
     campione = random.sample(candidati, min(CAMPIONE, len(candidati)))
+    extra = {c.strip().upper() for c in (os.environ.get("COMUNI") or "").split(",") if c.strip()}
+    campione += [r for r in riep if r["comune"].upper() in extra and r not in campione]
     print(f"{ANNO}: {len(candidati)} delibere candidate, campione {len(campione)}", flush=True)
 
     sess = requests.Session()
@@ -150,7 +153,8 @@ def main():
                     except Exception:
                         pass
                 chiave = info["chiave"]
-                if chiave and not lette and sum(1 for p in chiave if p <= et.MAX_PAGINE_TABELLE):
+                forzata = r["comune"].upper() in extra
+                if chiave and (forzata or not lette) and sum(1 for p in chiave if p <= et.MAX_PAGINE_TABELLE):
                     try:
                         nome = f"{r['comune']}_{riga['file']}".replace("/", "_").replace(" ", "_")
                         campione_pagine(dest, [p for p in chiave if p <= et.MAX_PAGINE_TABELLE],
