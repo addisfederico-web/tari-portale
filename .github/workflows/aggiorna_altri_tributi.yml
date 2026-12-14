@@ -42,6 +42,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          # l'ultimo main, non il commit di quando il run è stato avviato: un run rimasto in coda
+          # dietro al precedente ripartirebbe da dati vecchi e andrebbe in conflitto al salvataggio
+          ref: main
 
       - id: anni
         env:
@@ -96,6 +100,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          # l'ultimo main, non il commit di quando il run è stato avviato: un run rimasto in coda
+          # dietro al precedente ripartirebbe da dati vecchi e andrebbe in conflitto al salvataggio
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v7
@@ -128,7 +136,7 @@ jobs:
             git commit -q -m "$1"
             # Gli altri anni salvano in parallelo: se il push viene rifiutato si riallinea e si riprova
             for i in 1 2 3 4 5 6; do
-              git pull -q --rebase origin main && git push -q origin main && return 0
+              { git pull -q --rebase origin main || { git rebase --abort; false; }; } && git push -q origin main && return 0
               sleep $(( RANDOM % 20 + 5 ))
             done
             return 1
@@ -159,7 +167,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -q -m "Aggiorna TARI $ANNO (salvataggio dopo interruzione)"
             for i in 1 2 3 4 5 6; do
-              git pull -q --rebase origin main && git push -q origin main && exit 0
+              { git pull -q --rebase origin main || { git rebase --abort; false; }; } && git push -q origin main && exit 0
               sleep $(( RANDOM % 20 + 5 ))
             done
           fi
