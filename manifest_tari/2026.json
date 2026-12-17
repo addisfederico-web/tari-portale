@@ -134720,6 +134720,26 @@
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d35bea&nome=475325_DIMUNIC-14su26f981d.pdf",
    "url_variante_am": ""
   },
+  "D|2026|F981|479933_DIMUNIC-14ca26f981d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "F981",
+   "comune": "NURAGUS",
+   "data_atto": "27/02/2026",
+   "data_pubblicazione": "17/12/2026",
+   "link_completi": false,
+   "nome_file_principale": "479933_DIMUNIC-14ca26f981d.pdf",
+   "note": "TARIFFE INAPPLICABILI PER IL 2026 - PUBBLICATE OLTRE IL 28/10/26",
+   "numero_atto": "5",
+   "provincia": "CA",
+   "regione": "Sardegna",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "",
+   "url_variante_am": ""
+  },
   "D|2026|F982|431983_DIMUNIC-14ca26f982d.pdf": {
    "altri_allegati": "",
    "anno": "2026",
@@ -308499,6 +308519,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080cdc4b6&nome=460453_CIMUNIC-04na26l142d.pdf",
    "url_variante_am": ""
+  },
+  "R|2026|L143|480013_CIMUNIC-12al26l143d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "L143",
+   "comune": "TERZO",
+   "data_atto": "18/12/2025",
+   "data_pubblicazione": "17/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "480013_CIMUNIC-12al26l143d.pdf",
+   "note": "",
+   "numero_atto": "26",
+   "provincia": "AL",
+   "regione": "Piemonte",
+   "tributo": "Generale Entrate",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8a438&nome=480013_CIMUNIC-12al26l143d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d8a5bb&nome=480013_CIMUNIC-12al26l143AM.pdf"
   },
   "R|2026|L149|449906_CIMUNIC-17bz26l149d.pdf": {
    "altri_allegati": "",
