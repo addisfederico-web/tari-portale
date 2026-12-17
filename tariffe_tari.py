@@ -428,7 +428,165 @@ def _importi_riga(riga: str) -> tuple[List[str], Any]:
     return [], ""
 
 
+# Righe domestiche con più di due numeri (coefficienti Ka/Kb, superfici, numero di utenze, due anni
+# affiancati) o con la quota variabile prima della fissa:
+#   "Famiglie di 1 componente 0,80 0,60 0,584240 25,59364"        (Ka, Kb, quota fissa, quota variabile)
+#   "101 Utenza domestica Residenziale 1 0.7575 92.2005"         (codice del gestore, decimali col punto)
+#   "1 200,5274 € 0,6525 €"                                      (variabile, poi fissa)
+# Le colonne si scelgono sull'intera serie 1..n componenti, non riga per riga.
+_RE_NUM_VIRGOLA = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+,\d+|\d+,\d+)(?![\d,]|\s*%)")
+_RE_NUM_PUNTO = re.compile(r"(?<![\d.,])(\d+\.\d+)(?![\d.]|\s*%)")
+_RE_INTERO = re.compile(r"(?<![\d.,])\d+(?:\.\d{3})*(?![\d.,])")
+_RE_COMP_IN_FONDO = re.compile(r"(?:^|\s)([1-9])\s*(?:component[ei]|occupant[ei]|persone?)?\s*$", flags=re.IGNORECASE)
+_RE_INTESTAZIONE_DOM = re.compile(r"component|occupant|nucle|famigli|domestic", flags=re.IGNORECASE)
+_MIN_RIGHE_SERIE = 3
+
+
+def _decimali(raw: str) -> int:
+    return len(re.split(r"[.,]", raw)[-1])
+
+
+def _righe_domestiche(righe: List[str]) -> List[tuple]:
+    """(indice, etichetta, componenti, numeri_raw, senza_etichetta) per le righe con numero di componenti e importi."""
+    trovate = []
+    for i, riga in enumerate(righe):
+        usa_punto = "," not in riga
+        regex = _RE_NUM_PUNTO if usa_punto else _RE_NUM_VIRGOLA
+        numeri = list(regex.finditer(riga))
+        if len(numeri) < 2:
+            continue
+        testa = riga[:numeri[0].start()].replace("€", " ").strip(" :-|")
+        nudo = False
+        m = _RE_COMPONENTI.search(testa)
+        if m:
+            n = next(g for g in m.groups() if g).lower()
+            n = _NUMERI_IN_LETTERE.get(n, n)
+            etichetta = (testa[:m.start()] + " " + testa[m.end():]).strip()
+        else:
+            m2 = _RE_COMP_IN_FONDO.search(testa)
+            if not m2:
+                continue
+            n = m2.group(1)
+            etichetta = testa[:m2.start()].strip()
+            # "1 0,81 1,12 ..." (solo il numero) o "101 Utenza domestica Residenziale 1 ...": l'etichetta deve
+            # mancare o parlare di utenze domestiche, altrimenti è il codice di una categoria non domestica
+            if etichetta and not _RE_DOMESTICA.search(etichetta):
+                continue
+            nudo = not etichetta
+        if not n.isdigit() or not 1 <= int(n) <= 6:
+            continue
+        # gli interi tra gli importi (numero di utenze, litri, "480 6") rompono l'allineamento delle colonne
+        # solo se stanno in mezzo; si tengono solo i decimali
+        trovate.append((i, re.sub(r"\s+", " ", etichetta), int(n), [x.group(1) for x in numeri], nudo, testa))
+    return trovate
+
+
+def _serie(trovate: List[tuple], righe: List[str]) -> List[List[tuple]]:
+    """Raggruppa le righe in serie 1, 2, 3... con la stessa etichetta (senza il numero) vicine nel testo."""
+    gruppi: Dict[str, List[List[tuple]]] = {}
+    for t in trovate:
+        # "Famiglie di 1 componente" e "Famiglie di 6 o più componenti" sono la stessa serie
+        chiave = "__nudo__" if t[4] else re.sub(
+            r"\d+|component\w*|occupant\w*|person\w*|resident\w*|\bo\s+pi[uù]\b|\be\s+oltre\b|\W", "", t[1].lower())
+        serie_chiave = gruppi.setdefault(chiave, [])
+        if serie_chiave and serie_chiave[-1][-1][2] < t[2] and t[0] - serie_chiave[-1][-1][0] <= 4:
+            serie_chiave[-1].append(t)
+        else:
+            serie_chiave.append([t])
+    valide = []
+    for chiave, elenco in gruppi.items():
+        for s in elenco:
+            if len(s) < _MIN_RIGHE_SERIE or s[0][2] != 1:
+                continue
+            if chiave == "__nudo__":
+                # numeri di componenti senza etichetta: serve un'intestazione che parli di componenti
+                sopra = " ".join(righe[max(0, s[0][0] - 6):s[0][0]])
+                if not _RE_INTESTAZIONE_DOM.search(sopra):
+                    continue
+            valide.append(s)
+    return valide
+
+
+def _colonne_serie(s: List[tuple]) -> Optional[tuple]:
+    """(colonna quota fissa o None, colonna quota variabile o None) per una serie, o None se ambigua."""
+    conteggi: Dict[int, int] = {}
+    for t in s:
+        conteggi[len(t[3])] = conteggi.get(len(t[3]), 0) + 1
+    n_col = max(conteggi, key=lambda k: (conteggi[k], k))
+    righe = [t for t in s if len(t[3]) == n_col]
+    if len(righe) < _MIN_RIGHE_SERIE:
+        return None
+    colonne = [[numero(t[3][c]) for t in righe] for c in range(n_col)]
+    decimali = [min(_decimali(t[3][c]) for t in righe) for c in range(n_col)]
+    comp = [t[2] for t in righe]
+
+    def crescente(valori):
+        return (all(v is not None for v in valori) and valori[-1] > valori[0]
+                and all(b >= a * 0.97 for a, b in zip(valori, valori[1:])))
+
+    cand_f = [c for c, v in enumerate(colonne) if crescente(v) and all(0.03 <= x <= 3.5 for x in v)
+              and not all(float(x).is_integer() for x in v) and v != [float(x) for x in comp]]
+    cand_v = [c for c, v in enumerate(colonne) if crescente(v) and all(5 <= x <= 1500 for x in v)]
+
+    def migliore(cand):
+        if not cand:
+            return None
+        top = max(decimali[c] for c in cand)
+        primi = [c for c in cand if decimali[c] == top]
+        # più colonne con gli stessi decimali (es. Ka e quota fissa a 2 decimali, o due anni affiancati):
+        # non si sa quale sia la tariffa
+        return primi[0] if len(primi) == 1 else "ambigua"
+
+    c_f, c_v = migliore(cand_f), migliore(cand_v)
+    if "ambigua" in (c_f, c_v) or (c_f is None and c_v is None) or c_f == c_v:
+        return None
+    # solo la quota fissa: va bene se non può essere un coefficiente (almeno 3 decimali)
+    if c_v is None and decimali[c_f] < 3:
+        return None
+    return c_f, c_v
+
+
+def tariffe_domestiche_multicolonna(testo: str) -> List[Dict[str, Any]]:
+    righe = [re.sub(r"\s+", " ", r).strip() for r in testo.splitlines()]
+    risultati: List[Dict[str, Any]] = []
+    for s in _serie(_righe_domestiche(righe), righe):
+        scelta = _colonne_serie(s)
+        if not scelta:
+            continue
+        c_f, c_v = scelta
+        n_col = len(max(s, key=lambda t: len(t[3]))[3])
+        for _, etichetta, comp, numeri, _, testa in s:
+            if c_f is not None and c_f >= len(numeri) or c_v is not None and c_v >= len(numeri):
+                continue
+            descrizione = testa if _RE_COMPONENTI.search(testa) else f"{testa} componenti"
+            # "NUCLEO ABITATIVO RESIDENTE-NON RESIDENTE": stessa tariffa per tutti, non quella dei non residenti
+            info = _classifica_riga(re.sub(r"resident[ei]\s*[-/e]+\s*non\s+resident[ei]", "", descrizione, flags=re.IGNORECASE),
+                                    "domestica")
+            if not info["tipo_utenza"]:
+                continue
+            risultati.append({
+                **info, "descrizione": descrizione,
+                "quota_fissa": numero(numeri[c_f]) if c_f is not None else "",
+                "quota_fissa_raw": _raw(numeri[c_f]) if c_f is not None else "",
+                "quota_variabile": numero(numeri[c_v]) if c_v is not None else "",
+                "quota_variabile_raw": _raw(numeri[c_v]) if c_v is not None else "",
+                "tariffa_totale": "",
+            })
+    return risultati
+
+
 def tariffe_da_testo(testo: str) -> List[Dict[str, Any]]:
+    risultati = _tariffe_da_testo_due_importi(testo)
+    # le righe domestiche a più colonne servono solo dove la lettura a due importi non ha trovato
+    # una tariffa plausibile per quel numero di componenti
+    gia = {(r["tipo_utenza"], r["componenti"]) for r in risultati if r["tipo_utenza"].startswith("domestica") and plausibile(r)}
+    for r in tariffe_domestiche_multicolonna(testo):
+        if (r["tipo_utenza"], r["componenti"]) not in gia and plausibile(r):
+            risultati.append(r)
+    return risultati
+
+
+def _tariffe_da_testo_due_importi(testo: str) -> List[Dict[str, Any]]:
     risultati: List[Dict[str, Any]] = []
     sezione = ""
     visti: set = set()

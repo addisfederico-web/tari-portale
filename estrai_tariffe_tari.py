@@ -37,7 +37,11 @@ COLONNE_TARIFFE = [
 ]
 # Versione del lettore delle tariffe (tariffe_tari.py + questo file). Va aumentata quando la lettura
 # migliora: le delibere lette con una versione precedente vengono rielaborate dai run successivi.
-VERSIONE_LETTORE = "5"
+VERSIONE_LETTORE = "6"
+# Versioni precedenti le cui letture restano valide quando la delibera ha già la serie delle tariffe
+# domestiche: la versione 6 aggiunge solo le righe domestiche a più colonne (Ka/Kb, codici del gestore,
+# variabile prima della fissa), quindi si rileggono solo le delibere che non le avevano.
+VERSIONI_VALIDE_CON_DOMESTICHE = {"5"}
 
 COLONNE_RIEPILOGO = [
     "codice_catastale", "comune", "provincia", "regione", "anno", "numero_delibera", "data_delibera",
@@ -294,11 +298,19 @@ def main() -> None:
         riepilogo = {r["nome_file_principale"]: r for r in _leggi_csv(path_riep)}
         tariffe = _leggi_csv(path_tar)
 
+        con_domestiche = {r.get("url_delibera") for r in tariffe
+                          if r.get("tipo_utenza") == "domestica" and r.get("serie_principale") == "si"}
+
+        def da_rileggere(a: Dict[str, Any]) -> bool:
+            versione = riepilogo.get(a["nome_file_principale"], {}).get("versione_lettore")
+            if versione == VERSIONE_LETTORE:
+                return False
+            return not (versione in VERSIONI_VALIDE_CON_DOMESTICHE and a["url_documento"] in con_domestiche)
+
         da_fare = [
             a for k, a in atti.items()
             if k.startswith(f"D|{anno}|") and a.get("tributo", "").strip().upper() == "TARI"
-            and a.get("link_completi")
-            and riepilogo.get(a["nome_file_principale"], {}).get("versione_lettore") != VERSIONE_LETTORE
+            and a.get("link_completi") and da_rileggere(a)
         ]
         # prima le delibere mai lette, poi quelle da rileggere con il lettore aggiornato
         da_fare.sort(key=lambda a: a["nome_file_principale"] in riepilogo)
