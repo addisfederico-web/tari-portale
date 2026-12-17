@@ -1,0 +1,27 @@
+===== pagina 2: testo =====
+CALCOLO TARI 2016
+GeFIn Rapolano Terme
+Simulazione id Generata il Anno di Riferimento
+Parametri Usati
+197 08/07/2026 09:53 2016
+Limite Coefficiente Tipo Calcolo Rifiuti
+Note
+Altro Entrate Anno Pre
+RAPOLANO - 2026 - PEF 1.270.332 - 68% DOM 32% NON DOM
+Risultati Utenze Domestiche
+Tariffe Coefficenti Usati
+Tipologia Fissa Variabile Ka Kb
+Famiglia 1 Componente 0,61 180,39 0,86 0,60
+Famiglia 2 Componenti 0,67 270,59 0,94 0,90
+Famiglia 3 Componenti 0,73 330,72 1,02 1,10
+Famiglia 4 Componenti 0,78 357,78 1,10 1,19
+Famiglia 5 Componenti 0,83 435,95 1,17 1,45
+Famiglia 6 o più Componenti 0,87 511,11 1,22 1,70
+Rapolano Terme 15 luglio 2026 15:29 Pag. 2 di 4
+----- pagina 2, tabella 1 (2 righe) -----
+Parametri Usati
+Limite Coefficiente Tipo Calcolo Rifiuti⏎Altro Entrate Anno Pre
+----- pagina 2, tabella 2 (3 righe) -----
+Risultati Utenze Domestiche
+Tariffe Coefficenti Usati⏎Tipologia Fissa Variabile Ka Kb
+Famiglia 1 Componente 0,61 180,39 0,86 0,60⏎Famiglia 2 Componenti 0,67 270,59 0,94 0,90⏎Famiglia 3 Componenti 0,73 330,72 1,02 1,10⏎Famiglia 4 Componenti 0,78 357,78 1,10 1,19⏎Famiglia 5 Componenti 0,83 435,95 1,17 1,45⏎Famiglia 6 o più Componenti 0,87 511,11 1,22 1,70

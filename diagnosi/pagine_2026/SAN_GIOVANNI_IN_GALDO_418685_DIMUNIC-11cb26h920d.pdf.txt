@@ -1,0 +1,167 @@
+===== pagina 4: testo =====
+Dato atto che al protocollo n. 2575 del Comune sono arrivati dall’Unione dei
+comuni del Tappino il Piano Economico Finanziario (PEF) per il quadriennio
+2026_2029, nonché la Relazione illustrativa di accompagnamento al Piano
+Economico Finanziario del comune di San Giovanni in Galdo relativo ai costi
+di gestione del servizio rifiuti.
+Dato Atto che con il PEF 2026 sono stati determinati i seguenti costi e detrazioni:
+Determinazione costi sostenuti
+ΣTV-Totale costi variabili 49.733,19 €
+Df detrazioni fisse di cui al comma4.5delibera n. 1/DTAC/2025
+ΣTF-Totale costi fissi 32.691,21 €
+Costi totali ΣT = ΣTF + ΣTV 82.424,40 €
+Considerato che:
+- la tariffa è composta da una quota determinata in relazione alle
+componenti essenziali del costo del servizio di gestione dei rifiuti e da
+una quota rapportata alle quantità di rifiuti conferiti, al servizio fornito e
+all'entità dei costi di gestione, in modo che sia assicurata la copertura
+integrale dei costi di investimento e di esercizio;
+- le tariffe della TARI sono commisurate alle quantità e qualità medie
+ordinarie di rifiuti prodotti per unità di superficie, in relazione agli usi e
+alla tipologia di attività svolte, per cui l’individuazione di tali tariffe,
+non deve necessariamente tenere conto dell'effettiva produzione di
+rifiuti di ogni singola utenza, ma deve essere basata su criteri presuntivi
+che il legislatore ha individuato nei coefficienti contenuti nel D.P.R. n.
+158/1999;
+- una volta effettuata tale ripartizione tra utenze domestiche e non
+domestiche, l'articolo 5 del DPR n.158/1999 fissa il metodo per definire
+la tariffa da applicare alle utenze domestiche in base sia alla superficie
+occupata sia al numero dei componenti il nucleo familiare (nucleo con
+1, 2, 3, 4, 5, 6 e oltre unità);
+- per le utenze non domestiche, l'articolo 6 del D.P.R. n. 158/1999
+prevede il riparto sia con riferimento alla superficie occupata sia alla
+tipologia di attività, secondo una produzione annua presuntiva per
+metro quadrato di superficie, nel caso in cui il comune non disponga di
+misurazione della quantità conferita dalle singole utenze;
+- il comune di San Giovanni in Galdo non dispone di detti puntuali
+sistemi di pesatura, per cui occorre far riferimento alle tabelle del
+D.P.R. n. 158/1999, per il calcolo sia della parte fissa sia della parte
+variabile di tariffa;
+Preso Atto dei coefficienti Ka e Kb per la determinazione della quota fissa e
+variabile delle utenze domestiche come stabiliti nelle tabelle riportate nell’art.4
+dell'allegato 1 del D.P.R. n. 158/1999 e dei coefficienti Kc e Kd per il calcolo
+della parte fissa e variabile delle utenze non domestiche;
+Visto l’art.57 bis comma 1, lettera a) del D.L. n.124 del 26/10/2019 che ha
+modificato l'art. 1, comma 652, della Legge n. 147/2013 prevedendo “(...)
+Nelle more della revisione del regolamento di cui al decreto del Presidente
+DELIBERA DI CONSIGLIO n. 10 del 23-07-2026 - Pag. 4 - COMUNE DI SAN GIOVANNI IN
+GALDO
+----- pagina 4, tabella 1 (5 righe) -----
+Determinazione costi sostenuti |  | 
+ΣTV-Totale costi variabili |  | 49.733,19 €
+Df detrazioni fisse di cui al comma4.5delibera n. 1/DTAC/2025 |  | 
+ΣTF-Totale costi fissi |  | 32.691,21 €
+Costi totali | ΣT = ΣTF + ΣTV | 82.424,40 €
+===== pagina 5: testo =====
+della Repubblica 27 aprile 1999, n. 158 al fine di semplificare l'individuazione
+dei coefficienti relativi alla graduazione delle tariffe il comune può prevedere,
+per gli anni a decorrere dal 2014 e fìno a diversa regolamentazione disposta
+dall'Autorità di regolazione per energia, reti e ambiente, ai sensi dell'articolo
+1, comma 527, della legge 27 dicembre2017, n. 205, l'adozione dei coefficienti
+di cui alle tabelle 2, 3a, 3b, 4a e 4b dell'allegato 1 al citato regolamento di cui
+al decreto del Presidente della Repubblica n. 158 del 1999 inferiori ai minimi
+o superiori ai massimi ivi indicati del 50 per cento, e può altresì non
+considerare i coefficienti di cui alle tabelle 1a e 1b del medesimo allegato 1..”.
+Ritenuto Di Ripartire:
+- I COSTI FISSI tra le categorie di utenze domestiche e utenze non
+domestiche sulla base delle superfici risultanti dalla banca dati
+TARI come da tabella che segue:
+- I COSTI VARIABILI tra le categorie di utenze domestiche e
+utenze non domestiche sulla base dei quantitativi dei rifiuti calcolati,
+per le utenze non domestiche, attraverso la scelta dei Kd (kg/mq
+anno, rapportati ai mq delle singole categorie e sommati), e per le
+utenze domestiche attraverso la differenza con il totale dei rifiuti
+raccolti (criterio esplicitato nelle Linee guida per la redazione del
+Piano finanziario e per l'elaborazione delle tariffe — Dipartimento
+delle Finanze — anno 2013). Di seguito la tabella per la ripartizione
+Attribuzione costi fissi/variabili a utenze domestiche e non domestiche
+Quantità Kg rifiuti 95 Kg rifiuti 5 Kg totali 100
+rifiuti utenze utenze
+prodotti domestiche non
+domesti
+che
+% attribuzione costi a utenze domestiche e non domestiche
+% costi fissi Ctuf - totale Ctuf = € 31.056,65
+Costi totali ΣTd= Ctuf+ utenze 95,00% dei costi fissi ΣTF x 95,00%
+per utenze Ctuv domestiche attribuibili
+domestiche utenze
+€ 78.303,18 domestiche
+% costi Ctuv-totale Ctuv = € 47.246,53
+variabili 95,00% dei costi ΣTV x 95,00%
+utenze variabili
+domestiche attribuibili
+utenze
+domestiche
+% costi fissi Ctnf-totale Ctnf = € 1.634,56
+Costi ΣTn= Ctnf+ utenze non 5,00% dei costi ΣTF x 5,00%
+totali per Ctnv domestiche fissi
+utenze attribuibili
+€ 4.121,22 NON
+NON utenze
+domestiche domestiche
+% costi Ctnv-totale Ctnv = € 2.486,66
+variabili 5,00% dei costi ΣTV x 5,00%
+utenze non variabili
+domestiche attribuibili
+NON
+DELIBERA DI CONSIGLIO n. 10 del 23-07-2026 - Pag. 5 - COMUNE DI SAN GIOVANNI IN
+GALDO
+----- pagina 5, tabella 1 (7 righe) -----
+Attribuzione costi fissi/variabili a utenze domestiche e non domestiche |  |  |  |  |  |  |  |  |  | 
+Quantità⏎rifiuti⏎prodotti | Kg rifiuti⏎utenze⏎domestiche | 95 |  | Kg rifiuti⏎utenze⏎non⏎domesti⏎che |  | 5 |  | Kg totali | 100 | 
+% attribuzione costi a utenze domestiche e non domestiche |  |  |  |  |  |  |  |  |  | 
+Costi totali⏎per utenze⏎domestiche | ΣTd= Ctuf+⏎Ctuv⏎€ 78.303,18 |  | % costi fissi⏎utenze⏎domestiche |  | 95,00% | Ctuf - totale⏎dei costi fissi⏎attribuibili⏎utenze⏎domestiche | Ctuf =⏎ΣTF x 95,00% |  |  | € 31.056,65
+ |  |  | % costi⏎variabili⏎utenze⏎domestiche |  | 95,00% | Ctuv-totale⏎dei costi⏎variabili⏎attribuibili⏎utenze⏎domestiche | Ctuv =⏎ΣTV x 95,00% |  |  | € 47.246,53
+Costi⏎totali per⏎utenze⏎NON⏎domestiche | ΣTn= Ctnf+⏎Ctnv⏎€ 4.121,22 |  | % costi fissi⏎utenze non⏎domestiche |  | 5,00% | Ctnf-totale⏎dei costi⏎fissi⏎attribuibili⏎NON⏎utenze⏎domestiche | Ctnf =⏎ΣTF x 5,00% |  |  | € 1.634,56
+ |  |  | % costi⏎variabili⏎utenze non⏎domestiche |  | 5,00% | Ctnv-totale⏎dei costi⏎variabili⏎attribuibili⏎NON | Ctnv =⏎ΣTV x 5,00% |  |  | € 2.486,66
+===== pagina 6: testo =====
+utenze
+domestiche
+Ritenuto di adottare i coefficienti Ka, Kb; Kc, Kd come dettagliati
+nell'allegato A della presente deliberazione, il quale ne costituisce parte
+integrante e sostanziale;
+Ritenuto pertanto, di approvare le tariffe TARI relative all'anno 2026,
+suddivise tra utenze domestiche e utenze non domestiche, come
+dettagliatamente indicate nell'allegato “A” della presente deliberazione, il
+quale costituisce parte integrante della presente deliberazione;
+Richiamati:
+- l'art. 13, comma 15, del D.L. 6 dicembre 2011, n. 201 convertito dalla
+Legge 22 dicembre 2011, n.214, come modificato dall’art.15 bis del D.L.
+30 aprile 2019 n. 34 convertito dalla Legge 28 giugno 2019 n. 58 che
+dispone “A decorrere dall'anno di imposta 2020, tutte le delibere
+regolamentari e tariffarie relative alle entrate tributarie dei comuni sono
+inviate al Ministero dell'economia e delle finanze - Dipartimento delle
+finanze, esclusivamente per via telematica, mediante inserimento del
+testo delle stesse nell'apposita sezione del portale del federalismo fiscale,
+per la pubblicazione nel sito informatico di cui all'articolo 1, comma 3,
+del decreto legislativo 28 settembre 1998, n. 360”;
+- l'art. 13, comma 15-ter, del D.L. 6 dicembre 2011, n. 201, in base al
+quale: “A decorrere dall'anno di imposta 2020, le delibere e i
+regolamenti concernenti i tributi comunali diversi dall'imposta di
+soggiorno, dall'addizionale comunale all'imposta sul reddito delle
+persone fisiche (IRPEF), dall'imposta municipale propria (IMU) e dal
+tributo per i servizi indivisibili (TASI) acquistano efficacia dalla data
+della pubblicazione effettuata ai sensi del comma 15, a condizione che
+detta pubblicazione avvenga entro il 28 ottobre dell'anno a cui la
+delibera o il regolamento si riferisce; a tal fine, il comune è tenuto a
+effettuare l'invio telematico di cui al comma 15 entro il termine
+perentorio del 14 ottobre dello stesso anno. I versamenti dei tributi
+diversi dall'imposta di soggiorno, dall'addizionale comunale all’IRPEF,
+dall'IMU e dalla TASI la cui scadenza è fissata dal comune prima del lº
+dicembre di ciascun anno devono essere effettuati sulla base degli atti
+applicabili per l'anno precedente. I versamenti dei medesimi tributi la
+cui scadenza è fissata dal comune in data successiva al lº dicembre di
+ciascun anno devono essere effettuati sulla base degli atti pubblicati
+entro il 28 ottobre, a saldo dell'imposta dovuta per l'intero anno, con
+eventuale conguaglio su quanto già versato. In caso di mancata
+pubblicazione entro il termine del 28 ottobre, si applicano gli atti
+adottati per l'anno precedente”;
+- l’art.1, comma 666, della Legge 27 dicembre 2013, n.147, che conferma
+l'applicazione del Tributo Provinciale per l'esercizio delle funzioni di
+tutela protezione ed igiene dell'ambiente di cui all’art.19 del D.Lgs.
+30dicembre 1992, n. 504;
+- l’art.19, comma 7, del D.Lgs. 30 dicembre 1992, n.504, come modificato
+dall'art. 38-bis del D.L. 26 ottobre 2019, n.124 in base al quale “Salva
+diversa de
+----- pagina 6, tabella 1 (1 righe) -----
+ |  |  |  | utenze⏎domestiche |  | 

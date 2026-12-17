@@ -1,0 +1,125 @@
+===== pagina 3: testo =====
+- le tariffe della TARI sono determinate sulla base del piano finanziario con specifica deliberazione del
+Consiglio comunale da adottare entro la data fissata da norme statali di approvazione del bilancio di
+previsione relativo alla stessa annualità;
+- la tariffa è composta da una quota fissa, determinata in relazione alle componenti essenziali del costo del
+servizio, riferite in particolare agli investimenti per opere e ai relativi ammortamenti, e da una quota
+variabile, rapportata alle quantità di rifiuti conferiti, alle modalità del servizio fornito e all’entità dei
+costi di gestione, in modo che sia assicurata la copertura integrale dei costi di investimento e di
+esercizio, compresi i costi di smaltimento;
+- la tariffa è articolata nelle fasce di utenza domestica e di utenza non domestica;
+Richiamate le deliberazioni dell’ARERA:
+ n. 443 del 31 ottobre 2019 che ha definito i criteri di riconoscimento dei costi efficienti
+di esercizio e di investimento del servizio integrato dei rifiuti, per il periodo 2018-
+2021, approvando il “Metodo Tariffario per il servizio integrato di gestione dei Rifiuti”
+(MTR).
+ n. 444/2019 del 31 ottobre 2019 riguardante disposizioni in materia di trasparenza
+nel servizio di gestione dei rifiuti urbani e assimilati;
+ n. 57 del 3 marzo 2020, contenente semplificazioni procedurali per la disciplina
+tariffaria del servizio integrato dei rifiuti;
+ n. 2 del 27 marzo 2020, contenente chiarimenti su aspetti applicativi della disciplina
+tariffaria del servizio integrato dei rifiuti;
+ n. 158/2020/R/RIF del 5 maggio 2020 che prevede misure di tutela per utenze non
+domestiche soggette a sospensione dall’attività per emergenza COVID 19;
+ n. 238/2020/R/RIF del 23 giugno 2020 relativa all’adozione di misure per la copertura
+dei costi efficienti di esercizio e di investimento del servizio di gestione integrata dei
+rifiuti, anche differenziati, urbani ed assimilati, per il periodo 2020-2021 tenuto conto
+dell’emergenza epidemiologica da COVID-19;
+ n. 493/2020/R/RIF del 24 novembre 2020 con la quale ARERA introduce nuovi
+parametri per la determinazione dei costi da inserire nel PEF TARI per l’anno 2021;
+ n. 363/2021/R/RIF del 3 agosto 2021, con la quale è stato avviato il secondo periodo
+di regolazione tariffaria per il settore dei rifiuti, MTR-2, valido dal 2022 al 2025 con cui
+sono stati definiti i criteri per il riconoscimento dei costi efficienti di esercizio e di
+investimento del servizio integrato dei rifiuti per il periodo indicato nonché i criteri di
+traenza nella gestione dei rifiuti urbani;
+ n. 459/2021/R/RIF del 26 ottobre 2021 di valorizzazione dei parametri alla base del
+calcolo dei costi d'uso del capitale in attuazione del metodo tariffario rifiuti (MTR-2).
+ n. 15/2022/R/RIF del 18 gennaio 2022, recante “Regolazione della qualità del
+servizio di gestone dei rifiuti urbani” e il relativo Allegato A (TQRIF);
+ n. 68/2022/R/RIF del 22 febbraio 2022, recante “Valorizzazione dei parametri
+finanziari alla base del ca
+===== pagina 8: testo =====
+allega alla presente deliberazione sub “A” per farne parte integrante e sostanziale, dal quale si evince quanto
+segue:
+TVa dopo distribuzione delta (ΣTa-ΣTmax) 119.628
+TFa dopo distribuzione delta (ΣTa-ΣTmax) 116.788
+Ta=TVa+TFa dopo distribuzione delta (ΣTa-ΣTmax) 236.416
+Detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 - parte fissa 2.890
+ΣTVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazion 119.628
+ΣTFa totale delle entrate tariffarie relative alle componenti di costo fisso dopo le detrazioni 113.898
+totale al netto delle detrazioni 233.526
+;
+Ritenuto di dover suddividere la quota variabile della tariffa ammontante a € 119.628,00 in variabile presuntiva
+(€ 57.640,80) e in variabile puntuale (a misura) (€ 61.987,20) riferimenti al costo complessivo del servizio
+di gestione dei rifiuti urbani ed assimilati per l'anno 2026;
+Tenuto conto che il piano finanziario è corredato dalle informazioni e dagli atti necessari alla validazione dei
+dati impiegati e, in particolare, da:
+• la dichiarazione, resa ai sensi del D.P.R. 445/00, sottoscritta dal legale rappresentante del soggetto che ha
+redatto il piano, attestante la veridicità dei dati trasmessi e la corrispondenza tra i valori riportati nella
+modulistica con i valori desumibili dalla documentazione contabile di riferimento tenuta ai sensi di legge;
+• la relazione che illustra sia i criteri di corrispondenza tra i valori riportati nella modulistica con i valori
+desumibili dalla documentazione contabile, sia le evidenze contabili sottostanti;
+Visto il vigente regolamento comunale per la disciplina della Tassa sui Rifiuti (TARI), approvato con
+deliberazione del Consiglio Comunale n. 11 del 16/11/2018 e successive modificazioni ed integrazioni;
+Visti, inoltre:
+• l’art. 1, comma 654, della Legge n. 27 dicembre 2013, n. 147, il quale prescrive che, in ogni caso, deve essere
+assicurata la copertura integrale dei costi di investimento e di esercizio relativi al servizio, ricomprendendo anche
+i costi di cui all‘articolo 15 del decreto legislativo 13 gennaio 2003, n. 36, ad esclusione dei costi relativi ai rifiuti
+speciali al cui smaltimento provvedono a proprie spese i relativi produttori comprovandone l'avvenuto
+trattamento in conformità alla normativa vigente;
+• l’art. 1, comma 662, della Legge 27 dicembre 2013, n. 147, che stabilisce l’applicazione del tributo in base a
+tariffa giornaliera per coloro che occupano o detengono temporaneamente, con o senza autorizzazione, locali od
+aree pubbliche o di uso pubblico;
+VISTO l’art.57 bis comma 1, lettera a) del D.L. n.124 del 26/10/2019 che ha modificato l’art. 1, comma 652,
+della Legge n. 147/2013 prevedendo “(…) Nelle more della revisione del regolamento di cui al decreto del
+Presidente della Repubblica 27 aprile 1999, n. 158, al fine di semplificare l'individuazione dei coefficienti
+relativi alla graduazione delle tariffe il comune può prevedere, per gli anni a decorrere dal 2014 e fino a diversa
+regolame
+----- pagina 8, tabella 1 (9 righe) -----
+TVa dopo distribuzione delta (ΣTa-ΣTmax) | 119.628
+TFa dopo distribuzione delta (ΣTa-ΣTmax) | 116.788
+Ta=TVa+TFa dopo distribuzione delta (ΣTa-ΣTmax) | 236.416
+Detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 - parte fissa | 2.890
+ | 
+ΣTVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazion | 119.628
+ΣTFa totale delle entrate tariffarie relative alle componenti di costo fisso dopo le detrazioni | 113.898
+ | 
+totale al netto delle detrazioni | 233.526
+----- pagina 8, tabella 2 (4 righe) -----
+Visto |  | l’articolo |  |  |  |  | 1, | comma |  |  |  | 6 | 77, |  |  | della |  |  |  | Legge |  | 30 |  | dicembre |  |  |  |  | 2025, |  |  | n. |  | 199 |  |  |  | (Legge |  |  | d | i | bilancio |  |  | 2026), |  |  |  | che |  |  |  | ha
+modificato |  |  | l’articol |  |  |  |  | o | 3, |  | comma |  |  |  |  | 5-quinquies, |  |  |  |  |  | del |  |  | decreto-legge |  |  |  |  |  | 30 |  | dicembre |  |  |  |  |  |  | 2021 |  | , | n. |  | 228, | convertito |  |  |  |  |  |  | con | 
+modificazioni |  |  |  |  | dalla |  |  | legge |  |  |  | 25 |  | febbraio |  |  |  |  |  | 2022, |  | n. |  | 15, |  | stabilendo |  |  |  | che |  |  | il |  | termine |  |  |  |  | per |  | l’approvazione |  |  |  |  |  | del |  |  | Piano |  |  | 
+Economico |  |  | Finanziario, |  |  |  |  |  |  | delle |  |  | tariffe |  |  |  | e | dei |  | regolamenti |  |  |  |  |  | della | TARI |  |  | è | fissato |  |  |  |  | al |  | 31 | luglio |  |  | di | ciascun |  |  | anno. |  |  |  |  |  |  |  | 
+===== pagina 10: testo =====
+1. di approvare le tariffe TARI relative all'anno 2026, suddivise tra utenze domestiche e utenze non
+domestiche, come dettagliatamente indicate nel dispositivo della presente deliberazione;
+2. Di scegliere i coefficienti di potenziale produzione dei rifiuti Ka e Kb per la determinazione della tariffa
+relativa alle Utenze Domestiche, ed i coefficienti Kc e Kd per quelle non Domestiche, sulla base delle
+tabelle di cui al DPR n. 158/1999, utilizzando la possibilità di deroga per la categoria 16, come sotto meglio
+specificato;
+3. di definire i parametri e i valori da applicare al fine del conteggio della tariffa a volume anche in funzione
+della capacità dei cassonetti, stabilendone le soglie minime;
+TENUTO CONTO che:
+- nella scelta dei coefficienti per la determinazione della tariffa l'ente gode di ampia discrezionalità e può
+derogare, anche ai limiti minimi e massimi indicati dal DPR 158/1999, in presenza di specifiche situazioni locali
+e produttive. L'individuazione di coefficienti, ad hoc, per le categorie anzidette è basata sulla considerazione
+della realtà comunale il cui tessuto è fortemente ancorato all'attività produttiva e segnatamente industriale.
+Inoltre, i coefficienti di cui al DPR in questione risalenti al 1999, sono stati previsti per un'amplissima area
+geografica (il nord Italia), e quindi non possono sufficientemente rappresentare la realtà locale che in questi anni
+ha subito profonde modifiche al proprio tessuto economico e alle dinamiche di calcolo del metodo normalizzato.
+Inoltre, per effetto del meccanismo previsto dal metodo normalizzato, le tariffe delle categorie a più elevata
+produzione di rifiuti (segnatamente gli esercizi commerciali di somministrazione alimenti e bevande),
+subirebbero un notevolissimo incremento in palese contraddizione con i principi di perequazione ed equilibrio
+tariffario e fiscale voluto dal legislatore;
+- è stata redatta l’allegata proposta di adozione delle tariffe TARI, per le utenze domestiche e non domestiche,
+determinate sulla base del Piano Finanziario come sopra approvato e delle banche dati dei contribuenti,
+finalizzata ad assicurare la copertura integrale dei costi del servizio per l’anno 2026;
+- si è ritenuto di fissare i coefficienti Kb, Kc e Kd di cui al decreto del Presidente della Repubblica 27 aprile
+1999, n. 158, salvo quanto detto al capoverso che precede, in modo tale da garantire il miglior equilibrio tra le
+varie tipologie di utenza raggiungibile con riferimento alla realtà ed alla tipicità del nostro territorio, rispetto a
+quanto proposto dalle tabelle 2, 3 e 4 dello stesso decreto;
+- per il conteggio della tariffa a volume si considera quanto segue:
+- tenuto conto che le utenze sono dotate di cassonetti con capienza variabile da 50 - 120 - 240 – 360 – 660 –
+1100 litri, non necessariamente proporzionati alla reale potenzialità produttiva, ma distribuiti precedentemente in
+base ad esigenze individuali soddisfatte nel periodo di vigenza della Tari non a volume, in cui non era
+determ

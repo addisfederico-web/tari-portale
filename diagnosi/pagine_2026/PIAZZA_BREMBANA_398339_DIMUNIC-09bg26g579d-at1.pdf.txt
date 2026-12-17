@@ -1,0 +1,52 @@
+===== pagina 1: testo =====
+Allegato alla Delibera di Consiglio Comunale n.9 del 28.04.2026
+PEF 2026-2029
+2026 2027 2028 2029
+Comune di Piazza Brembana Comune di Piazza Brembana Comune di Piazza Brembana Comune di Piazza Brembana
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 1 7.514 - 1 7.514 1 7.772 - 1 7.772 1 7.772 - 1 7.772 1 7.772 - 1 7.772
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - - - - - - - - - - - -
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 4 5.538 - 4 5.538 4 6.208 - 4 6.208 4 6.208 - 4 6.208 4 6.208 - 4 6.208
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 8 2.216 - 8 2.216 8 2.709 - 8 2.709 8 3.461 - 8 3.461 8 3.461 - 8 3.461
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV 1 .235 - 1 .235 1 .235 - 1 .235 1 .235 - 1 .235 1 .235 - 1 .235
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63 0 ,63
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 1 3.579 - 1 3.579 1 3.778 - 1 3.778 1 3.778 - 1 3.778 1 3.778 - 1 3.778
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 1 4.942 - 1 4.942 1 5.162 - 1 5.162 1 5.162 - 1 5.162 1 5.162 - 1 5.162
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 1 7.968 - 1 7.968 1 8.232 - 1 8.232 1 8.232 - 1 8.232 1 8.232 - 1 8.232
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - - - - - - - - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - - - - - - - - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 1 2.604 1 2.604 1 2.708 1 2.708 1 2.708 1 2.708 1 2.708 1 2.708
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 1 28.535 1 2.604 1 41.139 1 29.691 1 2.708 1 42.399 1 30.443 1 2.708 1 43.151 1 30.443 1 2.708 1 43.151
+Costi dell’attività di spazzamen
+----- pagina 1, tabella 1 (69 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  | 
+ | Comune di Piazza Brembana |  |  | Comune di Piazza Brembana |  |  | Comune di Piazza Brembana |  |  | Comune di Piazza Brembana |  | 
+ | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | 
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 1 7.514 | - | 1 7.514 | 1 7.772 | - | 1 7.772 | 1 7.772 | - | 1 7.772 | 1 7.772 | - | 1 7.772
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | - | - | - | - | - | - | - | - | - | - | -
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 4 5.538 | - | 4 5.538 | 4 6.208 | - | 4 6.208 | 4 6.208 | - | 4 6.208 | 4 6.208 | - | 4 6.208
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 8 2.216 | - | 8 2.216 | 8 2.709 | - | 8 2.709 | 8 3.461 | - | 8 3.461 | 8 3.461 | - | 8 3.461
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | 1 .235 | - | 1 .235 | 1 .235 | - | 1 .235 | 1 .235 | - | 1 .235 | 1 .235 | - | 1 .235
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | -
+Fattore di Sharing b | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63 | 0 ,63
+Proventi della vendita di materiale ed energia derivante da rifiuti AR | 1 3.579 | - | 1 3.579 | 1 3.778 | - | 1 3.778 | 1 3.778 | - | 1 3.778 | 1 3.778 | - | 1 3.778
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 1 4.942 | - | 1 4.942 | 1 5.162 | - | 1 5.162 | 1 5.162 | - | 1 5.162 | 1 5.162 | - | 1 5.162
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 1 7.968 | - | 1 7.968 | 1 8.232 | - | 1 8.232 | 1 8.232 | - | 1 8.232 | 1 8.232 | - | 1 8.232
+Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | - | - | - | - | - | - | - | - | -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | - | - | - | - | - | - | - | - | -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 1 2.604 | 1 2.604 |  | 1 2.708 | 1 2.708 |  | 1 2.708 | 1 2.708 |  | 1 2.708 | 1 2.708
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 1 28.535 | 1 2.604 | 1 41.139 | 1 29.691 | 1 2.708 | 1 42.399 | 1 30.443 | 1 2.708 | 1 43.151 | 1 30.443 | 1 2.708 | 1 43.151
+ |  |  |  |  |  |  |  |  |  |  |  | 
+Costi dell’attività di spazzamento e di lavaggio CSL | - | 9 .578 | 9 .578 | - | 1 .465 | 1 .465 | - | 1 .465 | 1 .465 | - | 1 .465 | 1 .465

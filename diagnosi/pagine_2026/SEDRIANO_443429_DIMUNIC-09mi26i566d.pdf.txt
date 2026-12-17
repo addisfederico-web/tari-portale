@@ -1,0 +1,51 @@
+===== pagina 7: testo =====
+allegato: PROSPETTO TARIFFE 2026
+2026 2025
+Quota Quota Quota Quota
+fissa variabile fissa variabile
+(€/mq) (€/mq) (€/mq) (€/mq)
+Nuclei familiari con 1 componente 0,8280 86,3280 0,9567 57,1700
+Nuclei familiari con 2 componenti 0,9730 155,3910 1,1241 102,9059
+Nuclei familiari con 3 componenti 1,0870 189,9220 1,2557 125,7739
+Nuclei familiari con 4 componenti 1,1800 215,8200 1,3633 142,9249
+Nuclei familiari con 5 componenti 1,2730 250,3520 1,4709 165,7929
+Nuclei familiari con 6 o più componenti 1,3460 293,5160 1,5546 194,3779
+Quota Quota Quota Quota
+fissa variabile fissa variabile
+(€/mq) (€/mq) (€/mq) (€/mq)
+Associazioni, biblioteche, musei, scuole (ballo,
+guida, ecc.) 0,8830 3,0450 1,1374 1,8065
+Cinematografi e teatri 0,6050 2,0810 0,7793 1,2345
+Autorimesse e magazzini senza alcuna vendita
+diretta 0,9160 3,1560 1,1795 1,8723
+Campeggi, distributori carburanti, impianti sportivi 1,3410 4,6690 1,7271 2,7694
+Stabilimenti balneari 0,8340 2,8860 1,0742 1,7118
+Esposizioni, autosaloni 0,7030 2,4420 0,9057 1,4485
+Alberghi con ristorante 2,3220 8,0820 2,9909 4,7939
+Alberghi senza ristorante 1,6680 5,7720 2,1484 3,4236
+Carceri, case di cura e di riposo, caserme 1,8480 6,3890 2,3801 3,7899
+Ospedali 1,9300 6,7150 2,4854 3,9833
+Uffici, agenzie 2,1260 7,3670 2,7381 4,3701
+Banche, istituti di credito e studi professionali 0,9490 3,3090 1,2216 1,9628
+Negozi abbigliamento, calzature, libreria, cartoleria,
+ferramenta e altri beni durevoli 1,9630 6,8330 2,5275 4,0532
+Edicola, farmacia, tabaccaio, plurilicenze 2,3880 8,2760 3,0751 4,9091
+Negozi particolari quali filatelia, tende e tessuti,
+tappeti, cappelli e ombrelli, antiquariato 1,1780 4,0720 1,5165 2,4155
+Banchi di mercato beni durevoli
+Barbiere, estetista, parrucchiere 2,1100 7,3120 2,7171 4,3371
+Attività artigianali tipo botteghe: falegname,
+idraulico, fabbro, elettricista 1,5210 5,2860 1,9588 3,1356
+Carrozzeria, autofficina, elettrauto 2,0440 7,1100 2,6328 4,2178
+Attività industriali con capannoni di produzione 1,0630 3,6970 1,3691 2,1933
+Attività artigianali di produzione beni specifici 1,3410 4,6550 1,7271 2,7611
+Ristoranti, trattorie, osterie, pizzerie, pub 9,1100 31,6810 16,0076 18,7929
+Mense, birrerie, hamburgherie 7,9320 27,5950 13,1431 21,0561
+Bar, caffè, pasticceria 8,3900 22,5040 10,8051 13,3489
+Supermercato, pane e pasta, macelleria, salumi e
+formaggi, generi alimentari 3,9090 13,6030 5,0340 8,0694
+Plurilicenze alimentari e/o miste 3,4020 11,7930 4,3810 6,9954
+Ortofrutta, pescherie, fiori e piante, pizza al taglio 11,7270 40,7620 19,4408 24,1794
+Ipermercati di generi misti 3,5160 12,2370 4,5285 7,2587
+Banchi di mercato genere alimentari
+Discoteche, night club 2,4210 8,4080 3,1173 4,9873

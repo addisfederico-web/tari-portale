@@ -1,0 +1,36 @@
+===== pagina 1: testo =====
+Comune di PIANICO
+RIPARTIZIONE COSTI TARI ANNO 2026
+ENTRATA TEORICA
+188.451
+QUOTA FISSA QUOTA VARIABILE
+36% 64%
+67.200 121.251
+UTENZE NON UTENZE NON
+UTENZE DOMESTICHE DOMESTICHE UTENZE DOMESTICHE DOMESTICHE
+68% 32% 68% 32%
+45.537 21.663 82.164 39.087
+TOTALE UTENZE TOTALE UTENZE
+DOMESTICHE NON DOMESTICHE
+68% 32%
+127.700 60.751
+ripartizione costi TARI
+all. deliberazione tariffe
+----- pagina 1, tabella 1 (2 righe) -----
+UTENZE DOMESTICHE
+68%⏎45.537
+----- pagina 1, tabella 2 (2 righe) -----
+UTENZE NON⏎DOMESTICHE
+32%⏎21.663
+----- pagina 1, tabella 3 (2 righe) -----
+UTENZE DOMESTICHE
+68%⏎82.164
+----- pagina 1, tabella 4 (2 righe) -----
+UTENZE NON⏎DOMESTICHE
+32%⏎39.087
+----- pagina 1, tabella 5 (2 righe) -----
+TOTALE UTENZE⏎DOMESTICHE
+68%⏎127.700
+----- pagina 1, tabella 6 (2 righe) -----
+TOTALE UTENZE⏎NON DOMESTICHE
+32%⏎60.751

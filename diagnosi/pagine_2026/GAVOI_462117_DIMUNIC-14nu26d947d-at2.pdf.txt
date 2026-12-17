@@ -1,0 +1,41 @@
+===== pagina 1: testo =====
+Tabella Coefficienti - Anno 2026
+COMUNE DI GAVOI 2026
+Utenze Domestiche
+Componenti Ka Kb
+1 - 1 Componente 0,750 1,270
+2 - 2 Componenti 0,880 1,600
+3 - 3 Componenti 1,000 1,800
+4 - 4 Componenti 1,080 2,200
+5 - 5 Componenti 1,110 2,800
+6 - 6 o più Componenti 1,100 2,900
+Attività
+Descrizione Kc Kd
+A01 - Musei, biblioteche, scuole, associazioni, luoghi di culto 0,780 6,820
+A02 - Campeggi, distributori carburanti 1,110 9,750
+A03 - Stabilimenti balneari 1,120 9,960
+A04 - Esposizioni, autosaloni 0,780 6,820
+A05 - Alberghi con ristorante 1,700 16,700
+A06 - Alberghi senza ristorante 1,230 10,880
+A07 - Case di cura e riposo 1,200 10,540
+A08 - Uffici, agenzie 1,300 11,570
+A09 - Banche ed istituti di credito, studi professionali 0,940 8,270
+A10 - Negozi abbigliamento, calzature, libreria, carto 1,450 12,760
+A11 - Edicole, farmacie, tabacchi 1,520 13,340
+A12 - Attività artigianali tipo botteghe (falegname 1,320 11,670
+A13 - Carrozzerie, autofficine, elettrauto 1,450 12,750
+A14 - Attività industriali con capannoni di produzione 1,290 10,000
+A15 - Attività artigianali di produzione beni specifici 1,430 12,510
+A16 - Ristoranti, trattorie, osterie, pizzerie, pub 2,780 24,480
+A17 - Bar, caffè e pasticcerie 2,190 19,650
+A18 - Supermercati, generi alimentari in genere 1,790 15,000
+A19 - Pluirilicenze alimentari 2,140 18,800
+A20 - Ortofrutta, fiorerie, pescherie, pizzerie al 2,150 19,000
+A21 - Discoteche, night club 1,750 15,430
+Stampato il 25/05/2026 Pagina 1 di 1 1
+----- pagina 1, tabella 1 (2 righe) -----
+Utenze Domestiche |  | 
+Componenti | Ka | Kb
+----- pagina 1, tabella 2 (2 righe) -----
+Attività |  | 
+Descrizione | Kc | Kd

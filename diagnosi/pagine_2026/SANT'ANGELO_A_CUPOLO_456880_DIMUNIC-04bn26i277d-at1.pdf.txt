@@ -1,0 +1,80 @@
+===== pagina 9: testo =====
+Indice
+Premessa ................................................................................................................................. 3
+1 – Ambito tariffario, soggetto gestore, documentazione .............................................. 6
+1.1 – Comune ricompreso nell’Ambito Tariffario .................................................................... 6
+1.2 – Soggetti gestori per l’Ambito Tariffario .......................................................................... 6
+1.3 – Impianti di chiusura del ciclo del gestore integrato ........................................................ 6
+1.4 – Documentazione per l’Ambito Tariffario ........................................................................ 7
+1.5 – Altri elementi da segnalare ............................................................................................. 8
+2 – Attività di Validazione .................................................................................................. 9
+3 – Valutazioni di competenza dell’Ente Territorialmente Competente .................... 10
+3.1 – Limite alla crescita annuale delle entrate tariffarie ....................................................... 10
+3.1.1 – Coefficiente di recupero di produttività (Xa) ..................................................... 11
+3.1.2 – Coefficiente di potenziamento (Ka) ..................................................................... 13
+3.1.3 – Coefficiente CRI .................................................................................................. 16
+3.2 – Costi operativi incentivanti (COnewexp e COIexp) ......................................................... 16
+3.2.1 – Componenti previsionali COnew ....................................................................... 16
+3.2.2 – Componenti previsionali COInew ...................................................................... 17
+3.3 – Costi operativi di gestione associati a specifiche finalità (ANT) ................................... 17
+3.3.1 – Componente previsionale CTSexp ..................................................................... 17
+3.3.2 – Componenti previsionali C ............................................................................ 18
+116a
+3.3.3 – Componenti previsionali CQ .............................................................................. 19
+3.3.4 – Componenti previsionali CO ........................................................................ 20
+ANT
+3.4 – Ricavi e valorizzazione del fattore di sharing ............................................................... 20
+3.5 – Cespiti e costi del capitale.............................................................................................. 23
+3.6 – Conguagli ...................................................................................................................... 23
+3.7 – Valutazioni in ordine all’equilibrio economico finanziario ........................................... 24
+3.8 – Rinuncia al ricono
+===== pagina 37: testo =====
+PEF 2026-2029
+2026 2027 2028 2029 Post 2029
+SANT'ANGELO A CUPOLO SANT'ANGELO A CUPOLO SANT'ANGELO A CUPOLO SANT'ANGELO A CUPOLO SANT'ANGELO A CUPOLO
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 6 1.577 - 6 1.577 6 0.370 - 6 0.370 6 0.370 - 6 0.370 6 0.370 - 6 0.370
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - 4 7.140 4 7.140 - 5 6.506 5 6.506 - 5 6.506 5 6.506 - 5 6.506 5 6.506
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 5 0.303 - 5 0.303 4 9.317 - 4 9.317 4 9.317 - 4 9.317 4 9.317 - 4 9.317
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 73.229 - 1 73.229 1 69.832 - 1 69.832 1 69.832 - 1 69.832 1 69.832 - 1 69.832
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20 0 ,20
+Proventi della vendita di materiale ed energia derivante da rifiuti AR - - - - - - - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 3 .881 - 3 .881 3 .805 - 3 .805 3 .805 - 3 .805 3 .805 - 3 .805
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 7 76 - 7 76 7 61 - 7 61 7 61 - 7 61 7 61 - 7 61
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - 1 1.058 3 .608 1 4.666 1 5.045 5 .845 2 0.889 1 4.241 5 .566 1 9.807
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - 1 1.058 3 .608 1 4.666 1 5.045 5 .845 2 0.889 1 4.241 5 .566 1 9.807 8 .440 3 .300 1 1.740
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 4 5.620 4 5.620 5 2.481 5 2.481 5 2.481 5 2.481 5 2.481 5 2.481
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 2 84.333 9 2.760 3 77.093 2 89.816 1
+----- pagina 37, tabella 1 (83 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  |  | Post 2029 |  | 
+ |  | SANT'ANGELO A CUPOLO |  |  | SANT'ANGELO A CUPOLO |  |  | SANT'ANGELO A CUPOLO |  |  | SANT'ANGELO A CUPOLO |  |  | SANT'ANGELO A CUPOLO |  | 
+ |  | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 6 1.577 | - | 6 1.577 | 6 0.370 | - | 6 0.370 | 6 0.370 | - | 6 0.370 | 6 0.370 | - | 6 0.370 |  |  | 
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | 4 7.140 | 4 7.140 | - | 5 6.506 | 5 6.506 | - | 5 6.506 | 5 6.506 | - | 5 6.506 | 5 6.506 |  |  | 
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 5 0.303 | - | 5 0.303 | 4 9.317 | - | 4 9.317 | 4 9.317 | - | 4 9.317 | 4 9.317 | - | 4 9.317 |  |  | 
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 1 73.229 | - | 1 73.229 | 1 69.832 | - | 1 69.832 | 1 69.832 | - | 1 69.832 | 1 69.832 | - | 1 69.832 |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Fattore di Sharing b | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 | 0 ,20 |  |  | 
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 3 .881 | - | 3 .881 | 3 .805 | - | 3 .805 | 3 .805 | - | 3 .805 | 3 .805 | - | 3 .805 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 7 76 | - | 7 76 | 7 61 | - | 7 61 | 7 61 | - | 7 61 | 7 61 | - | 7 61 |  |  | 
+ | Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | 1 1.058 | 3 .608 | 1 4.666 | 1 5.045 | 5 .845 | 2 0.889 | 1 4.241 | 5 .566 | 1 9.807 |  |  | 
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | 1 1.058 | 3 .608 | 1 4.666 | 1 5.045 | 5 .845 | 2 0.889 | 1 4.241 | 5 .566 | 1 9.807 | 8 .440 | 3 .300 | 1 1.740
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 4 5.620 | 4 5.620 |  | 5 2.481 | 5 2.481 |  | 5 2.481 | 5 2.481 |  | 5 2.481 | 5 2.481 |  |  | 
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 2 84.333 | 9 2.760 | 3 77.093 | 2 89.816 | 1 12.595 | 4 02.411 | 2 93.803 | 1 14.832 | 4 08.634 | 2 92.999 | 1 14.553 | 4 07.552 |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL | 5 0.313 | 4 5.088 | 9 5.402 | 4 9.327 | 4 4.204 | 9 3.531 | 4 9.327 | 4 4.204 | 9 3.531 | 4 9.327 | 4 4.204 | 9 3.531 |  |  | 

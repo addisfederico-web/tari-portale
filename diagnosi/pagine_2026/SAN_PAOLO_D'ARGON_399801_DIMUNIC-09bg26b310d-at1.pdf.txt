@@ -1,0 +1,56 @@
+===== pagina 5: testo =====
+30/04/26, 09:27 Stampa listino
+Statistiche utenze domestiche per categoria
+Riepilogo del numero di utenze attive nel giorno di riferimento e delle relative metrature suddivise per categorie domestiche.
+Metri Numero Volume Volume Volume
+Categoria
+quadrati utenze conferito medio/utenza min./grat.
+Componenti 01 69.583,67 622 57.240,00 92,03 200,00
+Componenti 02 86.929,60 663 103.120,00 155,54 240,00
+Componenti 03 59.200,15 446 99.840,00 223,86 320,00
+Componenti 04 59.818,44 431 102.680,00 238,24 400,00
+Componenti 05 11.495,00 89 26.960,00 302,92 480,00
+Componenti 06 o più 9.506,00 68 15.400,00 226,47 560,00
+Totale 296.532,86 2319 405.240,00
+https://sanpaolo.servizicomunali.it/Listino_Dossier.aspx?CodListino=154 5/28
+===== pagina 15: testo =====
+30/04/26, 09:27 Stampa listino
+Coefficienti utenze domestiche
+Riepilogo delle quote fisse e variabili prima e dopo la compensazione della copertura e dei relativi introiti per ogni categoria domestica.
+Intr.
+Quota Quota Intr. Quota
+Fissa Variabile Quota Fissa Variabile Intr. Intr. Intr.
+Pre Quota Pre Quota Pre Intr. Pre Quota Quote Quote Volume
+Categoria copertura Fissa copertura Variabile copertura Quota Fissa copertura Variabile Servizi servizi Min./Grat.
+Componenti 01 € 0,3075 € 0,30840 € 32,2169 € 33,25030 € 21.324,7682 € 21.387,1821 € 19.444,8556 € 20.068,5760 € 0,0000 -€ 5.524,7831
+Componenti 02 € 0,3624 € 0,36340 € 75,5475 € 77,97100 € 31.486,7264 € 31.573,6099 € 48.391,7491 € 49.944,1196 € 0,0000 -€ 4.606,7280
+Componenti 03 € 0,4058 € 0,40690 € 97,2798 € 100,40030 € 24.069,0373 € 24.134,2810 € 41.897,8779 € 43.241,8573 € 0,0000 -€ 3.527,4374
+Componenti 04 € 0,4399 € 0,44120 € 118,6682 € 122,47480 € 26.328,0814 € 26.405,8866 € 49.650,0248 € 51.242,6855 € 0,0000 -€ 5.735,3764
+Componenti 05 € 0,4730 € 0,47430 € 156,1275 € 161,13560 € 5.420,7832 € 5.435,6817 € 13.597,3788 € 14.033,5418 € 0,0000 -€ 1.296,4649
+Componenti 06 o più € 0,5036 € 0,50500 € 184,0718 € 189,97640 € 4.807,8621 € 4.821,2279 € 12.395,3950 € 12.793,0106 € 0,0000 -€ 1.865,7248
+Totale € 113.437,2586 € 113.757,8692 € 185.377,2812 € 191.323,7908 € 0,0000 € 0,0000 -€ 22.556,5146
+https://sanpaolo.servizicomunali.it/Listino_Dossier.aspx?CodListino=154 15/28
+----- pagina 15, tabella 1 (3 righe) -----
+Categoria | Quota⏎Fissa⏎Pre⏎copertura | Quota⏎Fissa | Quota⏎Variabile⏎Pre⏎copertura | Quota⏎Variabile | Intr.⏎Quota Fissa⏎Pre⏎copertura | Intr.⏎Quota Fissa | Intr.⏎Quota⏎Variabile⏎Pre⏎copertura | Intr.⏎Quota⏎Variabile | Quote⏎Servizi | Intr.⏎Quote⏎servizi | Intr.⏎Volume⏎Min./Grat.
+Componenti 01⏎Componenti 02⏎Componenti 03⏎Componenti 04⏎Componenti 05⏎Componenti 06 o più | € 0,3075⏎€ 0,3624⏎€ 0,4058⏎€ 0,4399⏎€ 0,4730⏎€ 0,5036 | € 0,30840⏎€ 0,36340⏎€ 0,40690⏎€ 0,44120⏎€ 0,47430⏎€ 0,50500 | € 32,2169⏎€ 75,5475⏎€ 97,2798⏎€ 118,6682⏎€ 156,1275⏎€ 184,0718 | € 33,25030⏎€ 77,97100⏎€ 100,40030⏎€ 122,47480⏎€ 161,13560⏎€ 189,97640 | € 21.324,7682⏎€ 31.486,7264⏎€ 24.069,0373⏎€ 26.328,0814⏎€ 5.420,7832⏎€ 4.807,8621 | € 21.387,1821⏎€ 31.573,6099⏎€ 24.134,2810⏎€ 26.405,8866⏎€ 5.435,6817⏎€ 4.821,2279 | € 19.444,8556⏎€ 48.391,7491⏎€ 41.897,8779⏎€ 49.650,0248⏎€ 13.597,3788⏎€ 12.395,3950 | € 20.068,5760⏎€ 49.944,1196⏎€ 43.241,8573⏎€ 51.242,6855⏎€ 14.033,5418⏎€ 12.793,0106 |  | € 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000 | -€ 5.524,7831⏎-€ 4.606,7280⏎-€ 3.527,4374⏎-€ 5.735,3764⏎-€ 1.296,4649⏎-€ 1.865,7248
+Totale |  |  |  |  | € 113.437,2586 | € 113.757,8692 | € 185.377,2812 | € 191.323,7908 | € 0,0000 | € 0,0000 | -€ 22.556,5146
+===== pagina 17: testo =====
+30/04/26, 09:27 Stampa listino
+Riepilogo introiti categorie domestiche
+Riepilogo degli introiti inerenti la quota fissa, la quota variabile e le relative riduzioni per ogni categoria di utenza domestica.
+Riduzioni Totale Riduzioni Totale Riduzioni Totale Riduzioni Totale Introiti Introiti
+Quota Quota Quota Quota Quota Quota Quota Quota Quota Quota Quota Quota Volume Volume
+Categoria Fissa Fissa Fissa Variabile Variabile Variabile Globale Globale Globale Servizi Servizi Servizi Min./Grat. Conferito
+Componenti 01 € 21.387,1821 € 0,0000€ 21.387,1821€ 20.588,9482 -€ 520,3722 € 20.068,5760 € 41.455,7581 -€ 222,3564 € 41.233,4017 € 0,0000 € 0,0000 -€ 5.524,7831 € 0,0000
+Componenti 02 € 31.573,6099 € 0,0000€ 31.573,6099€ 51.719,5513 -€ 1.775,4317 € 49.944,1196 € 81.517,7295 -€ 142,5439 € 81.375,1856 € 0,0000 € 0,0000 -€ 4.606,7280 € 0,0000
+Componenti 03 € 24.134,2810 € 0,0000€ 24.134,2810€ 44.867,9300 -€ 1.626,0727 € 43.241,8573 € 67.376,1383 € 0,0000 € 67.376,1383 € 0,0000 € 0,0000 -€ 3.527,4374 € 0,0000
+Componenti 04 € 26.405,8866 € 0,0000€ 26.405,8866€ 52.789,9935 -€ 1.547,3080 € 51.242,6855 € 77.648,5721 -€ 172,8386 € 77.475,7335 € 0,0000 € 0,0000 -€ 5.735,3764 € 0,0000
+Componenti 05 € 5.435,6817 € 0,0000 € 5.435,6817€ 14.314,5800 -€ 281,0382 € 14.033,5418 € 19.469,2235 € 0,0000 € 19.469,2235 € 0,0000 € 0,0000 -€ 1.296,4649 € 0,0000
+Componenti 06 o più € 4.821,2279 € 0,0000 € 4.821,2279€ 12.966,7999 -€ 173,7893 € 12.793,0106 € 17.614,2385 -€ 195,5361 € 17.418,7024 € 0,0000 € 0,0000 -€ 1.865,7248 € 0,0000
+€ € €
+Totale 113.757,8692 € 0,0000 113.757,8692 197.247,8029 -€ 5.924,0121€ 191.323,7908€ 305.081,6600 -€ 733,2750€ 304.348,3850 € 0,0000 € 0,0000 € 0,0000 -€ 22.556,5146 € 0,0000
+https://sanpaolo.servizicomunali.it/Listino_Dossier.aspx?CodListino=154 17/28
+----- pagina 17, tabella 1 (3 righe) -----
+Categoria | Quota⏎Fissa | Riduzioni⏎Quota⏎Fissa | Totale⏎Quota⏎Fissa | Quota⏎Variabile | Riduzioni⏎Quota⏎Variabile | Totale⏎Quota⏎Variabile | Quota⏎Globale | Riduzioni⏎Quota⏎Globale | Totale⏎Quota⏎Globale | Quota⏎Servizi | Riduzioni⏎Quota⏎Servizi | Totale⏎Quota⏎Servizi | Introiti⏎Volume⏎Min./Grat. | Introiti⏎Volume⏎Conferito
+Componenti 01⏎Componenti 02⏎Componenti 03⏎Componenti 04⏎Componenti 05⏎Componenti 06 o più | € 21.387,1821⏎€ 31.573,6099⏎€ 24.134,2810⏎€ 26.405,8866⏎€ 5.435,6817⏎€ 4.821,2279 | € 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000 | € 21.387,1821⏎€ 31.573,6099⏎€ 24.134,2810⏎€ 26.405,8866⏎€ 5.435,6817⏎€ 4.821,2279 | € 20.588,9482⏎€ 51.719,5513⏎€ 44.867,9300⏎€ 52.789,9935⏎€ 14.314,5800⏎€ 12.966,7999 | -€ 520,3722⏎-€ 1.775,4317⏎-€ 1.626,0727⏎-€ 1.547,3080⏎-€ 281,0382⏎-€ 173,7893 | € 20.068,5760⏎€ 49.944,1196⏎€ 43.241,8573⏎€ 51.242,6855⏎€ 14.033,5418⏎€ 12.793,0106 | € 41.455,7581⏎€ 81.517,7295⏎€ 67.376,1383⏎€ 77.648,5721⏎€ 19.469,2235⏎€ 17.614,2385 | -€ 222,3564⏎-€ 142,5439⏎€ 0,0000⏎-€ 172,8386⏎€ 0,0000⏎-€ 195,5361 | € 41.233,4017⏎€ 81.375,1856⏎€ 67.376,1383⏎€ 77.475,7335⏎€ 19.469,2235⏎€ 17.418,7024 |  | € 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000 | € 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000 | -€ 5.524,7831⏎-€ 4.606,7280⏎-€ 3.527,4374⏎-€ 5.735,3764⏎-€ 1.296,4649⏎-€ 1.865,7248 | € 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000⏎€ 0,0000
+Totale | €⏎113.757,8692 | € 0,0000 | €⏎113.757,8692 | €⏎197.247,8029 | -€ 5.924,0121 | € 191.323,7908 | € 305.081,6600 | -€ 733,2750 | € 304.348,3850 | € 0,0000 | € 0,0000 | € 0,0000 | -€ 22.556,5146 | € 0,0000

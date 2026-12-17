@@ -1,0 +1,29 @@
+===== pagina 2: testo =====
+CALCOLO TARI 2016
+SOVICILLE - TARI 2026
+GeFIn Colle di Val d'Elsa
+Simulazione id Generata il Anno di Riferimento
+Parametri Usati
+86 20/07/2026 17:05 2016
+Limite Coefficiente Tipo Calcolo Rifiuti
+Note
+Altro Entrate Anno Pre
+SOVICILLE - 59,50% DOM 40,50% NON DOM - PEF 2.071.205 € -
+COEFF 2025
+Risultati Utenze Domestiche
+Tariffe Coefficenti Usati
+Tipologia Fissa Variabile Ka Kb
+Famiglia 1 Componente 0,55 127,10 0,86 1,00
+Famiglia 2 Componenti 0,60 203,37 0,94 1,60
+Famiglia 3 Componenti 0,65 254,21 1,02 2,00
+Famiglia 4 Componenti 0,70 279,63 1,10 2,20
+Famiglia 5 Componenti 0,75 368,60 1,17 2,90
+Famiglia 6 o più Componenti 0,79 432,15 1,23 3,40
+Colle di Val d'Elsa 21 luglio 2026 17:01 Pag. 2 di 4
+----- pagina 2, tabella 1 (2 righe) -----
+Parametri Usati
+Limite Coefficiente Tipo Calcolo Rifiuti⏎Altro Entrate Anno Pre
+----- pagina 2, tabella 2 (3 righe) -----
+Risultati Utenze Domestiche
+Tariffe Coefficenti Usati⏎Tipologia Fissa Variabile Ka Kb
+Famiglia 1 Componente 0,55 127,10 0,86 1,00⏎Famiglia 2 Componenti 0,60 203,37 0,94 1,60⏎Famiglia 3 Componenti 0,65 254,21 1,02 2,00⏎Famiglia 4 Componenti 0,70 279,63 1,10 2,20⏎Famiglia 5 Componenti 0,75 368,60 1,17 2,90⏎Famiglia 6 o più Componenti 0,79 432,15 1,23 3,40

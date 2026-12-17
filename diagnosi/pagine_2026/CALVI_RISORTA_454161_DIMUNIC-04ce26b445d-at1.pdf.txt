@@ -1,0 +1,175 @@
+===== pagina 1: testo =====
+PROSPETTO DI CALCOLO DELLE TARIFFE
+CSL
+CARC
+Comuni oltre 5.000 abitanti SUD CGG
+CCD
+DATI GENERALI inserire % AC
+Costi fissi no K n-1 0,00% 504.234,00 Costi fissi no K Totale 504.234,00 762.091,00
+CKn 0,00 CKn
+Costi variab n-1 0,00% 762.091,00 Costi variabili
+Riduz. Rd Ud € 0,00 Riduz. Rd Ud
+Totale RSU kg 669.768,00
+Tasso inflaz. Ip 0,00%
+Recup. Prod. Xn 0,00%
+DISTRIBUZIONE DATI
+RIFIUTI COSTI
+Utenze
+kg % Costi fissi Costi var. Riduz. Rd Ud Costi var. corr.
+Ud 2.218.000,00 75,0% € 3 78.175,50 € 571.568,25 € - € 571.568,25
+Und 213.000,00 25,0% € 1 26.058,50 € 190.522,75 € - € 190.522,75
+Totale 2.500.840,00 100% € 504.234,00 € 762.091,00 € - € 762.091,00
+DATI DELLE UTENZE DOMESTICHE
+Inserire Inserire Inserire TARIFFE 2026
+n Stot(n) N(n) Ps Fisso €/mq Variabile € Tariffe 2025 Diff x 100mq
+1 76942,75 677 50% 1,029 141,31 0,67 207,04- 29,81
+2 91520,73 703 50% 1,208 235,52 0,77 288,92- 9,64
+3 62544,32 447 50% 1,372 282,63 0,83 352,76- 15,91
+4 52876,02 373 50% 1,482 353,29 0,91 401,08 9,41
+5 12340,1 89 50% 1,523 423,94 0,91 434,19 51,07
+6 o più 3636,43 30 50% 1,509 482,82 0,88 466,31 79,46
+Totale 299860,35 2319
+v o DATI DELLE UTENZE NON DOMESTICHE
+i
+r
+r
+a
+6 Inserire % aumento ut. giornaliere (≤ 100%): 100% Inserire Inserire Tariffe 2026
+2
+0
+2 n. Attività Stot(ap) Ps Fisso €/mq Variab. €/mq Tariffe 2025 Differenza/mq
+-
+7 1 Musei, biblioteche, scuole, associazioni, luoghi di culto 2.621,80 100% 1,679 3,323 5,00 6,41 - 1 ,41
+0
+8 - 2 Cinematografi e teatri 0,00 100% 1,518 2,013 3,53
+2
+3 Autorimesse e magazzini senza alcuna vendita diretta 1.503,72 100% 1,421 2,834 4,26 8,10 - 3,84
+l
+d e 4 Campeggi, distributori carburanti, impianti sportivi 754,84 100% 2,390 4,740 7,13 8,16 - 1,03
+1 5 Stabilimenti balneari 0,00 100% 2,422 3,245 5,67
+4
+8 1 6 Esposizioni, autosaloni 2.301,00 100% 1,679 3,323 5,00 7,80 - 2,80
+0
+0 7 Alberghi con ristorante 0,00 100% 5,006 6,665 11,67
+0
+. 8 Alberghi senza ristorante 0,00 100% 3,197 4,251 7,45
+n
+9 Case di cura e riposo 1.278,00 100% 3,876 7,720 11,60 14,31 - 2 ,71
+.
+o t 10 Ospedale 1.282,42 100% 4,619 9,235 13,85 10,23 3,62
+r
+p 11 Uffici, agenzie, studi professionali 3.514,22 100% 3,391 6,792 10,18 13,96 - 3 ,78
+t a 12 Banche ed istituti di eredito 324,40 100% 2,035 4,056 6,09 14,07 - 7 ,98
+r
+o 13 Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni durevoli 2.956,85 100% 3,747 7,476 11,22 11,93 - 0 ,71
+s
+R i 14 edicola, farmacia, tabaccaio, plurilicenze 697,20 100% 4,909 9,773 14,68 14,96 - 0 ,28
+i 15 Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e ombrelli, antiquariato 0,00 100% 2,939 3,909 6,85
+v
+a l 16 Banchi di mercato beni durevoli 0,00 100% 5,394 7,178 12,57
+C
+- idem utenze giornaliere 0,00 100% 10,787 14,356 25,14
+i
+d 17 Attività artigianali tipo botteghe: Parrucchiere, barbiere, estetista 937,90 100% 3,424 6,841 10,26 14,15 - 3 ,89
+e
+n 18 Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista 381,45 100% 3,424 4,564 7,99 12,34 - 4 ,35
+u
+o m 19 Car
+----- pagina 1, tabella 1 (6 righe) -----
+CSL |  |  | 
+CARC |  |  | 
+CGG |  |  | 
+CCD |  |  | 
+AC |  |  | 
+Totale | 504.234,00 | 762.091,00 | 
+----- pagina 1, tabella 2 (8 righe) -----
+DATI GENERALI inserire |  | % |  | 
+Costi fissi no K n-1 |  | 0,00% | 504.234,00 | Costi fissi no K
+CKn |  |  | 0,00 | CKn
+Costi variab n-1 |  | 0,00% | 762.091,00 | Costi variabili
+Riduz. Rd Ud € | 0,00 |  |  | Riduz. Rd Ud
+Totale RSU kg | 669.768,00 |  |  | 
+Tasso inflaz. Ip | 0,00% |  |  | 
+Recup. Prod. Xn | 0,00% |  |  | 
+----- pagina 1, tabella 3 (6 righe) -----
+DISTRIBUZIONE DATI |  |  |  |  |  | 
+Utenze | RIFIUTI |  | COSTI |  |  | 
+ | kg % |  | Costi fissi | Costi var. | Riduz. Rd Ud | Costi var. corr.
+Ud⏎Und | 2.218.000,00 | 75,0% | € 3 78.175,50 | € 571.568,25 | € - | € 571.568,25
+ | 213.000,00 | 25,0% | € 1 26.058,50 | € 190.522,75 | € - | € 190.522,75
+Totale | 2.500.840,00 | 100% | € 504.234,00 | € 762.091,00 | € - | € 762.091,00
+----- pagina 1, tabella 4 (7 righe) -----
+TARIFFE 2026⏎Fisso €/mq Variabile € | 
+1,029 | 141,31
+1,208 | 235,52
+1,372 | 282,63
+1,482 | 353,29
+1,523 | 423,94
+1,509 | 482,82
+----- pagina 1, tabella 5 (7 righe) -----
+n | Stot(n) | N(n) | Ps
+1 | 76942,75 | 677 | 50%
+2 | 91520,73 | 703 | 50%
+3 | 62544,32 | 447 | 50%
+4 | 52876,02 | 373 | 50%
+5 | 12340,1 | 89 | 50%
+6 o più | 3636,43 | 30 | 50%
+----- pagina 1, tabella 6 (6 righe) -----
+0,67 | 207,04
+0,77 | 288,92
+0,83 | 352,76
+0,91 | 401,08
+0,91 | 434,19
+0,88 | 466,31
+----- pagina 1, tabella 7 (35 righe) -----
+Tariffe 2026⏎Fisso €/mq Variab. €/mq |  | 
+1,679 | 3,323 | 5,00
+1,518 | 2,013 | 3,53
+1,421 | 2,834 | 4,26
+2,390 | 4,740 | 7,13
+2,422 | 3,245 | 5,67
+1,679 | 3,323 | 5,00
+5,006 | 6,665 | 11,67
+3,197 | 4,251 | 7,45
+3,876 | 7,720 | 11,60
+4,619 | 9,235 | 13,85
+3,391 | 6,792 | 10,18
+2,035 | 4,056 | 6,09
+3,747 | 7,476 | 11,22
+4,909 | 9,773 | 14,68
+2,939 | 3,909 | 6,85
+5,394 | 7,178 | 12,57
+10,787 | 14,356 | 25,14
+3,424 | 6,841 | 10,26
+3,424 | 4,564 | 7,99
+4,683 | 9,333 | 14,02
+2,778 | 5,522 | 8,30
+3,068 | 6,108 | 9,18
+21,303 | 19,546 | 40,85
+42,607 | 70,354 | 112,96
+----- pagina 1, tabella 8 (35 righe) -----
+n. | Attività | Stot(ap) | Ps
+ | Musei, biblioteche, scuole, associazioni, luoghi di culto⏎Cinematografi e teatri | 2.621,80 | 100%
+ |  | 0,00 | 100%
+ | Autorimesse e magazzini senza alcuna vendita diretta | 1.503,72 | 100%
+ | Campeggi, distributori carburanti, impianti sportivi | 754,84 | 100%
+ | Stabilimenti balneari | 0,00 | 100%
+ | Esposizioni, autosaloni | 2.301,00 | 100%
+ | Alberghi con ristorante | 0,00 | 100%
+ | Alberghi senza ristorante | 0,00 | 100%
+ | Case di cura e riposo | 1.278,00 | 100%
+ | Ospedale | 1.282,42 | 100%
+ | Uffici, agenzie, studi professionali | 3.514,22 | 100%
+ | Banche ed istituti di eredito | 324,40 | 100%
+ | Negozi abbigliamento, calzature, libreria, cartoleria, ferramenta, e altri beni durevoli | 2.956,85 | 100%
+ | edicola, farmacia, tabaccaio, plurilicenze | 697,20 | 100%
+ | Negozi particolari quali filatelia, tende e tessuti, tappeti, cappelli e ombrelli, antiquariato | 0,00 | 100%
+ | Banchi di mercato beni durevoli | 0,00 | 100%
+ | - idem utenze giornaliere | 0,00 | 100%
+ | Attività artigianali tipo botteghe: Parrucchiere, barbiere, estetista | 937,90 | 100%
+ | Attività artigianali tipo botteghe: falegname, idraulico, fabbro, elettricista | 381,45 | 100%
+ | Carrozzeria, autofficina, elettrauto | 285,40 | 100%
+ | Attività industriali con capannoni di produzione | 190,00 | 100%
+ | Attività artigianali di produzione beni specifici | 547,00 | 100%
+ | Ristoranti, trattorie, osterie, pizzerie, mense, pub, birrerie | 1.908,60 | 100%
+ | - idem utenze giornaliere | 0,00 | 100%

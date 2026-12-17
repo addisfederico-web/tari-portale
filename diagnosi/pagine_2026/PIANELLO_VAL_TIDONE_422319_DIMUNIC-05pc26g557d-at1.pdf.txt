@@ -1,0 +1,129 @@
+===== pagina 1: testo =====
+PEF 2026-2029
+2026 2027 2028 2029
+Pianello Val Tidone Pianello Val Tidone Pianello Val Tidone Pianello Val Tidone
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 4 7.789 - 4 7.789 4 7.540 - 4 7.540 4 7.540 - 4 7.540 4 7.540 - 4 7.540
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS - - - - - - - - - - - -
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 1 39.208 - 1 39.208 1 36.478 - 1 36.478 1 36.478 - 1 36.478 1 36.478 - 1 36.478
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 18.608 2 .602 1 21.210 1 06.843 - 1 06.843 1 13.791 - 1 13.791 1 22.573 - 1 22.573
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV - - - - - - - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnew - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COI - - - - - - - - - - - -
+Fattore di Sharing b 0 ,61 0 ,61 0 ,61 0 ,62 0 ,62 0 ,62 0 ,62 0 ,62 0 ,62 0 ,62 0 ,62 0 ,62
+Proventi della vendita di materiale ed energia derivante da rifiuti AR 2 0.948 - 2 0.948 1 9.163 - 1 9.163 1 9.163 - 1 9.163 1 9.163 - 1 9.163
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 3 3.735 - 3 3.735 3 0.759 - 3 0.759 3 0.759 - 3 0.759 3 0.759 - 3 0.759
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance do p o s h a r in g 3 3.247 - 3 3.247 3 0.802 - 3 0.802 3 0.802 - 3 0.802 3 0.802 - 3 0.802
+Componente a conguaglio relativa ai costi variabili RCtotTV - 2 .345 - 3 .540 - 5 .885 - 1 .214 - - 1 .214 4 .545 - 4 .545 4 .818 - 4 .818
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - 3 .540 - 3 .540 - - - 4 .545 - 4 .545 4 .818 - 4 .818
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 2 8.436 2 8.436 - - - - - -
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le d e t r a z i o n i d i c u i2 a70l.. 0A1rt2, 4.5 D e l . 3 9 7 / 2 0 2 5 / R 2 /7R.4if98 2 97.510 2 58.847 - 2 58.847 2 71.553 - 2 71.553 2 80.608 - 2 80.608
+Costi dell’attività di spazzamento e di lavaggio CSL 4 4.926 8 93 4 5.819 4 6.823 - 4 6.823 4 6.823 -
+----- pagina 1, tabella 1 (53 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | 
+ | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  | 
+ | Pianello Val Tidone |  |  | Pianello Val Tidone |  |  | Pianello Val Tidone |  |  | Pianello Val Tidone |  | 
+ | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | 
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 4 7.789 | - | 4 7.789 | 4 7.540 | - | 4 7.540 | 4 7.540 | - | 4 7.540 | 4 7.540 | - | 4 7.540
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | - | - | - | - | - | - | - | - | - | - | - | -
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 1 39.208 | - | 1 39.208 | 1 36.478 | - | 1 36.478 | 1 36.478 | - | 1 36.478 | 1 36.478 | - | 1 36.478
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 1 18.608 | 2 .602 | 1 21.210 | 1 06.843 | - | 1 06.843 | 1 13.791 | - | 1 13.791 | 1 22.573 | - | 1 22.573
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COne | w - | - | - | - | - | - | - | - | - | - | - | -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 C | OI - | - | - | - | - | - | - | - | - | - | - | -
+Fattore di Sharing b | 0 ,61 | 0 ,61 | 0 ,61 | 0 ,62 | 0 ,62 | 0 ,62 | 0 ,62 | 0 ,62 | 0 ,62 | 0 ,62 | 0 ,62 | 0 ,62
+Proventi della vendita di materiale ed energia derivante da rifiuti AR | 2 0.948 | - | 2 0.948 | 1 9.163 | - | 1 9.163 | 1 9.163 | - | 1 9.163 | 1 9.163 | - | 1 9.163
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance AR | sc 3 3.735 | - | 3 3.735 | 3 0.759 | - | 3 0.759 | 3 0.759 | - | 3 0.759 | 3 0.759 | - | 3 0.759
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance | do p o s h a r in g 3 3.247 | - | 3 3.247 | 3 0.802 | - | 3 0.802 | 3 0.802 | - | 3 0.802 | 3 0.802 | - | 3 0.802
+Componente a conguaglio relativa ai costi variabili RCtotTV | - 2 .345 | - 3 .540 | - 5 .885 | - 1 .214 | - | - 1 .214 | 4 .545 | - | 4 .545 | 4 .818 | - | 4 .818
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - 3 .540 | - 3 .540 | - | - | - | 4 .545 | - | 4 .545 | 4 .818 | - | 4 .818
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 2 8.436 | 2 8.436 |  | - | - |  | - | - |  | - | -
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo l | e d e t r a z i o n i d i c u i2 a70l.. 0A1rt2, 4 | .5 D e l . 3 9 7 / 2 0 2 5 / R 2 /7R.4if98 | 2 97.510 | 2 58.847 | - | 2 58.847 | 2 71.553 | - | 2 71.553 | 2 80.608 | - | 2 80.608
+ |  |  |  |  |  |  |  |  |  |  |  | 
+Costi dell’attività di spazzamento e di lavaggio CSL | 4 4.926 | 8 93 | 4 5.819 | 4 6.823 | - | 4 6.823 | 4 6.823 | - | 4 6.823 | 4 6.823 | - | 4 6.823
+===== pagina 2: testo =====
+raccolta differenziata % - (a-2) 71% 71% 71% 71%
+qa-2 ton 1 .792 1 .792 1 .792 1 .792
+costo unitario effettivo - Cueff €cent/kg - (a-2) 2 3,38 2 3,99 2 2,63 2 3,14
+Benchmark di riferimento [cent€/kg] (fabbisogno standard/costo medio settore) - (a-2) 3 2,48 3 2,48 3 2,48 3 2,48
+Coefficiente di gradualità
+valutazione rispetto agli obiettivi di raccolta differenziata ɣ1 -0,02 -0,04 -0,04 -0,04
+valutazione rispetto all' efficacia dell' attività di preparazione per il riutilizzo e riciclo ɣ2 -0,24 -0,24 -0,24 -0,24
+Totale ɣ -0,26 -0,28 -0,28 -0,28
+Coefficiente di gradualità (1+ ɣ) 0,74 0,73 0,73 0,73
+Verifica del limite di crescita
+rpia 1,9% 1,9% 1,9% 1,9%
+coefficiente di recupero di produttività Xa 0,10% 0,10% 0,10% 0,10%
+coeff. Potenziamento del servizio Ka 2,20% 0,48% 4,20% 4,20%
+coeff. per recupero inflazione CRIa 0,00% 0,00% 0,00% 0,00%
+Parametro per la determinazione del limite alla crescita delle tariffe ρ 4,00% 2,28% 6,00% 6,00%
+(1+ρ) 1 ,0400 1 ,0228 1 ,0600 1 ,0600
+∑Ta 4 47.110 4 19.347 4 44.507 4 80.487
+∑TVa-1 2 86.953 2 69.074 2 54.302 2 66.735
+∑TFa-1 1 42.960 1 36.474 1 60.500 1 72.955
+∑Ta-1 4 29.914 4 05.548 4 14.802 4 39.690
+∑Ta/ ∑Ta-1 1 ,0400 1 ,0340 1 ,0716 1 ,0928
+∑Tmax (entrate tariffarie massime applicabili nel rispetto del limite di crescita) 4 47.110 4 14.802 4 39.690 4 66.071
+delta (∑Ta-∑Tmax) 0 4 .545 4 .818 1 4.416
+TVa dopo distribuzione delta (∑Ta-∑Tmax) 2 70.012 2 7.498 2 97.510 2 54.302 - 2 54.302 2 66.735 - 2 66.735 2 71.510 - 2 71.510
+TFa dopo distribuzione delta (∑Ta-∑Tmax) 1 01.105 4 8.495 1 49.600 1 60.500 - 1 60.500 1 72.955 - 1 72.955 1 94.561 - 1 94.561
+Ta=TVa+TFa dopo distribuzione delta (∑Ta-∑Tmax) 3 71.117 7 5.993 4 47.110 4 14.802 - 4 14.802 4 39.690 - 4 39.690 4 66.071 - 4 66.071
+Detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 - parte variabile 3 .248 - - -
+Detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 - parte fissa 4 .137 - - -
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile 294.262 254.302 266.735 271.510
+d∑oTFp a o tloet adleet rdaezilolen ei dnti rcautei atal rcifofamrime are 4la.5ti vDee taellrem cinoam 1p/oDnTAenCt/i 2d0i 2c5osto fisso dopo le 145.463 160.500 172.955 194.561
+detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025
+Totale entrate tariffarie dopo le detrazioni di cui al comma 4.5 della Determina 1/DTAC/2025 4 39.725 4 14.802 4 39.690 4 66.071
+Attività esterne Ciclo integrato RU - - - - - - - - - - - -
+QUALITA'
+Macro Indicatore R1
+R1 a 0,67 0,67 0,67 0,67
+Classe R1a C C C C
+Obiettivo R1a+2 0,71 0,71 0,71 0,71
+Classe obiettivo R1a+2 C C C C
+Macro Indicatore R2
+R2a 0,96 0,96 0,96 0,96
+Classe R2a A A A A
+Obiettivo R2a+2 0,95 0,95 0,95 0,95
+Obiettivo R2a+2 A A A A
+Calcolo H di partenza determinato dal PEF 2024-2025 aggiornamento
+ARaggsc_si di partenza -
+CRDaggsc_si di partenza -
+----- pagina 2, tabella 1 (3 righe) -----
+raccolta differenziata % - (a-2)
+qa-2 ton
+costo unitario effettivo - Cueff €cent/kg - (a-2)
+----- pagina 2, tabella 2 (53 righe) -----
+ |  |  | 71% |  |  | 71% |  |  | 71% |  |  | 71%
+ |  |  | 1 .792 |  |  | 1 .792 |  |  | 1 .792 |  |  | 1 .792
+ |  |  | 2 3,38 |  |  | 2 3,99 |  |  | 2 2,63 |  |  | 2 3,14
+ |  |  | 3 2,48 |  |  | 3 2,48 |  |  | 3 2,48 |  |  | 3 2,48
+Coefficiente di gradualità |  |  |  |  |  |  |  |  |  |  |  | 
+valutazione rispetto agli obiettivi di raccolta differenziata ɣ1 |  |  | -0,02 |  |  | -0,04 |  |  | -0,04 |  |  | -0,04
+ |  |  | -0,24 |  |  | -0,24 |  |  | -0,24 |  |  | -0,24
+Totale ɣ |  |  | -0,26 |  |  | -0,28 |  |  | -0,28 |  |  | -0,28
+Coefficiente di gradualità (1+ ɣ) |  |  | 0,74 |  |  | 0,73 |  |  | 0,73 |  |  | 0,73
+Verifica del limite di crescita |  |  |  |  |  |  |  |  |  |  |  | 
+rpia |  |  | 1,9% |  |  | 1,9% |  |  | 1,9% |  |  | 1,9%
+coefficiente di recupero di produttività Xa |  |  | 0,10% |  |  | 0,10% |  |  | 0,10% |  |  | 0,10%
+coeff. Potenziamento del servizio Ka |  |  | 2,20% |  |  | 0,48% |  |  | 4,20% |  |  | 4,20%
+coeff. per recupero inflazione CRIa |  |  | 0,00% |  |  | 0,00% |  |  | 0,00% |  |  | 0,00%
+Parametro per la determinazione del limite alla crescita delle tariffe ρ |  |  | 4,00% |  |  | 2,28% |  |  | 6,00% |  |  | 6,00%
+(1+ρ) |  |  | 1 ,0400 |  |  | 1 ,0228 |  |  | 1 ,0600 |  |  | 1 ,0600
+∑Ta |  |  | 4 47.110 |  |  | 4 19.347 |  |  | 4 44.507 |  |  | 4 80.487
+∑TVa-1 |  |  | 2 86.953 |  |  | 2 69.074 |  |  | 2 54.302 |  |  | 2 66.735
+∑TFa-1 |  |  | 1 42.960 |  |  | 1 36.474 |  |  | 1 60.500 |  |  | 1 72.955
+∑Ta-1 |  |  | 4 29.914 |  |  | 4 05.548 |  |  | 4 14.802 |  |  | 4 39.690
+∑Ta/ ∑Ta-1 |  |  | 1 ,0400 |  |  | 1 ,0340 |  |  | 1 ,0716 |  |  | 1 ,0928
+ |  |  |  |  |  |  |  |  |  |  |  | 
+∑Tmax (entrate tariffarie massime applicabili nel rispetto del limite di crescita) |  |  | 4 47.110 |  |  | 4 14.802 |  |  | 4 39.690 |  |  | 4 66.071
+delta (∑Ta-∑Tmax) |  |  | 0 |  |  | 4 .545 |  |  | 4 .818 |  |  | 1 4.416
+ |  |  |  |  |  |  |  |  |  |  |  | 

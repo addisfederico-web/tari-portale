@@ -1,0 +1,116 @@
+===== pagina 11: testo =====
+ALLEGATO 2
+batterie e accumulatori diversi da quelli di cui alla voce 20 01
+200134 X
+33
+apparecchiature elettriche ed elettroniche fuori uso, diverse da
+200135* quelle di cui alla voce 20 01 21 e 20 01 23, contenenti X
+componenti pericolosi
+apparecchiature elettriche ed elettroniche fuori uso, diverse da
+200136 X
+quelle di cui alle voci 20 01 21, 20 01 23 e 20 01 35
+200138 legno, diverso da quello di cui alla voce 20 01 37 X X X X
+200139 Plastica X X X X
+200140 Metallo X X X
+200201 rifiuti biodegradabili X X X X X
+200203 altri rifiuti non biodegradabili X X
+rifiuti urbani non differenziati (limitatamente ai rifiuti di
+200301 X X
+provenienza urbana)
+200302 rifiuti dei mercati X X X
+200303 residui della pulizia stradale X X
+200307 rifiuti ingombranti X X X X X X
+rifiuti urbani non specificati altrimenti (limitatamente a
+200399 indumenti, imbottiture e rifiuto legnoso provenienti dalla X X
+manutenzione dei cimiteri)
+note:
+• R12 identifica l’operazione di cernita
+• R12P identifica l’operazione di compattazione mediante pressa imballatrice
+• R12T e D13T identificano le operazioni di triturazione
+L’impianto è dotato delle seguenti attrezzature:
+o pesa per i rifiuti in ingresso;
+o rilevatore radioattività portatile;
+o pressa per l’adeguamento volumetrico;
+o trituratore (in previsione);
+o 2 caricatori con benna a polipo;
+o 2 carrelli elevatori;
+o Impianto di separazione e trattamento degli scarichi idrici, con immissione della
+prima pioggia in fognatura;
+o impianto di accumulo, pressurizzazione e distribuzione dell’acqua antincendio.
+La micro-raccolta dell'amianto da utenze domestiche non è da considerarsi tra le attività di
+gestione dei rifiuti urbani (di seguito: RU) e non è inclusa nel servizio integrato di gestione dei
+RU alla data di pubblicazione del MTR.
+COMUNE DI PIAZZA BREMBANA
+Il Comune è il soggetto gestore per le attività di:
+➢ Gestione tariffe e rapporto con gli utenti
+Il Comune gestisce il servizio di Gestione tariffe e rapporto con gli utenti utilizzando le forme
+e gli strumenti organizzativi e gestionali ritenuti più idonei per il raggiungimento dei più
+elevati livelli di efficienza, efficacia ed economicità.
+Il Comune predispone altresì il PEF e le tariffe per l’approvazione da parte del Consiglio
+Comunale.
+10
+----- pagina 11, tabella 1 (14 righe) -----
+200134 | batterie e accumulatori diversi da quelli di cui alla voce 20 01⏎33 |  |  |  |  | X |  |  | 
+200135* | apparecchiature elettriche ed elettroniche fuori uso, diverse da⏎quelle di cui alla voce 20 01 21 e 20 01 23, contenenti⏎componenti pericolosi |  |  |  |  | X |  |  | 
+200136 | apparecchiature elettriche ed elettroniche fuori uso, diverse da⏎quelle di cui alle voci 20 01 21, 20 01 23 e 20 01 35 |  |  |  |  | X |  |  | 
+200138 | legno, diverso da quello di cui alla voce 20 01 37 |  | X |  | X | X |  | X | 
+200139 | Plastica |  | X | X |  | X |  | X | 
+200140 | Metallo |  | X |  |  | X |  | X | 
+200201 | rifiuti biodegradabili |  | X |  | X | X | X | X | 
+200203 | altri rifiuti non biodegradabili |  |  |  |  | X |  | X | 
+200301 | rifiuti urbani non differenziati (limitatamente ai rifiuti di⏎provenienza urbana) |  |  |  |  | X |  | X | 
+200302 | rifiuti dei mercati |  | X | X |  | X |  |  | 
+200303 | residui della pulizia stradale |  |  |  |  | X |  | X | 
+200307 | rifiuti ingombranti |  | X | X | X | X | X | X | 
+200399 | rifiuti urbani non specificati altrimenti (limitatamente a⏎indumenti, imbottiture e rifiuto legnoso provenienti dalla⏎manutenzione dei cimiteri) |  |  |  |  | X |  | X | 
+note:⏎• R12 identifica l’operazione di cernita⏎• R12P identifica l’operazione di compattazione mediante pressa imballatrice⏎• R12T e D13T identificano le operazioni di triturazione |  |  |  |  |  |  |  |  | 
+===== pagina 27: testo =====
+ALLEGATO 2
+5.8 Rinuncia al riconoscimento di alcune componenti di costo
+L’Ente Territorialmente Competente si è avvalso della facoltà prevista dal comma 4.5 della
+deliberazione 5 agosto 2025, 397/2025/R/RIF, di applicare, in accordo con il gestore, valori inferiori
+alle entrate tariffarie determinate ai sensi del MTR-3.
+L’Ente territorialmente Competente, ha valorizzato nel foglio IN_Detr 4.6 del_363, le componenti di
+costo ammissibili che ritiene di non coprire integralmente. La scelta dell’Ente assicura l’equilibrio
+economico finanziario dell’intera gestione.
+5.9 Rimodulazione dei conguagli
+L’Ente Territorialmente Competente non si è avvalso della facoltà prevista dal comma 18.2 del MTR-
+3 di rimodulare i conguagli all’interno del quadriennio 2026-2029.
+5.10 Rimodulazione del valore delle entrate tariffarie che eccede il limite alla variazione
+annuale
+L’Ente Territorialmente Competente non si è avvalso della facoltà prevista dal comma 4.3 del MTR-
+3 di rimodulare la parte di entrate tariffarie che eccede il limite annuale di crescita tra le annualità del
+periodo regolatorio 2026-2029 o anche successivamente al 2029 e comunque entro il termine
+dell’affidamento.
+5.11 Eventuale superamento del limite alla crescita annuale delle entrate tariffarie
+L’Ente territorialmente Competente non rileva situazioni di squilibrio economico e finanziario e non
+ha ritenuto necessario il superamento del limite annuale di crescita.
+2026 2027 2028 2029
+rpia 1,90% 1,90% 1,90% 1,90%
+Xa 0,10% 0,15% 0,10% 0,10%
+Ka 0,00% 0,00% 0,00% 0,00%
+CRIa 0,00% 0,00% 0,00% 0,00%
+ρa 1,80% 1,75% 1,80% 1,80%
+2026 2027 2028 2029
+T a 2 04.778 2 00.757 1 99.018 1 98.372
+TV a-1 1 42.668 1 41.139 1 42.399 1 43.151
+TF a-1 6 2.257 6 3.638 5 8.358 5 5.867
+T a-1 2 04.925 2 04.778 2 00.757 1 99.018
+T a /T a-1 0 ,999 0 ,980 0 ,991 0 ,997
+SUPERAMENTO DEL LIMITE? NO NO NO NO
+26
+----- pagina 27, tabella 1 (6 righe) -----
+ | 2026 | 2027 | 2028 | 2029
+rpia | 1,90% | 1,90% | 1,90% | 1,90%
+Xa | 0,10% | 0,15% | 0,10% | 0,10%
+Ka | 0,00% | 0,00% | 0,00% | 0,00%
+CRIa | 0,00% | 0,00% | 0,00% | 0,00%
+ρa | 1,80% | 1,75% | 1,80% | 1,80%
+----- pagina 27, tabella 2 (7 righe) -----
+ | 2026 | 2027 | 2028 | 2029
+T⏎a | 2 04.778 | 2 00.757 | 1 99.018 | 1 98.372
+TV⏎a-1 | 1 42.668 | 1 41.139 | 1 42.399 | 1 43.151
+TF⏎a-1 | 6 2.257 | 6 3.638 | 5 8.358 | 5 5.867
+T⏎a-1 | 2 04.925 | 2 04.778 | 2 00.757 | 1 99.018
+T /T⏎a a-1 | 0 ,999 | 0 ,980 | 0 ,991 | 0 ,997
+SUPERAMENTO DEL LIMITE? | NO | NO | NO | NO

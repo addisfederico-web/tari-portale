@@ -1,0 +1,109 @@
+===== pagina 2: testo =====
+Piano Tariffario Tarip 2026 – Comune di Losine
+Nel Comune di Losine, dal 2019, è applicata la misurazione puntuale del rifiuto secco indifferenziato.
+Pertanto, la tariffa TARIP(Tassa Rifiuti Puntuale) consta di tre parti: TARIFFA FISSA- TARIFFA VARIABILE –
+TARIFFA VARIABILE 2 (extra svuotamenti).
+In relazione alla modalità di calcolo del tributo, al fine della determinazione delle tariffe da applicarsi alle
+utenze per l’anno 2026, è necessario distinguere tra le voci di costo variabili, quelle riferite al servizio di
+raccolta domiciliare e di smaltimento della frazione secca indifferenziata dei rifiuti.
+La determinazione della TARIFFA VARIABILE 2 (extra svuotamenti), o più semplicemente costo al litro, è
+determinata dal rapporto tra il costo ricavato da PEF (rifiuto indifferenziato) ed il quantitativo stimato di litri
+conferiti nell’anno 2026 dalle Utenze Domestiche e Non Domestiche.
+La determinazione delle tariffe di TARIFFA FISSA E TARIFFA VARIABILE 1 avviene utilizzando il metodo
+normalizzato conforme al Decreto del Presidente della Repubblica (DPR) 158/99, il quale impiega i
+coefficienti Ka, Kb (per le utenze domestiche) ed i Kc e Kd (per le utenze non domestiche), noti come
+coefficienti di produttività e definiti nel suddetto DPR in un intervallo di valori basato sul numero di residenti
+dell'Ente (con meno di 5.000 abitanti) e la collocazione geografica (Nord Italia). Entrambi i metodi mirano ad
+ottenere delle tariffe che coprano interamente il Piano Economico Finanziario.
+ENTRATE TARIFFARIE TOTALI DA PEF
+Totale entrate tariffarie – Parte Fissa 40.795,00 €
+Totale entrate tariffarie – Parte Variabile 1 32.400,00 €
+Totale entrate tariffarie – Svuotamenti 1.340,00 €
+Totale ENTRATE TARIFFARIE (PEF ARERA 2026) 74.535,00 €
+1) CALCOLO DELLA TARIFFA PUNTUALE
+Parte Variabile 2 Extra Svuotamenti
+1.340,00 €
+Per il calcolo del tributo dovuto dalle utenze domestiche e non domestiche in relazione al quantitativo di rifiuti
+conferiti del rifiuto secco indifferenziato si procede determinando il rapporto tra il costo del rifiuto conferito e
+la previsione di litri raccolti presso le utenze nel corso del 2026.
+EXTRA LITRI PRESUNTI ANNUI anno 2026: 21.667 LT COSTO/LT: 0,06 €
+CAPACITA’ CONTENITORE COSTO AL LITRO COSTO CONTENITORE
+40 LT 0,06 € 2,40 €
+120 LT 0,06 € 7,20 €
+240 LT 0,06 € 14,40 €
+1100 LT 0,06 € 66,00 €
+LITRI COMPRESI UTENZE DOMESTICHE – TARIFFA VARIABILE 1
+COMPONENTI LITRI COMPRESI
+1 360 LT
+2 480 LT
+3 600 LT
+4 720 LT
+5 840 LT
+= > 6 960 LT
+Delibera del C.C. n. del
+----- pagina 2, tabella 1 (4 righe) -----
+Totale entrate tariffarie – Parte Fissa | 40.795,00 €
+Totale entrate tariffarie – Parte Variabile 1 | 32.400,00 €
+Totale entrate tariffarie – Svuotamenti | 1.340,00 €
+Totale ENTRATE TARIFFARIE (PEF ARERA 2026) | 74.535,00 €
+----- pagina 2, tabella 2 (5 righe) -----
+CAPACITA’ CONTENITORE | COSTO AL LITRO | COSTO CONTENITORE
+40 LT | 0,06 € | 2,40 €
+120 LT | 0,06 € | 7,20 €
+240 LT | 0,06 € | 14,40 €
+1100 LT | 0,06 € | 66,00 €
+----- pagina 2, tabella 3 (7 righe) -----
+COMPONENTI | LITRI COMPRESI
+1 | 360 LT
+2 | 480 LT
+3 | 600 LT
+4 | 720 LT
+5 | 840 LT
+= > 6 | 960 LT
+===== pagina 4: testo =====
+Piano Tariffario Tarip 2026 – Comune di Losine
+domestiche.
+La ripartizione tra le utenze domestiche e non domestiche della tariffa normalizzata applicata per l’anno 2026
+è la medesima applicata nel 2025 ed è la seguente:
+RIPARTIZIONE PARTE FISSA
+Parte Fissa
+L'incidenza delle entrate tariffarie di parte fissa delle utenze domestiche sul totale delle entrate viene
+calcolata in base al rapporto utenti domestici sul totale degli utenti.
+Totale Utenze 363 % Corretta
+Utenze Domestiche 351 91,00
+Utenze Non Domestiche 12 9,00
+TOT. ENTRATE TARIFFARIE PARTE FISSA 40.795,00 €
+Di cui Utenze Domestiche (91%) 37.123,45 €
+Di cui Utenze Non Domestiche (9%) 3.671,55 €
+Parte Variabile
+L'incidenza delle entrate tariffarie di parte variabile delle utenze domestiche sul totale delle entrate viene
+calcolata in base alla stessa percentuale rilevata nel calcolo dell'incidenza delle quantità di rifiuti prodotte.
+TOT. ENTRATE TARIFFARIE PARTE VARIABILE 32.400,00 €
+Di cui Utenze Domestiche (91%) 29.484,00 €
+Di cui Utenze Non Domestiche (9%) 2.916,00 €
+3) RIEPILOGO TARIFFE
+(***) Le tariffe complessive delle diverse categorie di utenza domestica non ricomprendono il costo
+addebitato per il servizio di raccolta e smaltimento della frazione secca indifferenziata domiciliare
+3.1 UTENZA DOMESTICA
+PARTE FISSA: è calcolata dalla superficie * correttivo n. componenti nucleo con applicazione del Ka;
+PARTE VARIABILE: si ottiene come prodotto della quota unitaria (quantità rifiuti rapportata ad ogni singola
+utenza in funzione del numero di componenti del nucleo corrette da coefficiente di proporzionalità) per un
+coefficiente di adattamento per il costo unitario (€/Kg).La quota variabile della tariffa delle U.D. è determinata
+dai coefficienti kb sui quali è stata apportata una correzione in maniera tale da “spalmare”, nel modo più
+uniforme ed equo possibile, la variazione tariffaria tra i vari cluster dei nuclei familiari.
+3.2 UTENZA NON DOMESTICA
+(***) Le tariffe complessive delle diverse categorie di utenza non domestica non ricomprendono il costo
+addebitato per il servizio di raccolta e smaltimento della frazione secca indifferenziata domiciliare
+PARTE FISSA: La parte fissa della tariffa si ottiene come prodotto della quota unitaria (€/m2) per la superficie
+dell'utenza (m2) per il coefficiente potenziale di produzione per tipologia KC.
+PARTE VARIABILE: si ottiene come prodotto del costo unitario (€/m2) per la superficie dell'utenza per il
+coefficiente di produzione per tipologia di attività KD.
+Delibera del C.C. n. del
+----- pagina 4, tabella 1 (3 righe) -----
+TOT. ENTRATE TARIFFARIE PARTE FISSA | 40.795,00 €
+Di cui Utenze Domestiche (91%) | 37.123,45 €
+Di cui Utenze Non Domestiche (9%) | 3.671,55 €
+----- pagina 4, tabella 2 (3 righe) -----
+TOT. ENTRATE TARIFFARIE PARTE VARIABILE | 32.400,00 €
+Di cui Utenze Domestiche (91%) | 29.484,00 €
+Di cui Utenze Non Domestiche (9%) | 2.916,00 €

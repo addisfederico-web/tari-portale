@@ -1,0 +1,51 @@
+===== pagina 1: testo =====
+PEF 2026-2029
+2026 2027 2028 2029 Post 2029
+COMUNE DI CANTALICE COMUNE DI CANTALICE COMUNE DI CANTALICE COMUNE DI CANTALICE COMUNE DI CANTALICE
+Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato Costi del/i gestore/i Costi Ciclo integrato
+diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF) diverso/i dal Comune del/i Comune/i RU (TOT PEF)
+Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT 3 9.990 - 3 9.990 4 1.363 - 4 1.363 4 2.476 - 4 2.476 4 2.476 - 4 2.476
+Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS 4 7.566 - 4 7.566 4 6.634 - 4 6.634 4 6.634 - 4 6.634 4 6.634 - 4 6.634
+Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR 2 1.729 - 2 1.729 2 1.303 - 2 1.303 2 1.303 - 2 1.303 2 1.303 - 2 1.303
+Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD 1 40.590 - 1 40.590 1 45.415 - 1 45.415 1 49.329 - 1 49.329 1 49.329 - 1 49.329
+Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV - - - - - - - - - - - -
+Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV 1 .161 - 1 .161 3 .803 - 3 .803 - - - - - -
+Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV - - - - - - - - - - - -
+Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV - - - - - - - - - - - -
+Fattore di Sharing b 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70 0 ,70
+Proventi della vendita di materiale ed energia derivante da rifiuti AR - - - - - - - - - - - -
+Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc 1 8.656 - 1 8.656 1 8.290 - 1 8.290 1 8.290 - 1 8.290 1 8.290 - 1 8.290
+Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) 1 3.059 - 1 3.059 1 2.803 - 1 2.803 1 2.803 - 1 2.803 1 2.803 - 1 2.803
+Componente a conguaglio relativa ai costi variabili RCtotTV - - - - - - - - - - - -
+di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a - - - - - - - - - - - - - - -
+Oneri relativi all'IVA indetraibile - PARTE VARIABILE 2 3.798 2 3.798 2 4.571 2 4.571 2 4.694 2 4.694 2 4.694 2 4.694
+∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif 2 37.977 2 3.798 2 61.774 2 45.713 2 4.571 2 70.285 2 46.937 2 4.694 2 71.631 2 46.937 2 4.694 2 71.631
+Cos
+----- pagina 1, tabella 1 (79 righe) -----
+PEF 2026-2029 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | 2026 |  |  | 2027 |  |  | 2028 |  |  | 2029 |  |  | Post 2029 |  | 
+ |  | COMUNE DI CANTALICE |  |  | COMUNE DI CANTALICE |  |  | COMUNE DI CANTALICE |  |  | COMUNE DI CANTALICE |  |  | COMUNE DI CANTALICE |  | 
+ |  | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF) | Costi del/i gestore/i⏎diverso/i dal Comune | Costi⏎del/i Comune/i | Ciclo integrato⏎RU (TOT PEF)
+ | Costi dell’attività di raccolta e trasporto dei rifiuti urbani indifferenziati CRT | 3 9.990 | - | 3 9.990 | 4 1.363 | - | 4 1.363 | 4 2.476 | - | 4 2.476 | 4 2.476 | - | 4 2.476 |  |  | 
+ | Costi dell’attività di trattamento e smaltimento dei rifiuti urbani CTS | 4 7.566 | - | 4 7.566 | 4 6.634 | - | 4 6.634 | 4 6.634 | - | 4 6.634 | 4 6.634 | - | 4 6.634 |  |  | 
+ | Costi dell’attività di trattamento e recupero dei rifiuti urbani CTR | 2 1.729 | - | 2 1.729 | 2 1.303 | - | 2 1.303 | 2 1.303 | - | 2 1.303 | 2 1.303 | - | 2 1.303 |  |  | 
+ | Costi dell’attività di raccolta e trasporto delle frazioni differenziate CRD | 1 40.590 | - | 1 40.590 | 1 45.415 | - | 1 45.415 | 1 49.329 | - | 1 49.329 | 1 49.329 | - | 1 49.329 |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.2 del MTR-3 CTS∆expTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.3 del MTR-3 COEXP116,TV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.4 del MTR-3 CQEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi variabili previsionali di cui all'articolo 17.5 del MTR-3 COANT,TV | 1 .161 | - | 1 .161 | 3 .803 | - | 3 .803 | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti sistematici variabili di cui all'articolo 10 del MTR-3 COnewEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Costi operativi incentivanti non sistematici variabili di cui all'articolo 10 del MTR-3 COIEXPTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Fattore di Sharing b | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 | 0 ,70 |  |  | 
+ | Proventi della vendita di materiale ed energia derivante da rifiuti AR | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dai sistemi collettivi di compliance ARsc | 1 8.656 | - | 1 8.656 | 1 8.290 | - | 1 8.290 | 1 8.290 | - | 1 8.290 | 1 8.290 | - | 1 8.290 |  |  | 
+ | Ricavi derivanti dai corrispettivi riconosciuti dal dai sistemi collettivi di compliance dopo sharing b(ARa + ARsc,a) | 1 3.059 | - | 1 3.059 | 1 2.803 | - | 1 2.803 | 1 2.803 | - | 1 2.803 | 1 2.803 | - | 1 2.803 |  |  | 
+ | Componente a conguaglio relativa ai costi variabili RCtotTV | - | - | - | - | - | - | - | - | - | - | - | - |  |  | 
+ | di cui quote pregresse recuperate nell'anno a - quota variabile RC∆(T-Tmax)pre,TV,a | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
+ | Oneri relativi all'IVA indetraibile - PARTE VARIABILE |  | 2 3.798 | 2 3.798 |  | 2 4.571 | 2 4.571 |  | 2 4.694 | 2 4.694 |  | 2 4.694 | 2 4.694 |  |  | 
+ | ∑TVa totale delle entrate tariffarie relative alle componenti di costo variabile dopo le detrazioni di cui al. Art, 4.5 Del. 397/2025/R/Rif | 2 37.977 | 2 3.798 | 2 61.774 | 2 45.713 | 2 4.571 | 2 70.285 | 2 46.937 | 2 4.694 | 2 71.631 | 2 46.937 | 2 4.694 | 2 71.631 |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | Costi dell’attività di spazzamento e di lavaggio CSL | - | 2 7.432 | 2 7.432 | - | 2 5.658 | 2 5.658 | - | 3 4.040 | 3 4.040 | - | 3 0.658 | 3 0.658 |  |  | 

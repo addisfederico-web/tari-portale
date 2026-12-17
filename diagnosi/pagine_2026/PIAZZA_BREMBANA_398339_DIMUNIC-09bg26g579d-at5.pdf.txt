@@ -1,0 +1,92 @@
+===== pagina 2: testo =====
+L'”MTR 3" approvato da ARERA rappresenta un'evoluzione rispetto ai metodi tariffari
+precedenti (MTR e MTR 2) con un focus su trasparenza, qualità del servizio, e
+sostenibilità economica e ambientale.
+I punti chiave del MTR 3 sono:
+conferma della struttura tariffaria basata su quota fissa e quota variabile, con limiti
+alle entrate tariffarie per garantire sostenibilità economica;
+definizione dei criteri per il riconoscimento dei costi efficienti di esercizio e
+investimento per il servizio integrato di gestione dei rifiuti urbani;
+regolamentazione delle tariffe di accesso agli impianti di trattamento dei rifiuti;
+applicazione per il periodo regolatorio 2026-2029, con aggiornamenti biennali per
+gli anni 2028 e 2029;
+introduzione di misure per incentivare la prevenzione della produzione di rifiuti e
+una gestione più efficiente;
+maggiore attenzione alla separazione contabile e amministrativa nel settore dei
+rifiuti.
+La presente relazione è predisposta per le finalità indicate che l’Ente territorialmente
+competente descrive l’attività di validazione annuale svolta sui dati trasmessi dal
+gestore con specifico riferimento alla verifica:
+della coerenza degli elementi di costo riportati nel PEF rispetto ai dati contabili di
+ciascun gestore, della loro completezza rispetto alle attività/servizi dallo stesso erogati e
+della loro congruità;
+del rispetto della metodologia prevista dal MTR-3 per la determinazione dei costi
+riconosciuti, con particolare riferimento ai costi operativi, ai costi di capitale ed agli
+eventuali costi di natura previsionale.
+Le procedure svolte non costituiscono, in base ai principi di revisione, una revisione
+contabile, anche limitata, dei bilanci del comune o del gestore, dei conti o voci aggregate
+o informazioni degli stessi, di informazioni o dati finanziari rendicontati, del sistema di
+controllo interno.
+Lo scrivente professionista non intende pertanto fornire alcun altro tipo di
+attestazione in base ai principi di revisione o una asseverazione dei dati forniti.
+La relazione è resa con l’espresso avvertimento che il sottoscritto non svolge alcuna
+funzione pubblica e non costituisce attività sostitutiva dell’autonoma funzione di verifica
+e valutazione del Piano da parte degli Enti competenti e dell’Autorità.
+Il Comune ha affidato il servizio integrato di gestione dei rifiuti a Val Cavallina
+Servizi a seguito di aggiudicazione di gara ad evidenza pubblica a doppio oggetto per
+l’individuazione del partner privato, che rivesta il ruolo di Socio industriale strategico. Il
+servizio è erogato in forza del contratto di affidamento stipulato tra le parti (Val
+Cavallina Servizi S.r.l. e il Comune) in data 01/01/2021 con scadenza il 31/12/2030.
+2
+===== pagina 8: testo =====
+apparecchiature elettriche ed elettroniche fuori uso,
+200135* diverse da quelle di cui alla voce 20 01 21 e 20 01 23, X
+contenenti componenti pericolosi
+apparecchiature elettriche ed elettroniche fuori uso,
+200136 diverse da quelle di cui alle voci 20 01 21, 20 01 23 e 20 01 X
+35
+200138 legno, diverso da quello di cui alla voce 20 01 37 X X X X
+200139 Plastica X X X X
+200140 Metallo X X X
+200201 rifiuti biodegradabili X X X X X
+200203 altri rifiuti non biodegradabili X X
+rifiuti urbani non differenziati (limitatamente ai rifiuti di
+200301
+provenienza urbana)
+X X
+200302 rifiuti dei mercati X X X
+200303 residui della pulizia stradale X X
+200307 rifiuti ingombranti X X X X X X
+rifiuti urbani non specificati altrimenti (limitatamente a
+200399 indumenti, imbottiture e rifiuto legnoso provenienti dalla X X
+manutenzione dei cimiteri)
+note:
+• R12 identifica l’operazione di cernita
+• R12P identifica l’operazione di compattazione mediante pressa
+imballa
+• R12T e D13T identificano le operazioni di triturazione trice
+L’impianto è dotato delle seguenti attrezzature:
+o pesa per i rifiuti in ingresso; o rilevatore radioattività portatile; o pressa per
+l’adeguamento volumetrico; o trituratore (in previsione); o 2 caricatori con benna
+a polipo; o 2 carrelli elevatori;
+o Impianto di separazione e trattamento degli scarichi idrici, con immissione della
+prima pioggia in fognatura;
+o impianto di accumulo, pressurizzazione e distribuzione dell’acqua antincendio.
+La micro-raccolta dell'amianto da utenze domestiche non è da considerarsi tra le attività di
+gestione dei rifiuti urbani (di seguito: RU) e non è inclusa nel servizio integrato di gestione dei
+RU alla data di pubblicazione del MTR.
+8
+----- pagina 8, tabella 1 (13 righe) -----
+200135* | apparecchiature elettriche ed elettroniche fuori uso,⏎diverse da quelle di cui alla voce 20 01 21 e 20 01 23,⏎contenenti componenti pericolosi |  |  |  |  | X |  |  | 
+200136 | apparecchiature elettriche ed elettroniche fuori uso,⏎diverse da quelle di cui alle voci 20 01 21, 20 01 23 e 20 01⏎35 |  |  |  |  | X |  |  | 
+200138 | legno, diverso da quello di cui alla voce 20 01 37 |  | X |  | X | X |  | X | 
+200139 | Plastica |  | X | X |  | X |  | X | 
+200140 | Metallo |  | X |  |  | X |  | X | 
+200201 | rifiuti biodegradabili |  | X |  | X | X | X | X | 
+200203 | altri rifiuti non biodegradabili |  |  |  |  | X |  | X | 
+200301 | rifiuti urbani non differenziati (limitatamente ai rifiuti di⏎provenienza urbana) |  |  |  |  | X |  | X | 
+200302 | rifiuti dei mercati |  | X | X |  | X |  |  | 
+200303 | residui della pulizia stradale |  |  |  |  | X |  | X | 
+200307 | rifiuti ingombranti |  | X | X | X | X | X | X | 
+200399 | rifiuti urbani non specificati altrimenti (limitatamente a⏎indumenti, imbottiture e rifiuto legnoso provenienti dalla⏎manutenzione dei cimiteri) |  |  |  |  | X |  | X | 
+note:⏎• R12 identifica l’operazione di cernita⏎• R12P identifica l’operazione di compattazione mediante pressa⏎imballa⏎• R12T e D13T identificano le operazioni di triturazione trice |  |  |  |  |  |  |  |  | 
