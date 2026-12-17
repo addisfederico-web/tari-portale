@@ -193347,7 +193347,7 @@
    "comune": "SELVA DI PROGNO",
    "data_atto": "03/11/2025",
    "data_pubblicazione": "16/12/2026",
-   "link_completi": false,
+   "link_completi": true,
    "nome_file_principale": "479934_DIMUNIC-20vr26i594d.pdf",
    "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
    "numero_atto": "77",
@@ -193357,7 +193357,7 @@
    "url_allegato_at1": "",
    "url_allegato_at2": "",
    "url_allegato_at3": "",
-   "url_documento": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d87e1c&nome=479934_DIMUNIC-20vr26i594d.pdf",
    "url_variante_am": ""
   },
   "D|2026|I595|396744_DIMUNIC-20pd26i595d.pdf": {
@@ -193818,6 +193818,26 @@
    "url_allegato_at2": "",
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c808d0&nome=434752_DIMUNIC-02pz26i610d.pdf",
+   "url_variante_am": ""
+  },
+  "D|2026|I610|475911_DIMUNIC-02pz26i610d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "I610",
+   "comune": "SENISE",
+   "data_atto": "31/05/2021",
+   "data_pubblicazione": "17/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "475911_DIMUNIC-02pz26i610d.pdf",
+   "note": "INEFFICACE PER LâANNO DI RIFERIMENTO EX ART. 30, SECONDO PERIODO, D.LGS. N. 147/2026",
+   "numero_atto": "39",
+   "provincia": "PZ",
+   "regione": "Basilicata",
+   "tributo": "Canone unico - art. 1, commi 816 e ss. L. n. 160/2019",
+   "url_allegato_at1": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d43c04&nome=475911_DIMUNIC-02pz26i610d-at1.pdf",
+   "url_allegato_at2": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d43eee&nome=475911_DIMUNIC-02pz26i610d-at2.pdf",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d43c0d&nome=475911_DIMUNIC-02pz26i610d.pdf",
    "url_variante_am": ""
   },
   "D|2026|I611|451801_DIMUNIC-09co26i611d.pdf": {
@@ -246539,6 +246559,26 @@
    "url_allegato_at3": "",
    "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7effa&nome=434018_CIMUNIC-11cb26b528d.pdf",
    "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080c7ecb7&nome=434018_CIMUNIC-11cb26b528AM.pdf"
+  },
+  "R|2026|B532|479960_CIMUNIC-15pa26b532d.pdf": {
+   "altri_allegati": "",
+   "anno": "2026",
+   "codice_catastale": "B532",
+   "comune": "CAMPOFELICE DI ROCCELLA",
+   "data_atto": "30/11/2026",
+   "data_pubblicazione": "17/12/2026",
+   "link_completi": true,
+   "nome_file_principale": "479960_CIMUNIC-15pa26b532d.pdf",
+   "note": "",
+   "numero_atto": "35",
+   "provincia": "PA",
+   "regione": "Sicilia",
+   "tributo": "Definizione agevolata",
+   "url_allegato_at1": "",
+   "url_allegato_at2": "",
+   "url_allegato_at3": "",
+   "url_documento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d88977&nome=479960_CIMUNIC-15pa26b532d.pdf",
+   "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f23080d885d3&nome=479960_CIMUNIC-15pa26b532AM.pdf"
   },
   "R|2026|B533|403331_CIMUNIC-15pa26b533d.pdf": {
    "altri_allegati": "",
